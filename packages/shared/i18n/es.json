@@ -1,0 +1,65 @@
+{
+  "common": {
+    "appName": "bibleapp",
+    "loading": "Cargando…",
+    "comingSoon": "Muy pronto",
+    "language": "Idioma",
+    "spanish": "Español",
+    "english": "English"
+  },
+  "auth": {
+    "loginTitle": "Inicia sesión",
+    "registerTitle": "Crea tu cuenta",
+    "email": "Correo electrónico",
+    "password": "Contraseña",
+    "displayName": "Tu nombre",
+    "ageConfirmation": "Confirmo que tengo 13 años o más",
+    "loginButton": "Entrar",
+    "registerButton": "Crear cuenta",
+    "noAccount": "¿No tienes cuenta? Regístrate",
+    "haveAccount": "¿Ya tienes cuenta? Inicia sesión",
+    "logout": "Cerrar sesión",
+    "welcome": "Hola, {{name}}"
+  },
+  "nav": {
+    "today": "Hoy",
+    "studies": "Estudios",
+    "church": "Mi iglesia",
+    "profile": "Perfil"
+  },
+  "profile": {
+    "email": "Correo",
+    "role": "Rol",
+    "roles": {
+      "super_admin": "Super administrador",
+      "pastor": "Pastor",
+      "leader": "Líder",
+      "member": "Miembro",
+      "visitor": "Visitante"
+    }
+  },
+  "web": {
+    "dashboardTitle": "Panel",
+    "dashboardIntro": "Desde aquí administrarás tu iglesia y tus series."
+  },
+  "validation": {
+    "emailInvalid": "Escribe un correo válido.",
+    "passwordRequired": "Escribe tu contraseña.",
+    "passwordTooShort": "La contraseña debe tener al menos 8 caracteres.",
+    "passwordTooLong": "La contraseña es demasiado larga.",
+    "displayNameRequired": "Escribe tu nombre.",
+    "displayNameTooLong": "El nombre es demasiado largo.",
+    "ageConfirmationRequired": "Debes confirmar que tienes 13 años o más."
+  },
+  "errors": {
+    "validation": "Revisa los datos del formulario.",
+    "emailTaken": "Ya existe una cuenta con ese correo.",
+    "invalidCredentials": "Correo o contraseña incorrectos.",
+    "unauthorized": "Tu sesión terminó. Inicia sesión de nuevo.",
+    "forbidden": "No tienes permiso para hacer esto.",
+    "notFound": "No encontramos lo que buscas.",
+    "rateLimited": "Demasiados intentos. Espera un momento e inténtalo de nuevo.",
+    "internal": "Algo salió mal. Inténtalo de nuevo.",
+    "network": "No pudimos conectar con el servidor."
+  }
+}

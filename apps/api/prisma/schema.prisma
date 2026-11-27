@@ -1,0 +1,116 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+enum Role {
+  super_admin
+  pastor
+  leader
+  member
+  visitor
+}
+
+enum Locale {
+  es
+  en
+}
+
+enum Track {
+  exploring
+  growing
+}
+
+enum LanguageMode {
+  es
+  en
+  bilingual
+}
+
+enum ChurchStatus {
+  pending
+  approved
+  suspended
+}
+
+enum Platform {
+  ios
+  android
+}
+
+model User {
+  id           String   @id @default(uuid()) @db.Uuid
+  email        String   @unique
+  passwordHash String   @map("password_hash")
+  displayName  String   @map("display_name")
+  locale       Locale   @default(es)
+  /// Assigned during onboarding; null until the user answers the faith question.
+  track        Track?
+  churchId     String?  @map("church_id") @db.Uuid
+  role         Role     @default(visitor)
+  createdAt    DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt    DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  church        Church?        @relation(fields: [churchId], references: [id], onDelete: SetNull)
+  deviceTokens  DeviceToken[]
+  refreshTokens RefreshToken[]
+
+  @@index([churchId])
+  @@map("users")
+}
+
+model Church {
+  id               String       @id @default(uuid()) @db.Uuid
+  name             String
+  slug             String       @unique
+  city             String
+  country          String
+  languageMode     LanguageMode @default(es) @map("language_mode")
+  joinCode         String       @unique @map("join_code")
+  logoUrl          String?      @map("logo_url")
+  youtubeChannelId String?      @map("youtube_channel_id")
+  givingUrl        String?      @map("giving_url")
+  contactEmail     String       @map("contact_email")
+  status           ChurchStatus @default(pending)
+  createdAt        DateTime     @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt        DateTime     @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  users User[]
+
+  @@map("churches")
+}
+
+model DeviceToken {
+  id        String   @id @default(uuid()) @db.Uuid
+  userId    String   @map("user_id") @db.Uuid
+  expoToken String   @unique @map("expo_token")
+  platform  Platform
+  createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@map("device_tokens")
+}
+
+/// One row per issued refresh token. Rotated on every use; reuse of a revoked
+/// token revokes the whole family for that user.
+model RefreshToken {
+  id         String    @id @default(uuid()) @db.Uuid
+  userId     String    @map("user_id") @db.Uuid
+  expiresAt  DateTime  @map("expires_at") @db.Timestamptz(3)
+  revokedAt  DateTime? @map("revoked_at") @db.Timestamptz(3)
+  replacedBy String?   @map("replaced_by") @db.Uuid
+  createdAt  DateTime  @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt  DateTime  @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@map("refresh_tokens")
+}

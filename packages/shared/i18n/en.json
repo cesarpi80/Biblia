@@ -1,0 +1,65 @@
+{
+  "common": {
+    "appName": "bibleapp",
+    "loading": "Loading…",
+    "comingSoon": "Coming soon",
+    "language": "Language",
+    "spanish": "Español",
+    "english": "English"
+  },
+  "auth": {
+    "loginTitle": "Sign in",
+    "registerTitle": "Create your account",
+    "email": "Email",
+    "password": "Password",
+    "displayName": "Your name",
+    "ageConfirmation": "I confirm I am 13 years of age or older",
+    "loginButton": "Sign in",
+    "registerButton": "Create account",
+    "noAccount": "Don't have an account? Sign up",
+    "haveAccount": "Already have an account? Sign in",
+    "logout": "Sign out",
+    "welcome": "Hi, {{name}}"
+  },
+  "nav": {
+    "today": "Today",
+    "studies": "Studies",
+    "church": "My church",
+    "profile": "Profile"
+  },
+  "profile": {
+    "email": "Email",
+    "role": "Role",
+    "roles": {
+      "super_admin": "Super administrator",
+      "pastor": "Pastor",
+      "leader": "Leader",
+      "member": "Member",
+      "visitor": "Visitor"
+    }
+  },
+  "web": {
+    "dashboardTitle": "Dashboard",
+    "dashboardIntro": "This is where you will manage your church and your series."
+  },
+  "validation": {
+    "emailInvalid": "Enter a valid email.",
+    "passwordRequired": "Enter your password.",
+    "passwordTooShort": "Password must be at least 8 characters.",
+    "passwordTooLong": "Password is too long.",
+    "displayNameRequired": "Enter your name.",
+    "displayNameTooLong": "Name is too long.",
+    "ageConfirmationRequired": "You must confirm you are 13 or older."
+  },
+  "errors": {
+    "validation": "Please check the form.",
+    "emailTaken": "An account with that email already exists.",
+    "invalidCredentials": "Incorrect email or password.",
+    "unauthorized": "Your session ended. Please sign in again.",
+    "forbidden": "You don't have permission to do this.",
+    "notFound": "We couldn't find what you're looking for.",
+    "rateLimited": "Too many attempts. Please wait a moment and try again.",
+    "internal": "Something went wrong. Please try again.",
+    "network": "We couldn't reach the server."
+  }
+}

@@ -1,0 +1,17 @@
+node_modules/
+dist/
+build/
+.next/
+.expo/
+.turbo/
+coverage/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+apps/api/src/generated/
+apps/mobile/ios/
+apps/mobile/android/
+next-env.d.ts
+.DS_Store
+Thumbs.db
