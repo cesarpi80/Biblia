@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import { redirect } from 'next/navigation';
 import { logoutAction } from '@/app/actions';
 import { getT } from '@/lib/i18n';
@@ -28,6 +29,11 @@ export default async function DashboardPage() {
           <dt>{t('profile.role')}</dt>
           <dd>{t(`profile.roles.${user.role}`)}</dd>
         </dl>
+        {user.role === 'super_admin' ? (
+          <nav className={styles.nav}>
+            <Link href="/dashboard/bible-usage">{t('web.bibleUsageLink')}</Link>
+          </nav>
+        ) : null}
       </main>
     </div>
   );

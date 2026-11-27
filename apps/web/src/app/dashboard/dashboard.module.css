@@ -55,3 +55,12 @@
   margin: 0;
   font-weight: 600;
 }
+
+.nav {
+  margin-top: calc(var(--space) * 6);
+}
+
+.nav a {
+  color: var(--color-community);
+  font-weight: 600;
+}
