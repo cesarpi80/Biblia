@@ -40,7 +40,9 @@
   },
   "web": {
     "dashboardTitle": "Panel",
-    "dashboardIntro": "Desde aquí administrarás tu iglesia y tus series."
+    "dashboardIntro": "Desde aquí administrarás tu iglesia y tus series.",
+    "bibleUsageLink": "Uso de la API bíblica",
+    "backToDashboard": "Volver al panel"
   },
   "validation": {
     "emailInvalid": "Escribe un correo válido.",
@@ -49,7 +51,8 @@
     "passwordTooLong": "La contraseña es demasiado larga.",
     "displayNameRequired": "Escribe tu nombre.",
     "displayNameTooLong": "El nombre es demasiado largo.",
-    "ageConfirmationRequired": "Debes confirmar que tienes 13 años o más."
+    "ageConfirmationRequired": "Debes confirmar que tienes 13 años o más.",
+    "passageRefInvalid": "La referencia no es válida (ejemplo: MAT.6.25-MAT.6.34)."
   },
   "errors": {
     "validation": "Revisa los datos del formulario.",
@@ -61,5 +64,50 @@
     "rateLimited": "Demasiados intentos. Espera un momento e inténtalo de nuevo.",
     "internal": "Algo salió mal. Inténtalo de nuevo.",
     "network": "No pudimos conectar con el servidor."
+  },
+  "bibleUsage": {
+    "title": "Uso de la API bíblica",
+    "month": "Mes {{month}}",
+    "used": "Llamadas usadas",
+    "ofLimit": "de {{limit}} (tope propio)",
+    "planLimit": "Plan Starter: {{limit}} al mes",
+    "projected": "Proyección al cierre del mes",
+    "worstCase": "Peor caso mensual",
+    "worstCaseHint": "{{pairs}} pares pasaje-versión, hasta 2 renovaciones al mes",
+    "capacity": "Series que aún caben",
+    "capacityHint": "Series de 5 días con 5 pasajes por día",
+    "versions": "Versiones",
+    "version": "Versión",
+    "configured": "Configurada",
+    "notConfigured": "Sin configurar",
+    "cachedPassages": "Pasajes en caché",
+    "maxBlock": "Bloque consecutivo mayor",
+    "copyright": "Copyright",
+    "noCopyright": "Aún sin descargar",
+    "stale": "Pasajes vencidos (más de 30 días)",
+    "fums": "Cola de FUMS",
+    "fumsPending": "Pendientes",
+    "fumsFailed": "Fallidos",
+    "fumsSent24h": "Enviados en 24 horas",
+    "runs": "Bitácora de sincronizaciones",
+    "noRuns": "Todavía no hay sincronizaciones.",
+    "kind": "Tipo",
+    "status": "Estado",
+    "planned": "Planeadas",
+    "made": "Hechas",
+    "started": "Inicio",
+    "kinds": {
+      "scheduled": "Diaria",
+      "publish": "Al publicar",
+      "manual": "Manual"
+    },
+    "statuses": {
+      "running": "En curso",
+      "completed": "Completa",
+      "completed_with_errors": "Completa con errores",
+      "skipped_budget": "Omitida por presupuesto",
+      "skipped_not_configured": "Omitida: API sin configurar",
+      "failed": "Falló"
+    }
   }
 }

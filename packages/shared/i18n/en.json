@@ -40,7 +40,9 @@
   },
   "web": {
     "dashboardTitle": "Dashboard",
-    "dashboardIntro": "This is where you will manage your church and your series."
+    "dashboardIntro": "This is where you will manage your church and your series.",
+    "bibleUsageLink": "Bible API usage",
+    "backToDashboard": "Back to dashboard"
   },
   "validation": {
     "emailInvalid": "Enter a valid email.",
@@ -49,7 +51,8 @@
     "passwordTooLong": "Password is too long.",
     "displayNameRequired": "Enter your name.",
     "displayNameTooLong": "Name is too long.",
-    "ageConfirmationRequired": "You must confirm you are 13 or older."
+    "ageConfirmationRequired": "You must confirm you are 13 or older.",
+    "passageRefInvalid": "The reference is not valid (example: MAT.6.25-MAT.6.34)."
   },
   "errors": {
     "validation": "Please check the form.",
@@ -61,5 +64,50 @@
     "rateLimited": "Too many attempts. Please wait a moment and try again.",
     "internal": "Something went wrong. Please try again.",
     "network": "We couldn't reach the server."
+  },
+  "bibleUsage": {
+    "title": "Bible API usage",
+    "month": "Month {{month}}",
+    "used": "Calls used",
+    "ofLimit": "of {{limit}} (our own cap)",
+    "planLimit": "Starter plan: {{limit}} per month",
+    "projected": "Projected by month end",
+    "worstCase": "Monthly worst case",
+    "worstCaseHint": "{{pairs}} passage-version pairs, up to 2 refreshes a month",
+    "capacity": "Series that still fit",
+    "capacityHint": "5-day series with 5 passages a day",
+    "versions": "Versions",
+    "version": "Version",
+    "configured": "Configured",
+    "notConfigured": "Not configured",
+    "cachedPassages": "Cached passages",
+    "maxBlock": "Largest consecutive block",
+    "copyright": "Copyright",
+    "noCopyright": "Not downloaded yet",
+    "stale": "Stale passages (over 30 days)",
+    "fums": "FUMS queue",
+    "fumsPending": "Pending",
+    "fumsFailed": "Failed",
+    "fumsSent24h": "Sent in the last 24 hours",
+    "runs": "Sync log",
+    "noRuns": "No syncs yet.",
+    "kind": "Type",
+    "status": "Status",
+    "planned": "Planned",
+    "made": "Made",
+    "started": "Started",
+    "kinds": {
+      "scheduled": "Daily",
+      "publish": "On publish",
+      "manual": "Manual"
+    },
+    "statuses": {
+      "running": "Running",
+      "completed": "Completed",
+      "completed_with_errors": "Completed with errors",
+      "skipped_budget": "Skipped: budget",
+      "skipped_not_configured": "Skipped: API not configured",
+      "failed": "Failed"
+    }
   }
 }
