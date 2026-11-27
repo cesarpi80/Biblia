@@ -1,5 +1,11 @@
 import { z } from 'zod';
 
+/** Empty strings in .env count as "not set". */
+const optionalString = z
+  .string()
+  .optional()
+  .transform((value) => (value?.trim() ? value.trim() : undefined));
+
 const envSchema = z
   .object({
     NODE_ENV: z.enum(['development', 'test', 'production']).default('development'),
@@ -8,6 +14,13 @@ const envSchema = z
     JWT_ACCESS_SECRET: z.string().min(32),
     JWT_REFRESH_SECRET: z.string().min(32),
     BIBLE_API_MONTHLY_HARD_LIMIT: z.coerce.number().int().positive().default(4500),
+    // API.Bible may be left unconfigured; the sync then records a skipped run.
+    API_BIBLE_KEY: optionalString,
+    API_BIBLE_BASE_URL: optionalString
+      .transform((value) => value ?? 'https://rest.api.bible/v1')
+      .pipe(z.url()),
+    API_BIBLE_ID_RVR1960: optionalString,
+    API_BIBLE_ID_KJV: optionalString,
     FEATURE_GIVING_LINK: z
       .enum(['true', 'false'])
       .default('false')

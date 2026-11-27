@@ -10,5 +10,10 @@ export const testEnv: Env = {
   JWT_ACCESS_SECRET: 'test-access-secret-test-access-secret-0001',
   JWT_REFRESH_SECRET: 'test-refresh-secret-test-refresh-secret-0002',
   BIBLE_API_MONTHLY_HARD_LIMIT: 4500,
+  // Tests never reach the real API.Bible: clients get a fake fetch.
+  API_BIBLE_KEY: 'test-key',
+  API_BIBLE_BASE_URL: 'https://api-bible.test/v1',
+  API_BIBLE_ID_RVR1960: 'test-rvr1960',
+  API_BIBLE_ID_KJV: 'test-kjv',
   FEATURE_GIVING_LINK: false,
 };

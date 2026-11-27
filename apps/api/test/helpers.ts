@@ -31,7 +31,8 @@ export async function closeTestContext({ app, db }: TestContext): Promise<void> 
 
 export async function resetDb(db: Db): Promise<void> {
   await db.$executeRawUnsafe(
-    'TRUNCATE TABLE refresh_tokens, device_tokens, users, churches RESTART IDENTITY CASCADE',
+    `TRUNCATE TABLE refresh_tokens, device_tokens, users, churches, passage_cache, passages,
+      bible_versions, bible_api_calls, bible_sync_runs, fums_queue RESTART IDENTITY CASCADE`,
   );
 }
 

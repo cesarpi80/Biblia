@@ -114,3 +114,138 @@ model RefreshToken {
   @@index([userId])
   @@map("refresh_tokens")
 }
+
+// ---------------------------------------------------------------------------
+// Bible cache (CLAUDE.md sections 3 and 8). The only scripture text in the
+// database is what API.Bible returns, stored in passage_cache.
+// ---------------------------------------------------------------------------
+
+enum BibleVersionCode {
+  RVR1960
+  KJV
+}
+
+enum Testament {
+  OT
+  NT
+}
+
+enum BibleSyncKind {
+  scheduled
+  publish
+  manual
+}
+
+enum BibleSyncStatus {
+  running
+  completed
+  completed_with_errors
+  skipped_budget
+  skipped_not_configured
+  failed
+}
+
+model BibleVersion {
+  id            String           @id @default(uuid()) @db.Uuid
+  code          BibleVersionCode @unique
+  apiBibleId    String           @map("api_bible_id")
+  language      Locale
+  /// Copyright notice as returned by API.Bible; null until the first fetch.
+  copyrightText String?          @map("copyright_text")
+  active        Boolean          @default(true)
+  createdAt     DateTime         @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt     DateTime         @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  cache PassageCache[]
+
+  @@map("bible_versions")
+}
+
+model Passage {
+  id           String    @id @default(uuid()) @db.Uuid
+  /// API.Bible passage id, e.g. MAT.6.25-MAT.6.34.
+  reference    String    @unique
+  testament    Testament
+  verseCount   Int       @map("verse_count")
+  /// Parsed from `reference`; used to measure consecutive cached blocks.
+  bookCode     String    @map("book_code")
+  startChapter Int       @map("start_chapter")
+  startVerse   Int       @map("start_verse")
+  endChapter   Int       @map("end_chapter")
+  endVerse     Int       @map("end_verse")
+  createdAt    DateTime  @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt    DateTime  @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  cache PassageCache[]
+
+  @@map("passages")
+}
+
+model PassageCache {
+  id             String   @id @default(uuid()) @db.Uuid
+  passageId      String   @map("passage_id") @db.Uuid
+  bibleVersionId String   @map("bible_version_id") @db.Uuid
+  /// Passage body exactly as API.Bible returned it (content-type=json).
+  content        Json
+  /// Verse count reported by API.Bible for this version.
+  verseCount     Int      @map("verse_count")
+  fumsToken      String?  @map("fums_token")
+  fetchedAt      DateTime @map("fetched_at") @db.Timestamptz(3)
+  createdAt      DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt      DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  passage      Passage      @relation(fields: [passageId], references: [id], onDelete: Cascade)
+  bibleVersion BibleVersion @relation(fields: [bibleVersionId], references: [id], onDelete: Cascade)
+
+  @@unique([passageId, bibleVersionId])
+  @@index([bibleVersionId, fetchedAt])
+  @@map("passage_cache")
+}
+
+/// Real calls made to API.Bible per calendar month (UTC), retries included.
+model BibleApiCall {
+  id        String   @id @default(uuid()) @db.Uuid
+  /// YYYY-MM
+  month     String   @unique
+  count     Int      @default(0)
+  createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  @@map("bible_api_calls")
+}
+
+model BibleSyncRun {
+  id           String          @id @default(uuid()) @db.Uuid
+  kind         BibleSyncKind
+  status       BibleSyncStatus @default(running)
+  plannedCalls Int             @default(0) @map("planned_calls")
+  madeCalls    Int             @default(0) @map("made_calls")
+  /// Breakdown shown to the super admin: due pairs, budget, failures.
+  details      Json            @default("{}")
+  startedAt    DateTime        @default(now()) @map("started_at") @db.Timestamptz(3)
+  finishedAt   DateTime?       @map("finished_at") @db.Timestamptz(3)
+  createdAt    DateTime        @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt    DateTime        @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  @@index([startedAt])
+  @@map("bible_sync_runs")
+}
+
+/// Scripture views waiting to be reported to FUMS.
+model FumsQueue {
+  id        String    @id @default(uuid()) @db.Uuid
+  fumsToken String    @map("fums_token")
+  /// SHA-256 of the user id; never the raw id.
+  userRef   String    @map("user_ref")
+  deviceId  String    @map("device_id")
+  sessionId String    @map("session_id")
+  viewedAt  DateTime  @map("viewed_at") @db.Timestamptz(3)
+  sentAt    DateTime? @map("sent_at") @db.Timestamptz(3)
+  attempts  Int       @default(0)
+  failedAt  DateTime? @map("failed_at") @db.Timestamptz(3)
+  createdAt DateTime  @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt DateTime  @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  @@index([sentAt, failedAt, viewedAt])
+  @@map("fums_queue")
+}

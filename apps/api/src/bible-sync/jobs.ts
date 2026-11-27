@@ -1,0 +1,51 @@
+import type { FastifyBaseLogger } from 'fastify';
+import type { PgBoss } from 'pg-boss';
+import { z } from 'zod';
+import type { Db } from '../db';
+import { dispatchFums } from './fums';
+import type { BibleSyncService } from './sync';
+
+/** One queue for every sync so runs never overlap on the cache or the quota. */
+export const BIBLE_SYNC_QUEUE = 'bible-sync';
+export const FUMS_DISPATCH_QUEUE = 'fums-dispatch';
+
+const syncJobSchema = z.discriminatedUnion('kind', [
+  z.object({ kind: z.literal('scheduled') }),
+  z.object({ kind: z.literal('manual') }),
+  z.object({ kind: z.literal('publish'), passageIds: z.array(z.uuid()).min(1) }),
+]);
+export type BibleSyncJob = z.infer<typeof syncJobSchema>;
+
+export interface RegisterJobsOptions {
+  boss: PgBoss;
+  db: Db;
+  sync: BibleSyncService;
+  logger: Pick<FastifyBaseLogger, 'info' | 'warn' | 'error'>;
+}
+
+export async function registerBibleJobs({
+  boss,
+  db,
+  sync,
+  logger,
+}: RegisterJobsOptions): Promise<void> {
+  // The sync retries API calls itself; a job retry would spend the budget twice.
+  await boss.createQueue(BIBLE_SYNC_QUEUE, { policy: 'singleton', retryLimit: 0 });
+  await boss.createQueue(FUMS_DISPATCH_QUEUE, { policy: 'exclusive' });
+
+  await boss.schedule(BIBLE_SYNC_QUEUE, '0 3 * * *', { kind: 'scheduled' }, { tz: 'UTC' });
+  await boss.schedule(FUMS_DISPATCH_QUEUE, '*/10 * * * *', null, { tz: 'UTC' });
+
+  await boss.work(BIBLE_SYNC_QUEUE, async (jobs) => {
+    for (const job of jobs) {
+      const data = syncJobSchema.parse(job.data);
+      if (data.kind === 'publish') await sync.syncPassages(data.passageIds);
+      else await sync.run(data.kind);
+    }
+  });
+
+  await boss.work(FUMS_DISPATCH_QUEUE, async () => {
+    const result = await dispatchFums({ db });
+    if (result.sent || result.failed) logger.info(result, 'FUMS dispatch');
+  });
+}

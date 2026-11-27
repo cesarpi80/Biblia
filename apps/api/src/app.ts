@@ -7,12 +7,16 @@ import {
 } from 'fastify-type-provider-zod';
 import { z } from 'zod';
 import { AuthService } from './auth/service';
+import { PassageCacheStore } from './bible-sync/cache-store';
+import { QuotaGuard } from './bible-sync/quota';
+import { allPassagesProvider, type RequiredPassagesProvider } from './bible-sync/required-passages';
 import { TokenService } from './auth/tokens';
 import type { Db } from './db';
 import type { Env } from './env';
 import { authPlugin } from './plugins/auth';
 import { registerErrorHandling } from './plugins/errors';
 import { authRoutes } from './routes/auth';
+import { bibleRoutes } from './routes/bible';
 
 const WRITE_METHODS = new Set(['POST', 'PUT', 'PATCH', 'DELETE']);
 
@@ -33,6 +37,8 @@ export interface BuildAppOptions {
   db: Db;
   logger?: FastifyServerOptions['logger'];
   rateLimits?: Partial<RateLimits>;
+  /** Passages the bible cache must hold (Phase 2 wires published series). */
+  requiredPassages?: RequiredPassagesProvider;
   /** Extra routes registered after the core ones (used by tests). */
   extraRoutes?: (app: FastifyInstance) => Promise<void> | void;
 }
@@ -73,6 +79,13 @@ export async function buildApp(options: BuildAppOptions): Promise<FastifyInstanc
     db: options.db,
     authService: new AuthService(options.db, tokens),
     credentialAttemptsPerMinute: limits.credentialAttemptsPerMinute,
+  });
+
+  await app.register(bibleRoutes, {
+    db: options.db,
+    quota: new QuotaGuard(options.db, options.env.BIBLE_API_MONTHLY_HARD_LIMIT),
+    store: new PassageCacheStore(options.db),
+    requiredPassages: options.requiredPassages ?? allPassagesProvider,
   });
 
   if (options.extraRoutes) await options.extraRoutes(app);
