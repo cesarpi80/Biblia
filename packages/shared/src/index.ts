@@ -5,3 +5,5 @@ export * from './i18n';
 export * from './bible/books';
 export * from './bible/reference';
 export * from './schemas/bible';
+export * from './schemas/studies';
+export * from './schemas/studies-api';

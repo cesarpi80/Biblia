@@ -1,4 +1,5 @@
 import { z } from 'zod';
+import { seriesIssueSchema } from './studies';
 
 /** API error codes double as i18n keys under `errors.*`. */
 export const API_ERROR_CODES = [
@@ -10,6 +11,10 @@ export const API_ERROR_CODES = [
   'errors.notFound',
   'errors.rateLimited',
   'errors.internal',
+  'errors.conflict',
+  'errors.seriesInvalid',
+  'errors.churchMonthlyLimit',
+  'errors.bibleBudgetExceeded',
 ] as const;
 export const apiErrorCodeSchema = z.enum(API_ERROR_CODES);
 export type ApiErrorCode = z.infer<typeof apiErrorCodeSchema>;
@@ -19,6 +24,8 @@ export const apiErrorSchema = z.object({
     code: apiErrorCodeSchema,
     /** Field-level validation messages (i18n keys), keyed by field path. */
     fields: z.record(z.string(), z.string()).optional(),
+    /** Series rule violations when publishing (errors.seriesInvalid). */
+    issues: z.array(seriesIssueSchema).optional(),
   }),
 });
 export type ApiError = z.infer<typeof apiErrorSchema>;

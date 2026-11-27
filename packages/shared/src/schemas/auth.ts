@@ -52,6 +52,9 @@ export const publicUserSchema = z.object({
   track: trackSchema.nullable(),
   role: roleSchema,
   churchId: z.uuid().nullable(),
+  /** Local "HH:MM" for the daily study reminder; null when off. */
+  reminderTime: z.string().nullable(),
+  timeZone: z.string(),
 });
 export type PublicUser = z.infer<typeof publicUserSchema>;
 
