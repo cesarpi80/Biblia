@@ -1,0 +1,57 @@
+.shell {
+  min-height: 100vh;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: calc(var(--space) * 3) calc(var(--space) * 6);
+  background: var(--color-community);
+  color: var(--color-on-accent);
+}
+
+.brand {
+  font-weight: 700;
+}
+
+.logout {
+  min-height: var(--touch-min);
+  padding: 0 calc(var(--space) * 4);
+  border: 1px solid var(--color-on-accent);
+  border-radius: var(--radius-button);
+  background: transparent;
+  color: var(--color-on-accent);
+  font: inherit;
+  cursor: pointer;
+}
+
+.main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: calc(var(--space) * 8) calc(var(--space) * 6);
+}
+
+.intro {
+  color: var(--color-text-secondary);
+}
+
+.card {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: calc(var(--space) * 2) calc(var(--space) * 6);
+  max-width: 480px;
+  padding: calc(var(--space) * 6);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+}
+
+.card dt {
+  color: var(--color-text-secondary);
+}
+
+.card dd {
+  margin: 0;
+  font-weight: 600;
+}

@@ -1,0 +1,111 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--space) * 4);
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--space) * 1.5);
+}
+
+.label {
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.input {
+  min-height: var(--touch-min);
+  padding: 0 calc(var(--space) * 3);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-input);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font: inherit;
+}
+
+.input:focus-visible,
+.checkbox:focus-visible,
+.primaryButton:focus-visible,
+.languageButton:focus-visible {
+  outline: 2px solid var(--color-community);
+  outline-offset: 2px;
+}
+
+.input[aria-invalid='true'] {
+  border-color: var(--color-danger);
+}
+
+.fieldError,
+.formError {
+  margin: 0;
+  font-size: var(--font-size-sm);
+  color: var(--color-danger);
+}
+
+.checkboxRow {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--space) * 2);
+  min-height: var(--touch-min);
+  font-size: var(--font-size-sm);
+  color: var(--color-text);
+}
+
+.checkbox {
+  width: 20px;
+  height: 20px;
+  accent-color: var(--color-community);
+}
+
+.primaryButton {
+  height: var(--button-height);
+  border: none;
+  border-radius: var(--radius-button);
+  background: var(--color-community);
+  color: var(--color-on-accent);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.primaryButton:hover {
+  background: var(--color-community-dark);
+}
+
+.primaryButton:disabled {
+  opacity: 0.7;
+  cursor: progress;
+}
+
+.link {
+  align-self: center;
+  font-size: var(--font-size-sm);
+  color: var(--color-community);
+}
+
+.languageSwitcher {
+  display: flex;
+  justify-content: center;
+  gap: calc(var(--space) * 2);
+}
+
+.languageButton {
+  min-height: var(--touch-min);
+  padding: 0 calc(var(--space) * 4);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-button);
+  background: var(--color-surface);
+  color: var(--color-text-secondary);
+  font: inherit;
+  cursor: pointer;
+}
+
+.languageButton[aria-pressed='true'] {
+  border-color: var(--color-community);
+  background: var(--color-community-soft);
+  color: var(--color-community-dark);
+  font-weight: 600;
+}
