@@ -29,11 +29,14 @@ export default async function DashboardPage() {
           <dt>{t('profile.role')}</dt>
           <dd>{t(`profile.roles.${user.role}`)}</dd>
         </dl>
-        {user.role === 'super_admin' ? (
-          <nav className={styles.nav}>
+        <nav className={styles.nav}>
+          {user.role === 'super_admin' || (user.role === 'pastor' && user.churchId) ? (
+            <Link href="/dashboard/series">{t('editor.link')}</Link>
+          ) : null}
+          {user.role === 'super_admin' ? (
             <Link href="/dashboard/bible-usage">{t('web.bibleUsageLink')}</Link>
-          </nav>
-        ) : null}
+          ) : null}
+        </nav>
       </main>
     </div>
   );

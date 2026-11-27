@@ -290,6 +290,7 @@
     "preview": "Vista previa",
     "previewLanguage": "Idioma de la vista previa",
     "previewPassage": "El texto bíblico aparece en la app.",
-    "unsaved": "Cambios sin guardar"
+    "unsaved": "Cambios sin guardar",
+    "confirmDelete": "¿Eliminar este borrador? No se puede deshacer."
   }
 }

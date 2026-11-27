@@ -27,3 +27,8 @@ export const getCurrentUser = cache(async (): Promise<PublicUser | null> => {
   const result = await apiRequest('/me', { accessToken, schema: meResponseSchema });
   return result.ok ? result.data.user : null;
 });
+
+/** Access token for server-side API calls; renewed by proxy.ts before it expires. */
+export async function getAccessToken(): Promise<string | undefined> {
+  return (await cookies()).get(ACCESS_COOKIE)?.value;
+}

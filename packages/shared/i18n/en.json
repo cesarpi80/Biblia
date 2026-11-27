@@ -290,6 +290,7 @@
     "preview": "Preview",
     "previewLanguage": "Preview language",
     "previewPassage": "The Bible text appears in the app.",
-    "unsaved": "Unsaved changes"
+    "unsaved": "Unsaved changes",
+    "confirmDelete": "Delete this draft? This cannot be undone."
   }
 }

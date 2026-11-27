@@ -57,6 +57,9 @@
 }
 
 .nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: calc(var(--space) * 6);
   margin-top: calc(var(--space) * 6);
 }
 
