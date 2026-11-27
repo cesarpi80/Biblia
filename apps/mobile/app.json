@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "bibleapp",
+    "slug": "bibleapp",
+    "scheme": "bibleapp",
+    "version": "0.0.0",
+    "orientation": "default",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "requireFullScreen": false,
+      "bundleIdentifier": "com.pinolsoftware.bibleapp"
+    },
+    "android": {
+      "package": "com.pinolsoftware.bibleapp"
+    },
+    "plugins": ["expo-router", "expo-secure-store", "expo-localization", "expo-font"],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
