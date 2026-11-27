@@ -20,6 +20,8 @@ export function toPublicUser(user: User): PublicUser {
     track: user.track,
     role: user.role,
     churchId: user.churchId,
+    reminderTime: user.reminderTime,
+    timeZone: user.timeZone,
   };
 }
 

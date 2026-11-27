@@ -1,10 +1,12 @@
-import type { ApiErrorCode } from '@bibleapp/shared';
+import type { ApiErrorCode, SeriesIssue } from '@bibleapp/shared';
 
 /** Expected, user-facing failure. The code is an i18n key the client translates. */
 export class AppError extends Error {
   constructor(
     readonly statusCode: number,
     readonly code: ApiErrorCode,
+    /** Series rule violations, sent with errors.seriesInvalid. */
+    readonly issues?: SeriesIssue[],
   ) {
     super(code);
     this.name = 'AppError';

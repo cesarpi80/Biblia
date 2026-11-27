@@ -9,6 +9,7 @@ export const testEnv: Env = {
   DATABASE_URL: TEST_DATABASE_URL,
   JWT_ACCESS_SECRET: 'test-access-secret-test-access-secret-0001',
   JWT_REFRESH_SECRET: 'test-refresh-secret-test-refresh-secret-0002',
+  DATA_ENCRYPTION_KEY: '0f'.repeat(32),
   BIBLE_API_MONTHLY_HARD_LIMIT: 4500,
   // Tests never reach the real API.Bible: clients get a fake fetch.
   API_BIBLE_KEY: 'test-key',

@@ -4,9 +4,13 @@ import type { Passage } from '../generated/prisma/client';
 /** Passages the cache must hold: those used by published series. */
 export type RequiredPassagesProvider = (db: Db) => Promise<Passage[]>;
 
-/**
- * Phase 1 stand-in until series exist (Phase 2): every row in `passages` is
- * considered in use. Phase 2 replaces it with a query over published series.
- */
+/** Passages cited by any block of a published series. */
+export const publishedSeriesPassagesProvider: RequiredPassagesProvider = (db) =>
+  db.passage.findMany({
+    where: { blocks: { some: { block: { day: { series: { status: 'published' } } } } } },
+    orderBy: { reference: 'asc' },
+  });
+
+/** Every row in `passages`; used by tests that exercise the sync without series. */
 export const allPassagesProvider: RequiredPassagesProvider = (db) =>
   db.passage.findMany({ orderBy: { reference: 'asc' } });

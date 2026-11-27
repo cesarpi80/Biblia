@@ -4,7 +4,7 @@ import type { Env } from '../env';
 import { PassageCacheStore } from './cache-store';
 import { BibleApiClient } from './client';
 import { QuotaGuard } from './quota';
-import { allPassagesProvider } from './required-passages';
+import { publishedSeriesPassagesProvider } from './required-passages';
 import { BibleSyncService } from './sync';
 
 export interface BibleEngine {
@@ -30,7 +30,7 @@ export function createBibleEngine(
     client,
     quota,
     store,
-    requiredPassages: allPassagesProvider,
+    requiredPassages: publishedSeriesPassagesProvider,
     versionIds: { RVR1960: env.API_BIBLE_ID_RVR1960, KJV: env.API_BIBLE_ID_KJV },
     ...(logger ? { logger } : {}),
   });

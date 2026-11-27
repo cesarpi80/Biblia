@@ -1,0 +1,1334 @@
+{
+  "topicSlug": "anxiety",
+  "series": [
+    {
+      "track": "exploring",
+      "title": {
+        "es": "Cuando la ansiedad no te deja en paz",
+        "en": "When Anxiety Won't Leave You Alone"
+      },
+      "summary": {
+        "es": "Cinco días para mirar la ansiedad de frente, sin juicios y sin respuestas fáciles. Leerás textos antiguos que hablan con sorprendente honestidad del miedo y la preocupación, y descubrirás pasos sencillos para encontrar un poco de calma. No necesitas creer nada de antemano; solo trae tus preguntas.",
+        "en": "Five days to look anxiety in the eye, without judgment and without easy answers. You'll read ancient texts that speak with surprising honesty about fear and worry, and you'll find simple steps toward a little calm. You don't need to believe anything first. Just bring your questions."
+      },
+      "days": [
+        {
+          "title": { "es": "Ponerle nombre a lo que sientes", "en": "Naming What You Feel" },
+          "minutes": 10,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "Son las dos de la mañana y tu mente no se apaga. Repasas la conversación de ayer, la cuenta que vence el viernes, ese malestar que no le has contado a nadie. Por fuera todo parece normal, pero por dentro sientes que algo te aprieta el pecho. Si te suena conocido, no eres la única persona que lo vive."
+                },
+                "en": {
+                  "text": "It's 2 a.m. and your mind won't switch off. You replay yesterday's conversation, the bill due on Friday, the worry you haven't told anyone about. On the outside everything looks fine, but inside something is squeezing your chest. If that sounds familiar, you're not the only one."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Este poema tiene unos tres mil años. Fíjate en las preguntas que hace su autor y en cómo cambia su tono al final."
+                },
+                "en": {
+                  "intro": "This poem is about three thousand years old. Notice the questions its author asks and how his tone shifts at the end."
+                }
+              },
+              "passages": ["PSA.13.1-PSA.13.6"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "La Biblia no esconde la angustia",
+                  "body": "Mucha gente piensa que la Biblia es un libro de personas que nunca dudan ni tienen miedo. En realidad está llena de voces que se quejan, preguntan y se sienten abandonadas. El autor de este poema no finge estar bien: primero pone en palabras lo que siente y solo después encuentra un punto de apoyo. Ponerle nombre a la ansiedad no es debilidad; es el primer paso para dejar de cargarla a solas. Y algo importante: si la ansiedad te sobrepasa o tienes pensamientos de hacerte daño, busca hoy mismo ayuda profesional o habla con alguien de tu confianza. Pedir ayuda también es un acto de valentía."
+                },
+                "en": {
+                  "title": "The Bible doesn't hide distress",
+                  "body": "A lot of people assume the Bible is a book about people who never doubt and are never afraid. It's actually full of voices that complain, ask hard questions and feel abandoned. The author of this poem doesn't pretend to be okay: first he puts what he feels into words, and only then does he find something solid to stand on. Naming your anxiety isn't weakness; it's the first step toward not carrying it alone. And one important thing: if anxiety feels overwhelming or you're having thoughts of hurting yourself, please reach out today to a professional or to someone you trust. Asking for help takes courage too."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "choice",
+              "content": {
+                "es": {
+                  "question": "Cuando aparece la ansiedad, ¿dónde la sientes más?",
+                  "options": [
+                    "En el cuerpo: el pecho, el estómago, el sueño",
+                    "En la mente: pensamientos que no se detienen",
+                    "En las emociones: irritación, tristeza o miedo",
+                    "En lo que hago: evito cosas o me aíslo",
+                    "Un poco de todo"
+                  ]
+                },
+                "en": {
+                  "question": "When anxiety shows up, where do you feel it most?",
+                  "options": [
+                    "In my body: my chest, my stomach, my sleep",
+                    "In my mind: thoughts that won't stop",
+                    "In my emotions: irritability, sadness or fear",
+                    "In what I do: I avoid things or pull away from people",
+                    "A little of everything"
+                  ]
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Un grupo de pescadores con experiencia, una tormenta repentina y alguien que duerme en la barca."
+                },
+                "en": {
+                  "intro": "A crew of experienced fishermen, a sudden storm, and someone asleep in the boat."
+                }
+              },
+              "passages": ["MRK.4.35-MRK.4.41"]
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "En el primer texto alguien quisiera escapar lejos de todo; en el segundo, Jesús siente una angustia tan intensa que se le nota en el cuerpo. ¿Qué te dice que incluso él haya pasado por algo así?"
+                },
+                "en": {
+                  "question": "In the first text someone wishes they could escape far away from it all; in the second, Jesus feels anguish so intense it shows in his body. What does it tell you that even he went through something like this?"
+                }
+              },
+              "passages": ["PSA.55.4-PSA.55.8", "LUK.22.39-LUK.22.44"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "Escribe, sin filtro, qué es lo que más te preocupa en este momento. Nadie más va a leerlo."
+                },
+                "en": {
+                  "prompt": "Write down, without filtering it, what worries you most right now. No one else will read it."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Hoy, cuando notes que la ansiedad sube, detente un momento y di en voz baja: «Estoy sintiendo ansiedad por...». Solo nómbrala, sin juzgarte. Observa si algo cambia."
+                },
+                "en": {
+                  "text": "Today, when you notice anxiety rising, pause for a moment and say quietly, “I'm feeling anxious about...” Just name it, without judging yourself. Notice whether anything shifts."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "memory",
+              "content": {
+                "es": {
+                  "intro": "Una frase breve para llevar contigo cuando tengas miedo. Practícala hasta poder decirla sin mirar."
+                },
+                "en": {
+                  "intro": "A short line to carry with you when you're afraid. Practice it until you can say it without looking."
+                }
+              },
+              "passages": ["PSA.56.3-PSA.56.3"]
+            }
+          ]
+        },
+        {
+          "title": {
+            "es": "Lo que está en tus manos y lo que no",
+            "en": "What's in Your Hands and What Isn't"
+          },
+          "minutes": 10,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "Revisas el teléfono por quinta vez esperando un mensaje que no llega. Haces planes para todos los escenarios posibles, incluso los más improbables. Al final del día estás agotado, y nada de lo que temías ha pasado todavía."
+                },
+                "en": {
+                  "text": "You check your phone for the fifth time, waiting for a message that doesn't come. You plan for every possible scenario, even the most unlikely ones. By the end of the day you're exhausted, and nothing you feared has actually happened yet."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Jesús le habla a gente común, preocupada por la comida y la ropa. Pon atención a los ejemplos de la naturaleza que usa."
+                },
+                "en": {
+                  "intro": "Jesus is talking to ordinary people who are worried about food and clothes. Pay attention to the examples from nature he uses."
+                }
+              },
+              "passages": ["MAT.6.25-MAT.6.34"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "Preocuparte no te da control",
+                  "body": "La preocupación promete algo que no puede cumplir: nos hace sentir que, si pensamos lo suficiente en un problema, lo tendremos bajo control. Jesús señala algo sencillo y honesto: darle vueltas a un asunto no te da más tiempo ni más fuerza. No dice que los problemas no existan ni que no debas planear. Te invita a distinguir entre lo que puedes hacer hoy y lo que, sencillamente, no está en tus manos."
+                },
+                "en": {
+                  "title": "Worry doesn't give you control",
+                  "body": "Worry makes a promise it can't keep: it makes us feel that if we think about a problem hard enough, we'll have it under control. Jesus points out something simple and honest: turning something over and over in your head doesn't give you more time or more strength. He isn't saying problems aren't real or that you shouldn't plan. He's inviting you to tell the difference between what you can do today and what simply isn't in your hands."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "reveal",
+              "content": {
+                "es": {
+                  "question": "Si preocuparse no resuelve nada, ¿por qué cuesta tanto dejar de hacerlo?",
+                  "answer": "Porque se siente como responsabilidad. Muchas personas temen que, si dejan de preocuparse, van a descuidar algo importante. Pero hay una diferencia entre ocuparse y preocuparse: ocuparte es dar el siguiente paso que sí puedes dar; preocuparte es vivir el mañana muchas veces antes de que llegue. Lo primero te mueve; lo segundo te desgasta."
+                },
+                "en": {
+                  "question": "If worrying doesn't solve anything, why is it so hard to stop?",
+                  "answer": "Because it feels like being responsible. Many people are afraid that if they stop worrying, they'll let something important slip. But there's a difference between dealing with something and worrying about it. Dealing with it means taking the next step you actually can take. Worrying means living tomorrow over and over before it even arrives. The first moves you forward; the second wears you down."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Un sabio antiguo hace una lista de las temporadas de la vida. Mientras lees, piensa en cuáles has vivido tú."
+                },
+                "en": {
+                  "intro": "An ancient sage makes a list of life's seasons. As you read, think about which ones you've lived through."
+                }
+              },
+              "passages": ["ECC.3.1-ECC.3.8"]
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "Uno habla de trabajar sin descanso sin lograr lo que se busca; el otro, de hacer planes como si el futuro fuera nuestro. ¿En cuál de los dos te reconoces más?"
+                },
+                "en": {
+                  "question": "One talks about working nonstop without getting what you're after; the other, about making plans as if the future belonged to us. Which one do you see yourself in more?"
+                }
+              },
+              "passages": ["PSA.127.1-PSA.127.2", "JAS.4.13-JAS.4.15"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "Haz dos listas: lo que te preocupa y sobre lo que sí puedes hacer algo hoy, y lo que te preocupa pero no depende de ti. ¿Qué notas al verlas por separado?"
+                },
+                "en": {
+                  "prompt": "Make two lists: worries you can do something about today, and worries that don't depend on you. What do you notice when you see them side by side?"
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Elige una sola cosa de la primera lista y hazla hoy, aunque sea pequeña. Junto a la segunda lista escribe: «Esto no está en mis manos hoy», y date permiso de soltarla por unas horas."
+                },
+                "en": {
+                  "text": "Pick just one thing from the first list and do it today, even if it's small. Next to the second list, write, “This isn't in my hands today,” and give yourself permission to set it down for a few hours."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "memory",
+              "content": {
+                "es": {
+                  "intro": "Un proverbio antiguo que describe muy bien el peso de la ansiedad y lo que puede aliviarlo."
+                },
+                "en": {
+                  "intro": "An ancient proverb that captures the weight of anxiety, and what can lighten it."
+                }
+              },
+              "passages": ["PRO.12.25-PRO.12.25"]
+            }
+          ]
+        },
+        {
+          "title": { "es": "Alguien se da cuenta", "en": "Someone Notices" },
+          "minutes": 10,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "Hay días en que sientes que podrías desaparecer y nadie lo notaría. Cumples con todo, respondes mensajes y sonríes en las fotos, pero por dentro te sientes invisible. La ansiedad crece cuando creemos que lo estamos cargando todo a solas."
+                },
+                "en": {
+                  "text": "Some days you feel like you could disappear and no one would notice. You get everything done, answer your messages and smile in photos, but inside you feel invisible. Anxiety grows when we believe we're carrying everything by ourselves."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Estas palabras se escribieron para un pueblo que se sentía pequeño, lejos de casa y con miedo al futuro."
+                },
+                "en": {
+                  "intro": "These words were written to a people who felt small, far from home and afraid of the future."
+                }
+              },
+              "passages": ["ISA.41.10-ISA.41.13"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "No estás a solas con esto",
+                  "body": "La Biblia presenta a un Dios que no está lejos ni distraído. En este texto aparece la imagen de alguien que te toma de la mano en medio del miedo. Tal vez no sabes qué piensas de Dios, y está bien. Aun así, vale la pena hacerse la pregunta: ¿cómo cambiaría tu ansiedad si fuera cierto que alguien te conoce por completo y no se aleja de ti?"
+                },
+                "en": {
+                  "title": "You're not alone with this",
+                  "body": "The Bible describes a God who isn't far away or distracted. This text uses the picture of someone taking your hand in the middle of your fear. Maybe you're not sure what you think about God, and that's okay. Still, the question is worth asking: how would your anxiety change if it were true that someone knows you completely and doesn't walk away?"
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "choice",
+              "content": {
+                "es": {
+                  "question": "¿Qué te cuesta más creer?",
+                  "options": [
+                    "Que a Dios le importe algo tan pequeño como mi preocupación",
+                    "Que Dios exista",
+                    "Que alguien pueda conocerme de verdad y quedarse",
+                    "Que mi situación pueda cambiar",
+                    "Todavía no lo sé"
+                  ]
+                },
+                "en": {
+                  "question": "What's hardest for you to believe?",
+                  "options": [
+                    "That God would care about something as small as my worry",
+                    "That God exists",
+                    "That someone could really know me and stay",
+                    "That my situation could change",
+                    "I don't know yet"
+                  ]
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Jesús compara el valor de las personas con el de unos pájaros que se vendían casi por nada."
+                },
+                "en": {
+                  "intro": "Jesus compares the value of people with birds that were sold for next to nothing."
+                }
+              },
+              "passages": ["MAT.10.29-MAT.10.31"]
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "El poema habla de ser conocido a fondo; la historia, de alguien que sale a buscar lo que se perdió. ¿Qué sientes al imaginar que te buscan, en lugar de esperar a que regreses por tu cuenta?"
+                },
+                "en": {
+                  "question": "The poem talks about being known through and through; the story, about someone who goes out looking for what was lost. How does it feel to imagine being searched for, instead of being left to find your own way back?"
+                }
+              },
+              "passages": ["PSA.139.1-PSA.139.6", "LUK.15.3-LUK.15.7"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "¿En qué momento de tu vida te sentiste realmente cuidado por alguien? Describe cómo fue y qué cambió en ti."
+                },
+                "en": {
+                  "prompt": "When in your life did you feel truly cared for by someone? Describe what it was like and what it changed in you."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Escribe en una nota de tu teléfono: «Alguien me conoce y me busca». Léela cada vez que hoy la ansiedad te haga sentir invisible. Si quieres, agrega una pregunta sincera para Dios, aunque no estés seguro de que te escuche."
+                },
+                "en": {
+                  "text": "Write this in a note on your phone: “Someone knows me and comes looking for me.” Read it whenever anxiety makes you feel invisible today. If you'd like, add an honest question for God, even if you're not sure he's listening."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "memory",
+              "content": {
+                "es": {
+                  "intro": "Una invitación breve escrita por Pedro, uno de los pescadores que iban en aquella barca durante la tormenta."
+                },
+                "en": {
+                  "intro": "A short invitation written by Peter, one of the fishermen who was in that boat during the storm."
+                }
+              },
+              "passages": ["1PE.5.7-1PE.5.7"]
+            }
+          ]
+        },
+        {
+          "title": { "es": "Pequeñas prácticas de calma", "en": "Small Practices for Calm" },
+          "minutes": 11,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "Ya lo has intentado casi todo: respirar hondo, apagar las noticias, convencerte de que no pasa nada. A veces funciona un rato, y luego la inquietud regresa. Quizá no necesitas una solución mágica, sino algunos hábitos sencillos que te sostengan día a día."
+                },
+                "en": {
+                  "text": "You've tried almost everything: deep breaths, turning off the news, telling yourself it's nothing. Sometimes it works for a while, and then the restlessness comes back. Maybe what you need isn't a magic fix, but a few simple habits that hold you up day by day."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Pablo escribió esta carta desde la cárcel, sin saber si saldría con vida. Aun así, habla de paz."
+                },
+                "en": {
+                  "intro": "Paul wrote this letter from prison, not knowing whether he would get out alive. Even so, he talks about peace."
+                }
+              },
+              "passages": ["PHP.4.6-PHP.4.9"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "Hablar, agradecer y enfocar la mente",
+                  "body": "Este texto propone tres prácticas muy concretas. Primero, convertir la preocupación en conversación: decirle a Dios lo que te inquieta, con todos los detalles. Segundo, sumar gratitud, aunque sea por cosas pequeñas. Tercero, elegir a propósito en qué pensar, en lugar de dejar que la mente corra sola. No es una fórmula para que los problemas desaparezcan, sino una manera distinta de cargarlos. Si orar te resulta extraño, empieza como si escribieras una carta sincera."
+                },
+                "en": {
+                  "title": "Talk, give thanks, refocus",
+                  "body": "This text suggests three very practical habits. First, turn worry into conversation: tell God what's bothering you, in as much detail as you want. Second, add gratitude, even for small things. Third, choose on purpose what you'll think about, instead of letting your mind run wherever it wants. It isn't a formula that makes problems vanish; it's a different way of carrying them. If praying feels strange to you, start as if you were writing an honest letter."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "reveal",
+              "content": {
+                "es": {
+                  "question": "¿Por qué crees que la gratitud ayuda con la ansiedad?",
+                  "answer": "La ansiedad mira hacia el futuro y se fija en lo que podría salir mal. La gratitud mira lo que ya está aquí y lo que sí salió bien. No borra los problemas, pero le recuerda a tu mente que no todo es una amenaza. Muchas personas notan que, al nombrar tres cosas buenas del día, su cuerpo se relaja un poco."
+                },
+                "en": {
+                  "question": "Why do you think gratitude helps with anxiety?",
+                  "answer": "Anxiety looks ahead and fixes on what could go wrong. Gratitude looks at what's already here and what actually went right. It doesn't erase your problems, but it reminds your mind that not everything is a threat. Many people notice that when they name three good things from their day, their body relaxes a little."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Elías acababa de vivir un gran triunfo y, poco después, huyó agotado, con miedo y tan desanimado que ya no quería seguir. Fíjate en lo primero que recibe."
+                },
+                "en": {
+                  "intro": "Elijah had just had a huge victory, and soon afterward he ran away exhausted, afraid and so discouraged he didn't want to go on. Notice the first thing he's given."
+                }
+              },
+              "passages": ["1KI.19.3-1KI.19.8"]
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "Ambos textos hablan de descanso, y Elías necesitó dormir y comer antes que cualquier otra cosa. ¿Qué tipo de descanso te hace falta a ti: del cuerpo, de la mente o del alma?"
+                },
+                "en": {
+                  "question": "Both texts talk about rest, and Elijah needed sleep and food before anything else. What kind of rest do you need most right now: for your body, your mind or your soul?"
+                }
+              },
+              "passages": ["PSA.23.1-PSA.23.6", "MAT.11.28-MAT.11.30"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "Escribe tres cosas por las que estás agradecido hoy, por pequeñas que sean. Luego escribe una preocupación y conviértela en una petición sincera."
+                },
+                "en": {
+                  "prompt": "Write down three things you're grateful for today, however small. Then write one worry and turn it into an honest request."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Esta noche, deja el teléfono diez minutos antes de lo habitual. Repasa tus tres motivos de gratitud y respira despacio. Cuida tu cuerpo como parte de tu paz: el agua, la comida y el sueño también cuentan."
+                },
+                "en": {
+                  "text": "Tonight, put your phone down ten minutes earlier than usual. Go over your three reasons to be grateful and breathe slowly. Take care of your body as part of your peace: water, food and sleep count too."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "memory",
+              "content": {
+                "es": {
+                  "intro": "Una promesa antigua sobre la calma que llega cuando la mente encuentra dónde apoyarse."
+                },
+                "en": {
+                  "intro": "An ancient promise about the calm that comes when the mind finds something steady to lean on."
+                }
+              },
+              "passages": ["ISA.26.3-ISA.26.3"]
+            }
+          ]
+        },
+        {
+          "title": { "es": "No tienes que hacerlo solo", "en": "You Don't Have to Do This Alone" },
+          "minutes": 11,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "La ansiedad tiene un truco: te convence de que nadie debe enterarse. Te dice que serías una carga, que los demás ya tienen sus propios problemas, que mejor te las arregles solo. Pero casi todas las personas que han salido adelante tuvieron a alguien cerca."
+                },
+                "en": {
+                  "text": "Anxiety has a trick: it convinces you that no one should find out. It tells you you'd be a burden, that everyone else has their own problems, that you'd better handle it yourself. But almost everyone who has made it through had someone close by."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "El mismo sabio que hizo la lista de las temporadas de la vida habla ahora del valor de no caminar solo."
+                },
+                "en": {
+                  "intro": "The same sage who listed life's seasons now talks about the value of not walking alone."
+                }
+              },
+              "passages": ["ECC.4.9-ECC.4.12"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "Fuimos hechos para acompañarnos",
+                  "body": "La Biblia insiste una y otra vez en que no fuimos diseñados para enfrentar la vida a solas. Hablar de tu ansiedad con alguien de confianza no la hace más grande; muchas veces la hace más pequeña. Puede ser un amigo, un familiar, un consejero profesional o alguien de una iglesia. Pedir compañía no es fracasar: es reconocer cómo funciona el corazón humano."
+                },
+                "en": {
+                  "title": "We were made to walk together",
+                  "body": "Again and again, the Bible makes the point that we weren't designed to face life alone. Talking about your anxiety with someone you trust doesn't make it bigger; often it makes it smaller. That person could be a friend, a family member, a professional counselor or someone from a church. Asking for company isn't failing. It's recognizing how the human heart works."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "reveal",
+              "content": {
+                "es": {
+                  "question": "¿Por qué nos cuesta tanto pedir ayuda?",
+                  "answer": "A veces por orgullo, y otras por miedo a molestar o a que nos juzguen. También porque la ansiedad distorsiona las cosas: hace que el problema parezca vergonzoso y que los demás parezcan lejanos. Pero piensa en esto: cuando alguien te pide ayuda a ti, ¿lo ves como una carga o como una muestra de confianza? Lo más probable es que los demás te vean de la misma manera."
+                },
+                "en": {
+                  "question": "Why is it so hard for us to ask for help?",
+                  "answer": "Sometimes it's pride, and sometimes it's fear of bothering people or being judged. It's also because anxiety distorts things: it makes the problem look shameful and makes other people seem far away. But think about this: when someone asks you for help, do you see it as a burden or as a sign of trust? Chances are, others see you the same way."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Un hombre que no podía caminar tenía algo muy valioso: amigos dispuestos a todo para llevarlo hasta Jesús."
+                },
+                "en": {
+                  "intro": "A man who couldn't walk had something very valuable: friends willing to do whatever it took to get him to Jesus."
+                }
+              },
+              "passages": ["MRK.2.1-MRK.2.5"]
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "En la primera historia, Moisés ya no puede sostener los brazos y otros lo ayudan; el segundo texto nos pide ayudarnos con lo que pesa. ¿Quién podría ayudarte a sostener lo que estás cargando?"
+                },
+                "en": {
+                  "question": "In the first story, Moses can't keep his arms up any longer and others step in to help; the second text asks us to help each other with what's heavy. Who could help you hold up what you're carrying?"
+                }
+              },
+              "passages": ["EXO.17.10-EXO.17.13", "GAL.6.2-GAL.6.2"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "Escribe el nombre de una o dos personas con las que podrías hablar de cómo te sientes. ¿Qué te gustaría que supieran?"
+                },
+                "en": {
+                  "prompt": "Write the names of one or two people you could talk to about how you're feeling. What would you want them to know?"
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Envía hoy un mensaje sencillo a una de esas personas: «¿Tienes un rato esta semana? Me gustaría conversar contigo». No tienes que contarlo todo de una vez; solo abre la puerta."
+                },
+                "en": {
+                  "text": "Send one of those people a simple message today: “Do you have some time this week? I'd like to talk.” You don't have to share everything at once. Just open the door."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "memory",
+              "content": {
+                "es": {
+                  "intro": "Palabras que Jesús les dijo a sus amigos poco antes de despedirse, cuando ellos estaban llenos de inquietud."
+                },
+                "en": {
+                  "intro": "Words Jesus spoke to his friends shortly before saying goodbye, when they were full of unease."
+                }
+              },
+              "passages": ["JHN.14.27-JHN.14.27"]
+            },
+            {
+              "type": "connect",
+              "content": {
+                "es": {
+                  "text": "Llegaste al final de esta serie. Si te gustaría conversar con alguien sobre tu ansiedad o sobre las preguntas que surgieron estos días, podemos ponerte en contacto con una persona de una iglesia cercana. Sin compromiso y a tu ritmo."
+                },
+                "en": {
+                  "text": "You've reached the end of this series. If you'd like to talk with someone about your anxiety or about the questions that came up these past few days, we can connect you with someone from a church near you. No pressure, at your own pace."
+                }
+              },
+              "passages": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "track": "growing",
+      "title": {
+        "es": "Ansiedad: confiar cuando el corazón se inquieta",
+        "en": "Anxiety: Trusting God When Your Heart Is Restless"
+      },
+      "summary": {
+        "es": "Una serie de cinco días para creyentes que luchan con la ansiedad. Veremos cómo la Escritura nos enseña a lamentar con honestidad, a rendir el control, a descansar en el cuidado del Padre, a cultivar la paz mediante la oración y el descanso, y a no cargar solos dentro de la comunidad de fe. Cada día termina con una oración sugerida.",
+        "en": "A five-day series for believers who struggle with anxiety. We'll see how Scripture teaches us to lament honestly, surrender control, rest in the Father's care, cultivate peace through prayer and rest, and stop carrying our burdens alone within the community of faith. Each day ends with a suggested prayer."
+      },
+      "days": [
+        {
+          "title": { "es": "Lamentar con honestidad", "en": "Honest Lament" },
+          "minutes": 10,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "Sirves en la iglesia, lees la Biblia y oras, pero la ansiedad sigue ahí. A veces te preguntas si es falta de fe, y esa culpa se suma al peso que ya llevas. Hoy vamos a empezar por un lugar inesperado: la tristeza honesta delante de Dios."
+                },
+                "en": {
+                  "text": "You serve at church, read your Bible and pray, but the anxiety is still there. Sometimes you wonder if it means you lack faith, and that guilt piles onto the weight you're already carrying. Today we'll start in an unexpected place: honest sorrow in God's presence."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "El salmista conversa con su propia alma. Observa cómo alterna entre la nostalgia, el dolor y la esperanza."
+                },
+                "en": {
+                  "intro": "The psalmist talks to his own soul. Notice how he moves back and forth between longing, pain and hope."
+                }
+              },
+              "passages": ["PSA.42.1-PSA.42.5"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "La ansiedad no es necesariamente falta de fe",
+                  "body": "Los salmos de lamento ocupan una parte enorme del libro de oración de Israel. Dios no solo tolera nuestras quejas: nos dio palabras para expresarlas. El salmista no reprime su angustia; la lleva delante de Dios y se predica esperanza a sí mismo. Sentir ansiedad no te descalifica como creyente. Aun así, toma en serio lo que vives: si la ansiedad te sobrepasa o tienes pensamientos de hacerte daño, busca ayuda profesional y habla con alguien de confianza, como tu pastor. Buscar ayuda no contradice la fe."
+                },
+                "en": {
+                  "title": "Anxiety isn't necessarily a lack of faith",
+                  "body": "Psalms of lament make up a huge part of Israel's prayer book. God doesn't merely tolerate our complaints; he gave us words to voice them. The psalmist doesn't bottle up his distress. He brings it before God and preaches hope to himself. Feeling anxious doesn't disqualify you as a believer. Even so, take what you're going through seriously: if anxiety is overwhelming you or you're having thoughts of harming yourself, seek professional help and talk to someone you trust, such as your pastor. Getting help doesn't contradict faith."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "reveal",
+              "content": {
+                "es": {
+                  "question": "¿Qué diferencia hay entre quejarse de Dios y lamentarse ante Dios?",
+                  "answer": "La queja se aleja: habla de Dios a sus espaldas y cierra la conversación. El lamento se acerca: le habla a Dios cara a cara, con toda la honestidad del dolor, pero sin soltar la relación. El lamento bíblico casi siempre termina con un giro hacia la confianza, no porque el problema se haya resuelto, sino porque quien ora recuerda quién es Dios."
+                },
+                "en": {
+                  "question": "What's the difference between complaining about God and lamenting to God?",
+                  "answer": "Complaining pulls away: it talks about God behind his back and shuts down the conversation. Lament draws near: it speaks to God face to face, with all the honesty of pain, but without letting go of the relationship. Biblical lament almost always ends with a turn toward trust, not because the problem has been solved, but because the one praying remembers who God is."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "En Getsemaní, Jesús no oculta su angustia ni ante sus discípulos ni ante el Padre."
+                },
+                "en": {
+                  "intro": "In Gethsemane, Jesus hides his anguish neither from his disciples nor from the Father."
+                }
+              },
+              "passages": ["MAT.26.36-MAT.26.39"]
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "El salmo invita a abrirle a Dios todo lo que llevas dentro; Hebreos presenta a un Sumo Sacerdote que entiende nuestra debilidad. ¿Cómo cambia tu manera de orar saber que Jesús conoce la angustia desde adentro?"
+                },
+                "en": {
+                  "question": "The psalm invites you to open up everything inside you to God; Hebrews presents a High Priest who understands our weakness. How does knowing that Jesus has felt anguish from the inside change the way you pray?"
+                }
+              },
+              "passages": ["PSA.62.5-PSA.62.8", "HEB.4.14-HEB.4.16"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "Escribe tu propio lamento: dile a Dios qué te angustia, qué preguntas tienes y qué sabes de Él que todavía puedes afirmar."
+                },
+                "en": {
+                  "prompt": "Write your own lament: tell God what distresses you, what questions you have, and what you know about him that you can still affirm."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Hoy, en lugar de orar con frases hechas, dedica cinco minutos a decirle a Dios exactamente cómo te sientes. Termina recordando en voz alta una sola verdad sobre su carácter."
+                },
+                "en": {
+                  "text": "Today, instead of praying in stock phrases, spend five minutes telling God exactly how you feel. Finish by saying out loud one truth about his character."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "prayer",
+              "content": {
+                "es": {
+                  "text": "Padre, te traigo mi ansiedad tal como está, sin adornos. Tú conoces los pensamientos que me despiertan de noche y el peso que siento en el pecho. Gracias porque no tengo que fingir delante de ti. Gracias porque Jesús conoció la angustia y la llevó a ti en oración. Enséñame a lamentar con honestidad y a esperar en ti aun cuando no entiendo. Dame la humildad de buscar ayuda cuando la necesite. En el nombre de Jesús, amén."
+                },
+                "en": {
+                  "text": "Father, I bring you my anxiety just as it is, without dressing it up. You know the thoughts that wake me at night and the weight I feel in my chest. Thank you that I don't have to pretend in front of you. Thank you that Jesus knew anguish and brought it to you in prayer. Teach me to lament honestly and to wait for you even when I don't understand. Give me the humility to ask for help when I need it. In Jesus' name, amen."
+                }
+              },
+              "passages": []
+            }
+          ]
+        },
+        {
+          "title": { "es": "Soltar el control", "en": "Letting Go of Control" },
+          "minutes": 10,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "Te gusta tener todo bajo control: la agenda, las finanzas, el futuro de tus hijos. Cuando algo se te escapa de las manos, la ansiedad se dispara. Quizá incluso tu servicio a Dios se ha convertido en otra manera de mantener el control."
+                },
+                "en": {
+                  "text": "You like having everything under control: your schedule, your finances, your kids' future. When something slips out of your hands, your anxiety spikes. Maybe even your service to God has become another way of staying in control."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Marta está sirviendo a Jesús, algo bueno en sí mismo, pero algo en su corazón no está bien."
+                },
+                "en": {
+                  "intro": "Martha is serving Jesus, which is a good thing in itself, but something in her heart isn't right."
+                }
+              },
+              "passages": ["LUK.10.38-LUK.10.42"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "Servir no es lo mismo que confiar",
+                  "body": "Jesús no reprende a Marta por trabajar, sino por la inquietud que la divide por dentro. Es posible estar muy ocupados con las cosas de Dios y, al mismo tiempo, desconfiar de Él. Muchas veces la ansiedad es un intento de ocupar un lugar que solo le pertenece a Dios: el de quien sostiene todas las cosas. Rendir el control no es volverse pasivo; es reconocer que somos criaturas y no el Creador."
+                },
+                "en": {
+                  "title": "Serving isn't the same as trusting",
+                  "body": "Jesus doesn't correct Martha for working, but for the restlessness that divides her inside. It's possible to be very busy with the things of God and, at the same time, not trust him. Anxiety is often an attempt to occupy a place that belongs to God alone: the one who holds all things together. Surrendering control isn't becoming passive; it's recognizing that we are creatures, not the Creator."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "choice",
+              "content": {
+                "es": {
+                  "question": "¿En qué área te cuesta más soltar el control?",
+                  "options": [
+                    "Mis finanzas y mi trabajo",
+                    "Mi familia y mis seres queridos",
+                    "Mi salud",
+                    "Lo que otros piensan de mí",
+                    "Mi futuro y mis planes"
+                  ]
+                },
+                "en": {
+                  "question": "In which area is it hardest for you to let go of control?",
+                  "options": [
+                    "My finances and my work",
+                    "My family and the people I love",
+                    "My health",
+                    "What other people think of me",
+                    "My future and my plans"
+                  ]
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Uno de los salmos más breves: el retrato de un alma que dejó de pelear con lo que no le corresponde."
+                },
+                "en": {
+                  "intro": "One of the shortest psalms: a portrait of a soul that has stopped wrestling with what isn't its to carry."
+                }
+              },
+              "passages": ["PSA.131.1-PSA.131.3"]
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "El salmo llama a confiar, esperar con paciencia y no inquietarse; Pablo aprende a aceptar una debilidad que Dios no le quitó. ¿Qué situación tuya necesita ser entregada a Dios, aunque no cambie pronto?"
+                },
+                "en": {
+                  "question": "The psalm calls us to trust, wait patiently and stop fretting; Paul learns to accept a weakness God didn't take away. What situation in your life needs to be handed over to God, even if it doesn't change soon?"
+                }
+              },
+              "passages": ["PSA.37.3-PSA.37.7", "2CO.12.8-2CO.12.10"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "¿Qué estás tratando de controlar que en realidad le pertenece a Dios? Escribe cómo sería, en concreto, entregárselo."
+                },
+                "en": {
+                  "prompt": "What are you trying to control that actually belongs to God? Write down what it would look like, in concrete terms, to hand it over to him."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Escribe en un papel la situación que más te inquieta. Ora por ella, dobla el papel y guárdalo en tu Biblia como señal de que la pusiste en manos de Dios. Cuando vuelva la preocupación, recuerda ese momento."
+                },
+                "en": {
+                  "text": "Write the situation that troubles you most on a piece of paper. Pray over it, fold the paper and keep it in your Bible as a sign that you've placed it in God's hands. When the worry comes back, remember that moment."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "memory",
+              "content": {
+                "es": {
+                  "intro": "Dos versículos que resumen la alternativa a la ansiedad: confiar más allá de lo que entendemos."
+                },
+                "en": {
+                  "intro": "Two verses that sum up the alternative to anxiety: trusting beyond what we understand."
+                }
+              },
+              "passages": ["PRO.3.5-PRO.3.6"]
+            },
+            {
+              "type": "prayer",
+              "content": {
+                "es": {
+                  "text": "Señor, confieso que muchas veces actúo como si todo dependiera de mí. Me agoto tratando de controlar lo que no me corresponde, y en el fondo es porque me cuesta confiar en ti. Hoy pongo en tus manos [nombra la situación]. Aquieta mi alma y enséñame a descansar en ti como un niño confiado. Dame sabiduría para hacer lo que me toca y paz para dejar contigo lo que no. Ayúdame a descubrir tu fuerza justo donde me siento más débil. Amén."
+                },
+                "en": {
+                  "text": "Lord, I confess that I often act as if everything depends on me. I wear myself out trying to control what isn't mine to control, and deep down it's because I find it hard to trust you. Today I place [name the situation] in your hands. Quiet my soul and teach me to rest in you like a trusting child. Give me wisdom to do my part and peace to leave the rest with you. Help me discover your strength right where I feel weakest. Amen."
+                }
+              },
+              "passages": []
+            }
+          ]
+        },
+        {
+          "title": { "es": "El cuidado del Padre", "en": "The Father's Care" },
+          "minutes": 11,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "Cuando la ansiedad aprieta, solemos imaginar a Dios como un juez que evalúa si tenemos suficiente fe, o como un jefe lejano demasiado ocupado para nuestros asuntos. Esa imagen equivocada alimenta el miedo. Jesús nos enseña a ver a Dios de otra manera."
+                },
+                "en": {
+                  "text": "When anxiety tightens its grip, we tend to picture God as a judge grading whether we have enough faith, or as a distant boss too busy for our concerns. That distorted picture feeds our fear. Jesus teaches us to see God differently."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Observa en qué basa Jesús su enseñanza sobre la preocupación: en quién es Dios para sus hijos."
+                },
+                "en": {
+                  "intro": "Notice what Jesus grounds his teaching on worry in: who God is for his children."
+                }
+              },
+              "passages": ["MAT.6.25-MAT.6.34"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "La ansiedad olvida quién es el Padre",
+                  "body": "El argumento de Jesús va de lo menor a lo mayor: si Dios cuida de las aves y de las flores, ¿cuánto más de sus hijos? La raíz de mucha ansiedad es una especie de orfandad práctica: vivimos como si tuviéramos que proveernos todo por nuestra cuenta. La invitación a poner el reino de Dios en primer lugar no es una técnica para conseguir cosas, sino un reordenamiento del corazón: cuando Dios ocupa el centro, nuestras necesidades encuentran su lugar."
+                },
+                "en": {
+                  "title": "Anxiety forgets who the Father is",
+                  "body": "Jesus argues from the lesser to the greater: if God takes care of birds and flowers, how much more will he care for his children? At the root of much of our anxiety is a kind of practical orphanhood: we live as if we had to provide everything for ourselves. The call to put God's kingdom first isn't a technique for getting things; it's a reordering of the heart. When God is at the center, our needs find their proper place."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "choice",
+              "content": {
+                "es": {
+                  "question": "Cuando estás ansioso, ¿cómo tiendes a imaginar a Dios?",
+                  "options": [
+                    "Como un juez que espera que yo tenga más fe",
+                    "Como alguien distante y ocupado",
+                    "Como un Padre cercano, aunque me cuesta sentirlo",
+                    "Como alguien que solo me ayuda si hago mi parte",
+                    "Nunca lo había pensado"
+                  ]
+                },
+                "en": {
+                  "question": "When you're anxious, how do you tend to picture God?",
+                  "options": [
+                    "As a judge waiting for me to have more faith",
+                    "As someone distant and busy",
+                    "As a Father who is near, even if I struggle to feel it",
+                    "As someone who only helps if I do my part",
+                    "I'd never thought about it"
+                  ]
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Dios le habla a su pueblo por su nombre y le promete su presencia en medio de las pruebas, no lejos de ellas."
+                },
+                "en": {
+                  "intro": "God speaks to his people by name and promises his presence in the middle of their trials, not far away from them."
+                }
+              },
+              "passages": ["ISA.43.1-ISA.43.3"]
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "Hebreos retoma la promesa que Moisés le dio a Josué siglos antes. ¿Qué significa para ti que esa promesa siga vigente en tus propias batallas?"
+                },
+                "en": {
+                  "question": "Hebrews picks up the promise Moses gave Joshua centuries earlier. What does it mean to you that this promise still holds in your own battles?"
+                }
+              },
+              "passages": ["DEU.31.6-DEU.31.8", "HEB.13.5-HEB.13.6"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "Haz memoria: escribe tres momentos concretos en los que Dios te sostuvo en el pasado. ¿Qué te dicen sobre lo que enfrentas hoy?"
+                },
+                "en": {
+                  "prompt": "Look back: write down three specific times when God carried you through in the past. What do they tell you about what you're facing today?"
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Cada vez que hoy te descubras preocupándote por una necesidad, haz una pausa y di: «Dios es mi Padre y no se ha olvidado de mí». Luego da el siguiente paso práctico que te corresponde."
+                },
+                "en": {
+                  "text": "Every time you catch yourself worrying about a need today, pause and say, “God is my Father, and he hasn't forgotten me.” Then take the next practical step that's yours to take."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "memory",
+              "content": {
+                "es": {
+                  "intro": "Pedro une dos ideas: la humildad de reconocer que no podemos solos y la seguridad de ser cuidados."
+                },
+                "en": {
+                  "intro": "Peter brings two ideas together: the humility of admitting we can't do it alone, and the security of being cared for."
+                }
+              },
+              "passages": ["1PE.5.6-1PE.5.7"]
+            },
+            {
+              "type": "prayer",
+              "content": {
+                "es": {
+                  "text": "Padre, gracias porque no soy huérfano. Tú ves con claridad cada cosa que me falta, y tu cuidado no depende de lo fuerte que sea mi fe. Perdóname por vivir como si todo dependiera de mí. Hoy te entrego mis preocupaciones por [nombra tus necesidades]. Recuérdame tu fidelidad en el pasado y ayúdame a confiar en ella para el futuro. Que tu reino ocupe el centro de mi vida. En el nombre de Jesús, amén."
+                },
+                "en": {
+                  "text": "Father, thank you that I am not an orphan. You see clearly everything I lack, and your care doesn't depend on how strong my faith is. Forgive me for living as if everything were up to me. Today I hand over to you my worries about [name your needs]. Remind me of your faithfulness in the past and help me trust it for the future. May your kingdom be at the center of my life. In Jesus' name, amen."
+                }
+              },
+              "passages": []
+            }
+          ]
+        },
+        {
+          "title": { "es": "Cultivar la paz", "en": "Cultivating Peace" },
+          "minutes": 11,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "Sabes que deberías orar más y preocuparte menos, pero cuando llega la ansiedad tu mente corre más rápido que tus oraciones. Tal vez lo que necesitas no es más esfuerzo, sino prácticas que formen tu corazón con el tiempo. La paz de Dios también se cultiva."
+                },
+                "en": {
+                  "text": "You know you should pray more and worry less, but when anxiety hits, your mind runs faster than your prayers. Maybe what you need isn't more effort, but practices that shape your heart over time. God's peace is something we also cultivate."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Pablo escribe desde la prisión a una iglesia con tensiones internas. Observa la secuencia: gozo, oración, gratitud, pensamiento y práctica."
+                },
+                "en": {
+                  "intro": "Paul writes from prison to a church dealing with internal tensions. Notice the sequence: joy, prayer, gratitude, thinking and practice."
+                }
+              },
+              "passages": ["PHP.4.4-PHP.4.9"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "Una paz que hace guardia",
+                  "body": "Pablo usa una imagen militar: la paz de Dios como un centinela que protege el corazón y la mente. Esa paz no viene de que las circunstancias cambien, sino de convertir cada inquietud en una oración agradecida. Fíjate que Pablo no se queda en la oración: también nos llama a disciplinar lo que pensamos y a poner en práctica lo aprendido. La paz es un regalo, pero recibirlo implica hábitos concretos."
+                },
+                "en": {
+                  "title": "A peace that stands guard",
+                  "body": "Paul uses a military image: God's peace as a sentry protecting the heart and mind. That peace doesn't come from circumstances changing, but from turning every worry into a thankful prayer. Notice that Paul doesn't stop at prayer: he also calls us to discipline what we think about and to put into practice what we've learned. Peace is a gift, but receiving it involves concrete habits."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "reveal",
+              "content": {
+                "es": {
+                  "question": "¿Por qué Pablo une la oración con la gratitud?",
+                  "answer": "Porque la gratitud recuerda la fidelidad pasada de Dios y así fortalece la confianza para el presente. Una oración sin gratitud puede convertirse en una lista ansiosa de exigencias; con gratitud, se vuelve un acto de fe. Agradecer no niega el problema: lo coloca dentro de una historia más grande en la que Dios ya ha sido bueno."
+                },
+                "en": {
+                  "question": "Why does Paul tie prayer and gratitude together?",
+                  "answer": "Because gratitude remembers God's past faithfulness, and that strengthens our trust for the present. A prayer without gratitude can turn into an anxious list of demands; with gratitude, it becomes an act of faith. Giving thanks doesn't deny the problem. It places the problem inside a bigger story in which God has already been good."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Después de una gran victoria, Elías se derrumba. La respuesta de Dios es sorprendentemente práctica."
+                },
+                "en": {
+                  "intro": "After a great victory, Elijah collapses. God's response is surprisingly practical."
+                }
+              },
+              "passages": ["1KI.19.3-1KI.19.8"]
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "David logra descansar aun rodeado de problemas; Jesús duerme en medio de la tormenta. ¿Qué revela el descanso sobre la confianza? ¿Qué dice tu forma de descansar sobre la tuya?"
+                },
+                "en": {
+                  "question": "David manages to rest even when surrounded by trouble; Jesus sleeps in the middle of the storm. What does rest reveal about trust? What does the way you rest say about yours?"
+                }
+              },
+              "passages": ["PSA.4.6-PSA.4.8", "MRK.4.37-MRK.4.40"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "Revisa tus ritmos de esta semana: sueño, oración, trabajo, pantallas. ¿Cuál de ellos está alimentando tu ansiedad y cuál podría alimentar tu paz?"
+                },
+                "en": {
+                  "prompt": "Look at your rhythms this week: sleep, prayer, work, screens. Which of them is feeding your anxiety, and which could feed your peace?"
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Elige una práctica para los próximos siete días: diez minutos de oración con gratitud por la mañana, una hora sin pantallas antes de dormir o una caminata para orar. Anótala en tu calendario como una cita con Dios."
+                },
+                "en": {
+                  "text": "Choose one practice for the next seven days: ten minutes of thankful prayer in the morning, an hour without screens before bed, or a prayer walk. Put it on your calendar as an appointment with God."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "memory",
+              "content": {
+                "es": {
+                  "intro": "Una promesa sobre la mente que se apoya en Dios. Memorízala para repetirla cuando la inquietud regrese."
+                },
+                "en": {
+                  "intro": "A promise about the mind that leans on God. Memorize it so you can repeat it when the restlessness returns."
+                }
+              },
+              "passages": ["ISA.26.3-ISA.26.3"]
+            },
+            {
+              "type": "prayer",
+              "content": {
+                "es": {
+                  "text": "Dios de paz, gracias porque tu paz no depende de mis circunstancias. Hoy te presento mis inquietudes y te doy gracias por [nombra tres motivos de gratitud]. Protege mi corazón y mis pensamientos. Así como cuidaste de Elías con pan, agua y sueño, enséñame a recibir el descanso como un regalo tuyo y no como una pérdida de tiempo. Forma en mí hábitos que me acerquen a ti. Que esta noche pueda dormir tranquilo, sabiendo que tú sigues velando. En el nombre de Jesús, amén."
+                },
+                "en": {
+                  "text": "God of peace, thank you that your peace doesn't depend on my circumstances. Today I bring you my worries, and I thank you for [name three things you're grateful for]. Protect my heart and my thoughts. Just as you cared for Elijah with bread, water and sleep, teach me to receive rest as your gift and not as wasted time. Shape habits in me that draw me closer to you. Let me sleep in peace tonight, knowing you are still keeping watch. In Jesus' name, amen."
+                }
+              },
+              "passages": []
+            }
+          ]
+        },
+        {
+          "title": { "es": "Juntos en la carga", "en": "Carrying It Together" },
+          "minutes": 11,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "En la iglesia es fácil responder «bien, gracias» aunque por dentro estés luchando. Tememos que reconocer la ansiedad se vea mal, o que nos den respuestas rápidas. Pero Dios nunca quiso que su pueblo enfrentara sus batallas en aislamiento."
+                },
+                "en": {
+                  "text": "At church it's easy to say “fine, thanks” even when you're struggling inside. We're afraid that admitting anxiety will look bad, or that people will hand us quick answers. But God never intended his people to fight their battles in isolation."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "David huye de Saúl y se esconde en el desierto. Entonces llega su amigo Jonatán."
+                },
+                "en": {
+                  "intro": "David is running from Saul and hiding in the wilderness. Then his friend Jonathan shows up."
+                }
+              },
+              "passages": ["1SA.23.15-1SA.23.18"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "Un amigo que te lleva de vuelta a Dios",
+                  "body": "Jonatán no le resolvió el problema a David: Saúl siguió persiguiéndolo. Pero fue a buscarlo, le recordó las promesas de Dios y renovó su pacto de amistad. Eso es lo que la comunidad de fe puede ofrecer a quien vive con ansiedad: presencia, verdad y compromiso. Necesitas personas así, y tú también puedes ser esa persona para alguien más."
+                },
+                "en": {
+                  "title": "A friend who points you back to God",
+                  "body": "Jonathan didn't solve David's problem: Saul kept hunting him. But he went looking for him, reminded him of God's promises and renewed their covenant of friendship. That's what the community of faith can offer someone living with anxiety: presence, truth and commitment. You need people like that, and you can be that person for someone else."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "choice",
+              "content": {
+                "es": {
+                  "question": "¿Qué te impide hablar de tu ansiedad con otros creyentes?",
+                  "options": [
+                    "Miedo a que piensen que me falta fe",
+                    "No sé con quién hablar",
+                    "No quiero ser una carga",
+                    "Antes recibí respuestas que no me ayudaron",
+                    "Ya lo hago y me ayuda"
+                  ]
+                },
+                "en": {
+                  "question": "What keeps you from talking about your anxiety with other believers?",
+                  "options": [
+                    "Fear that they'll think I lack faith",
+                    "I don't know who to talk to",
+                    "I don't want to be a burden",
+                    "I've gotten unhelpful answers before",
+                    "I already do, and it helps"
+                  ]
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Pablo describe cómo el consuelo que recibimos de Dios no termina en nosotros."
+                },
+                "en": {
+                  "intro": "Paul describes how the comfort we receive from God doesn't stop with us."
+                }
+              },
+              "passages": ["2CO.1.3-2CO.1.7"]
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "El salmo celebra lo hermosa que es la vida en unidad; Hebreos insiste en seguir reuniéndonos para animarnos unos a otros. ¿Qué papel tiene hoy tu comunidad de fe en tu lucha con la ansiedad?"
+                },
+                "en": {
+                  "question": "The psalm celebrates how beautiful life in unity is; Hebrews urges us to keep meeting together to encourage one another. What role does your community of faith play in your struggle with anxiety right now?"
+                }
+              },
+              "passages": ["PSA.133.1-PSA.133.3", "HEB.10.23-HEB.10.25"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "Piensa en tu historia con la ansiedad. ¿Qué has aprendido de Dios en ella que podría consolar a otra persona? ¿A quién podrías pedirle hoy que ore contigo?"
+                },
+                "en": {
+                  "prompt": "Think about your story with anxiety. What have you learned about God in it that could comfort someone else? Who could you ask to pray with you today?"
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Esta semana, cuéntale a un creyente de confianza o a tu pastor cómo has estado en realidad y pídele que ore por ti. También puedes enviar una petición de oración desde Mi iglesia. Si estás en un buen momento, busca a alguien que esté luchando y ofrécele tu compañía."
+                },
+                "en": {
+                  "text": "This week, tell a trusted believer or your pastor how you've really been doing and ask them to pray for you. You can also send a prayer request from My Church. If you're in a good season, look for someone who is struggling and offer them your company."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "memory",
+              "content": {
+                "es": {
+                  "intro": "Antes de la cruz, Jesús deja a sus discípulos una herencia. Guárdala en tu corazón al cerrar esta serie."
+                },
+                "en": {
+                  "intro": "Before the cross, Jesus leaves his disciples an inheritance. Hold on to it as you close this series."
+                }
+              },
+              "passages": ["JHN.14.27-JHN.14.27"]
+            },
+            {
+              "type": "prayer",
+              "content": {
+                "es": {
+                  "text": "Señor Jesús, gracias porque no me llamaste a seguirte solo. Gracias por las personas que has puesto en mi camino para animarme. Dame humildad para pedir ayuda y valentía para ser honesto sobre mi ansiedad. Usa lo que he vivido para consolar a otros, así como tú me has consolado a mí. Hazme un amigo como Jonatán para alguien que hoy atraviesa su propio desierto. Y llena mi corazón de la paz que solo tú puedes dar. Amén."
+                },
+                "en": {
+                  "text": "Lord Jesus, thank you that you didn't call me to follow you alone. Thank you for the people you've placed in my path to encourage me. Give me humility to ask for help and courage to be honest about my anxiety. Use what I've been through to comfort others, just as you have comforted me. Make me a friend like Jonathan to someone who is walking through their own wilderness today. And fill my heart with the peace only you can give. Amen."
+                }
+              },
+              "passages": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

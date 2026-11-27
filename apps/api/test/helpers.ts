@@ -1,27 +1,39 @@
 import type { AuthResponse, Role } from '@bibleapp/shared';
 import type { FastifyInstance } from 'fastify';
 import { type BuildAppOptions, buildApp } from '../src/app';
+import type { BibleSyncJob, JobQueue } from '../src/bible-sync/jobs';
 import { createDb, type Db } from '../src/db';
+import type { Env } from '../src/env';
 import { testEnv } from './test-env';
 
 export interface TestContext {
   app: FastifyInstance;
   db: Db;
+  /** Jobs the API enqueued; tests never run a real worker. */
+  jobs: BibleSyncJob[];
 }
 
 export async function createTestContext(
-  options: Omit<BuildAppOptions, 'env' | 'db'> = {},
+  options: Omit<BuildAppOptions, 'env' | 'db' | 'jobs'> & { env?: Partial<Env> } = {},
 ): Promise<TestContext> {
   const db = createDb(testEnv.DATABASE_URL);
+  const jobs: BibleSyncJob[] = [];
+  const jobQueue: JobQueue = {
+    enqueueBibleSync: (job) => {
+      jobs.push(job);
+      return Promise.resolve();
+    },
+  };
   // High defaults so ordinary tests never trip the limiter; limiter tests override them.
   const app = await buildApp({
-    env: testEnv,
     db,
+    jobs: jobQueue,
     ...options,
+    env: { ...testEnv, ...options.env },
     rateLimits: { credentialAttemptsPerMinute: 1000, writesPerMinute: 1000, ...options.rateLimits },
   });
   await app.ready();
-  return { app, db };
+  return { app, db, jobs };
 }
 
 export async function closeTestContext({ app, db }: TestContext): Promise<void> {
@@ -31,8 +43,10 @@ export async function closeTestContext({ app, db }: TestContext): Promise<void> 
 
 export async function resetDb(db: Db): Promise<void> {
   await db.$executeRawUnsafe(
-    `TRUNCATE TABLE refresh_tokens, device_tokens, users, churches, passage_cache, passages,
-      bible_versions, bible_api_calls, bible_sync_runs, fums_queue RESTART IDENTITY CASCADE`,
+    `TRUNCATE TABLE user_block_answers, user_day_completions, user_series_progress,
+      block_passages, day_blocks, series_days, series, topics, refresh_tokens, device_tokens,
+      users, churches, passage_cache, passages, bible_versions, bible_api_calls,
+      bible_sync_runs, fums_queue RESTART IDENTITY CASCADE`,
   );
 }
 
@@ -71,4 +85,43 @@ export async function userWithRole(ctx: TestContext, role: Role): Promise<string
   const { user, tokens } = await registerUser(ctx.app);
   await ctx.db.user.update({ where: { id: user.id }, data: { role } });
   return tokens.accessToken;
+}
+
+let churchCounter = 0;
+
+/** Creates an approved church directly in the database. */
+export async function createChurch(
+  db: Db,
+  overrides: Partial<{
+    languageMode: 'es' | 'en' | 'bilingual';
+    status: 'pending' | 'approved' | 'suspended';
+  }> = {},
+): Promise<string> {
+  churchCounter += 1;
+  const suffix = `${Date.now()}-${churchCounter}`;
+  const church = await db.church.create({
+    data: {
+      name: `Iglesia ${suffix}`,
+      slug: `iglesia-${suffix}`,
+      city: 'Monterrey',
+      country: 'MX',
+      joinCode: `CODE${suffix}`,
+      contactEmail: `pastor${suffix}@example.com`,
+      languageMode: overrides.languageMode ?? 'es',
+      status: overrides.status ?? 'approved',
+    },
+  });
+  return church.id;
+}
+
+/** Registers a user with a role (and optionally a church); returns its id and access token. */
+export async function member(
+  ctx: TestContext,
+  role: Role,
+  churchId: string | null = null,
+  data: Partial<{ locale: 'es' | 'en'; track: 'exploring' | 'growing'; timeZone: string }> = {},
+): Promise<{ id: string; token: string }> {
+  const { user, tokens } = await registerUser(ctx.app);
+  await ctx.db.user.update({ where: { id: user.id }, data: { role, churchId, ...data } });
+  return { id: user.id, token: tokens.accessToken };
 }

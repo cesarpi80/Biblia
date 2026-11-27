@@ -28,7 +28,9 @@ export function registerErrorHandling(app: FastifyInstance): void {
     }
 
     if (error instanceof AppError) {
-      const body: ApiError = { error: { code: error.code } };
+      const body: ApiError = {
+        error: { code: error.code, ...(error.issues ? { issues: error.issues } : {}) },
+      };
       return reply.status(error.statusCode).send(body);
     }
 

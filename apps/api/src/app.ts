@@ -9,14 +9,23 @@ import { z } from 'zod';
 import { AuthService } from './auth/service';
 import { PassageCacheStore } from './bible-sync/cache-store';
 import { QuotaGuard } from './bible-sync/quota';
-import { allPassagesProvider, type RequiredPassagesProvider } from './bible-sync/required-passages';
+import type { JobQueue } from './bible-sync/jobs';
+import {
+  publishedSeriesPassagesProvider,
+  type RequiredPassagesProvider,
+} from './bible-sync/required-passages';
 import { TokenService } from './auth/tokens';
+import { Sealer } from './crypto/sealed';
 import type { Db } from './db';
 import type { Env } from './env';
 import { authPlugin } from './plugins/auth';
 import { registerErrorHandling } from './plugins/errors';
 import { authRoutes } from './routes/auth';
 import { bibleRoutes } from './routes/bible';
+import { editorRoutes } from './routes/editor';
+import { studyRoutes } from './routes/studies';
+import { EditorService } from './studies/editor';
+import { StudyService } from './studies/service';
 
 const WRITE_METHODS = new Set(['POST', 'PUT', 'PATCH', 'DELETE']);
 
@@ -37,8 +46,12 @@ export interface BuildAppOptions {
   db: Db;
   logger?: FastifyServerOptions['logger'];
   rateLimits?: Partial<RateLimits>;
-  /** Passages the bible cache must hold (Phase 2 wires published series). */
+  /** Passages the bible cache must hold; defaults to those of published series. */
   requiredPassages?: RequiredPassagesProvider;
+  /** Background jobs (pg-boss in production, a recorder in tests). */
+  jobs: JobQueue;
+  /** Clock override for tests. */
+  now?: () => Date;
   /** Extra routes registered after the core ones (used by tests). */
   extraRoutes?: (app: FastifyInstance) => Promise<void> | void;
 }
@@ -81,11 +94,28 @@ export async function buildApp(options: BuildAppOptions): Promise<FastifyInstanc
     credentialAttemptsPerMinute: limits.credentialAttemptsPerMinute,
   });
 
+  const requiredPassages = options.requiredPassages ?? publishedSeriesPassagesProvider;
   await app.register(bibleRoutes, {
     db: options.db,
     quota: new QuotaGuard(options.db, options.env.BIBLE_API_MONTHLY_HARD_LIMIT),
     store: new PassageCacheStore(options.db),
-    requiredPassages: options.requiredPassages ?? allPassagesProvider,
+    requiredPassages,
+  });
+
+  const sealer = new Sealer(options.env.DATA_ENCRYPTION_KEY);
+  await app.register(studyRoutes, {
+    db: options.db,
+    studies: new StudyService(options.db, sealer, options.now),
+  });
+  await app.register(editorRoutes, {
+    db: options.db,
+    editor: new EditorService({
+      db: options.db,
+      requiredPassages,
+      hardLimit: options.env.BIBLE_API_MONTHLY_HARD_LIMIT,
+      jobs: options.jobs,
+      ...(options.now ? { now: options.now } : {}),
+    }),
   });
 
   if (options.extraRoutes) await options.extraRoutes(app);

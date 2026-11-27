@@ -16,6 +16,26 @@ const syncJobSchema = z.discriminatedUnion('kind', [
 ]);
 export type BibleSyncJob = z.infer<typeof syncJobSchema>;
 
+/** How the API asks the worker to run a sync (e.g. after a series is published). */
+export interface JobQueue {
+  enqueueBibleSync(job: BibleSyncJob): Promise<void>;
+}
+
+/** Creates the queues; safe to call from both the API and the worker. */
+export async function ensureQueues(boss: PgBoss): Promise<void> {
+  // The sync retries API calls itself; a job retry would spend the budget twice.
+  await boss.createQueue(BIBLE_SYNC_QUEUE, { policy: 'singleton', retryLimit: 0 });
+  await boss.createQueue(FUMS_DISPATCH_QUEUE, { policy: 'exclusive' });
+}
+
+export function pgBossJobQueue(boss: PgBoss): JobQueue {
+  return {
+    async enqueueBibleSync(job) {
+      await boss.send(BIBLE_SYNC_QUEUE, syncJobSchema.parse(job));
+    },
+  };
+}
+
 export interface RegisterJobsOptions {
   boss: PgBoss;
   db: Db;
@@ -29,9 +49,7 @@ export async function registerBibleJobs({
   sync,
   logger,
 }: RegisterJobsOptions): Promise<void> {
-  // The sync retries API calls itself; a job retry would spend the budget twice.
-  await boss.createQueue(BIBLE_SYNC_QUEUE, { policy: 'singleton', retryLimit: 0 });
-  await boss.createQueue(FUMS_DISPATCH_QUEUE, { policy: 'exclusive' });
+  await ensureQueues(boss);
 
   await boss.schedule(BIBLE_SYNC_QUEUE, '0 3 * * *', { kind: 'scheduled' }, { tz: 'UTC' });
   await boss.schedule(FUMS_DISPATCH_QUEUE, '*/10 * * * *', null, { tz: 'UTC' });

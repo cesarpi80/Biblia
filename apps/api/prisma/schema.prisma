@@ -52,12 +52,20 @@ model User {
   track        Track?
   churchId     String?  @map("church_id") @db.Uuid
   role         Role     @default(visitor)
+  /// Daily study reminder, local time "HH:MM"; null when reminders are off.
+  reminderTime String?  @map("reminder_time")
+  /// IANA time zone reported by the device; used for calendar-day unlocks and streaks.
+  timeZone     String   @default("UTC") @map("time_zone")
   createdAt    DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
   updatedAt    DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
 
-  church        Church?        @relation(fields: [churchId], references: [id], onDelete: SetNull)
-  deviceTokens  DeviceToken[]
-  refreshTokens RefreshToken[]
+  church         Church?              @relation(fields: [churchId], references: [id], onDelete: SetNull)
+  deviceTokens   DeviceToken[]
+  refreshTokens  RefreshToken[]
+  authoredSeries Series[]
+  seriesProgress UserSeriesProgress[]
+  dayCompletions UserDayCompletion[]
+  blockAnswers   UserBlockAnswer[]
 
   @@index([churchId])
   @@map("users")
@@ -79,7 +87,8 @@ model Church {
   createdAt        DateTime     @default(now()) @map("created_at") @db.Timestamptz(3)
   updatedAt        DateTime     @updatedAt @map("updated_at") @db.Timestamptz(3)
 
-  users User[]
+  users  User[]
+  series Series[]
 
   @@map("churches")
 }
@@ -176,7 +185,8 @@ model Passage {
   createdAt    DateTime  @default(now()) @map("created_at") @db.Timestamptz(3)
   updatedAt    DateTime  @updatedAt @map("updated_at") @db.Timestamptz(3)
 
-  cache PassageCache[]
+  cache  PassageCache[]
+  blocks BlockPassage[]
 
   @@map("passages")
 }
@@ -248,4 +258,187 @@ model FumsQueue {
 
   @@index([sentAt, failedAt, viewedAt])
   @@map("fums_queue")
+}
+
+// ---------------------------------------------------------------------------
+// Studies (CLAUDE.md section 7)
+// ---------------------------------------------------------------------------
+
+enum SeriesScope {
+  global
+  church
+}
+
+enum SeriesStatus {
+  draft
+  published
+}
+
+enum BlockType {
+  hook
+  passage
+  insight
+  reveal
+  choice
+  journal
+  compare
+  action
+  prayer
+  memory
+  connect
+}
+
+model Topic {
+  id          String   @id @default(uuid()) @db.Uuid
+  slug        String   @unique
+  nameEs      String   @map("name_es")
+  nameEn      String   @map("name_en")
+  /// lucide icon name, e.g. "cloud-rain".
+  icon        String
+  sortOrder   Int      @default(0) @map("sort_order")
+  /// Crisis topics show human help instead of a study (CLAUDE.md section 7).
+  isSensitive Boolean  @default(false) @map("is_sensitive")
+  createdAt   DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt   DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  series Series[]
+
+  @@map("topics")
+}
+
+model Series {
+  id               String       @id @default(uuid()) @db.Uuid
+  topicId          String       @map("topic_id") @db.Uuid
+  track            Track
+  scope            SeriesScope
+  churchId         String?      @map("church_id") @db.Uuid
+  titleEs          String       @default("") @map("title_es")
+  titleEn          String       @default("") @map("title_en")
+  summaryEs        String       @default("") @map("summary_es")
+  summaryEn        String       @default("") @map("summary_en")
+  daysCount        Int          @default(0) @map("days_count")
+  status           SeriesStatus @default(draft)
+  authorId         String?      @map("author_id") @db.Uuid
+  /// Set on publish: languages in which the whole series is complete.
+  completeEs       Boolean      @default(false) @map("complete_es")
+  completeEn       Boolean      @default(false) @map("complete_en")
+  publishedAt      DateTime?    @map("published_at") @db.Timestamptz(3)
+  /// Counts toward the church monthly limit; republishing does not reset it.
+  firstPublishedAt DateTime?    @map("first_published_at") @db.Timestamptz(3)
+  createdAt        DateTime     @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt        DateTime     @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  topic    Topic                @relation(fields: [topicId], references: [id], onDelete: Restrict)
+  church   Church?              @relation(fields: [churchId], references: [id], onDelete: Cascade)
+  author   User?                @relation(fields: [authorId], references: [id], onDelete: SetNull)
+  days     SeriesDay[]
+  progress UserSeriesProgress[]
+
+  @@index([status, scope, churchId])
+  @@index([topicId, track])
+  @@index([churchId, firstPublishedAt])
+  @@map("series")
+}
+
+model SeriesDay {
+  id        String   @id @default(uuid()) @db.Uuid
+  seriesId  String   @map("series_id") @db.Uuid
+  dayNumber Int      @map("day_number")
+  titleEs   String   @default("") @map("title_es")
+  titleEn   String   @default("") @map("title_en")
+  minutes   Int
+  createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  series      Series              @relation(fields: [seriesId], references: [id], onDelete: Cascade)
+  blocks      DayBlock[]
+  completions UserDayCompletion[]
+
+  @@unique([seriesId, dayNumber])
+  @@map("series_days")
+}
+
+model DayBlock {
+  id        String    @id @default(uuid()) @db.Uuid
+  dayId     String    @map("day_id") @db.Uuid
+  sortOrder Int       @map("sort_order")
+  type      BlockType
+  contentEs Json?     @map("content_es")
+  contentEn Json?     @map("content_en")
+  createdAt DateTime  @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt DateTime  @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  day      SeriesDay         @relation(fields: [dayId], references: [id], onDelete: Cascade)
+  passages BlockPassage[]
+  answers  UserBlockAnswer[]
+
+  @@index([dayId, sortOrder])
+  @@map("day_blocks")
+}
+
+model BlockPassage {
+  id        String   @id @default(uuid()) @db.Uuid
+  blockId   String   @map("block_id") @db.Uuid
+  passageId String   @map("passage_id") @db.Uuid
+  /// Position inside the block (compare: 0 = Old Testament, 1 = New Testament).
+  sortOrder Int      @default(0) @map("sort_order")
+  createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  block   DayBlock @relation(fields: [blockId], references: [id], onDelete: Cascade)
+  passage Passage  @relation(fields: [passageId], references: [id], onDelete: Restrict)
+
+  @@unique([blockId, sortOrder])
+  @@index([passageId])
+  @@map("block_passages")
+}
+
+model UserSeriesProgress {
+  id          String    @id @default(uuid()) @db.Uuid
+  userId      String    @map("user_id") @db.Uuid
+  seriesId    String    @map("series_id") @db.Uuid
+  /// Next day to do (1-based); stays at the last day once completed.
+  currentDay  Int       @default(1) @map("current_day")
+  startedAt   DateTime  @default(now()) @map("started_at") @db.Timestamptz(3)
+  completedAt DateTime? @map("completed_at") @db.Timestamptz(3)
+  createdAt   DateTime  @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt   DateTime  @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+  series Series @relation(fields: [seriesId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, seriesId])
+  @@map("user_series_progress")
+}
+
+model UserDayCompletion {
+  id          String   @id @default(uuid()) @db.Uuid
+  userId      String   @map("user_id") @db.Uuid
+  dayId       String   @map("day_id") @db.Uuid
+  completedAt DateTime @map("completed_at") @db.Timestamptz(3)
+  createdAt   DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt   DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  user User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  day  SeriesDay @relation(fields: [dayId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, dayId])
+  @@index([userId, completedAt])
+  @@map("user_day_completions")
+}
+
+/// Private: only the user reads it. `answer` holds an AES-256-GCM envelope, never plain text.
+model UserBlockAnswer {
+  id        String   @id @default(uuid()) @db.Uuid
+  userId    String   @map("user_id") @db.Uuid
+  blockId   String   @map("block_id") @db.Uuid
+  answer    Json
+  createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  user  User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  block DayBlock @relation(fields: [blockId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, blockId])
+  @@map("user_block_answers")
 }

@@ -8,6 +8,7 @@ import {
 } from '@bibleapp/shared';
 import { afterAll, beforeAll, beforeEach, describe, expect, it } from 'vitest';
 import { daysToMs } from '../src/bible-sync/constants';
+import { allPassagesProvider } from '../src/bible-sync/required-passages';
 import { ensureBibleVersions } from '../src/bible-sync/versions';
 import { createPassage } from './fake-api-bible';
 import {
@@ -22,7 +23,8 @@ import {
 let ctx: TestContext;
 
 beforeAll(async () => {
-  ctx = await createTestContext();
+  // These tests create bare passages without series, so every passage counts as in use.
+  ctx = await createTestContext({ requiredPassages: allPassagesProvider });
 });
 afterAll(async () => {
   await closeTestContext(ctx);
