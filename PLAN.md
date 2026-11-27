@@ -58,12 +58,12 @@
 
 ## Decisiones tomadas al arrancar (fuera de `CLAUDE.md`)
 
-| Tema             | Decisión                                              | Estado              |
-| ---------------- | ----------------------------------------------------- | ------------------- |
-| PostgreSQL local | Docker (`docker-compose.yml`), puerto 5436            | Asumida por defecto |
-| Sesiones         | Tabla `refresh_tokens` para rotación y revocación     | Asumida por defecto |
-| CI               | GitHub Actions (requiere crear el repositorio remoto) | Asumida por defecto |
-| Pruebas          | Vitest                                                | Asumida por defecto |
+| Tema             | Decisión                                          | Estado              |
+| ---------------- | ------------------------------------------------- | ------------------- |
+| PostgreSQL local | Docker (`docker-compose.yml`), puerto 5436        | Asumida por defecto |
+| Sesiones         | Tabla `refresh_tokens` para rotación y revocación | Asumida por defecto |
+| CI               | GitHub Actions en `cesarpi80/Biblia`              | Confirmada          |
+| Pruebas          | Vitest                                            | Asumida por defecto |
 
 ## Puntos abiertos detectados en `CLAUDE.md`
 
