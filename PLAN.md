@@ -27,8 +27,10 @@
 
 - Confirmar en `docs.api.bible` la URL base, encabezados, IDs de RVR1960 y KJV, y el mecanismo actual de FUMS.
 - Cliente de API con reintentos (máx. 3, espera creciente), `passage_cache`, contador `bible_api_calls` con tope en 4,500.
-- Sincronización mensual y al publicar (pg-boss), cola de FUMS, panel de uso para el super administrador.
+- Renovación diaria a los 28 días y sincronización al publicar (pg-boss), cola de FUMS, panel de uso para el super administrador.
 - Pruebas solo con API simulada.
+
+**Estado (2026-11-27):** construida y probada con la API simulada. Falta la clave de API.Bible para confirmar los IDs de RVR1960 y KJV (`pnpm --filter @bibleapp/api bible:list-bibles`) y verificar con la primera llamada real que el token de FUMS llega como `meta.fumsToken` y el formato de `content-type=json`.
 
 **Listo cuando:** las pruebas demuestran que el tope detiene las llamadas, que ningún bloque en caché supera 500 versículos consecutivos y que los pasajes de más de 30 días no se sirven.
 
@@ -58,16 +60,21 @@
 
 ## Decisiones tomadas al arrancar (fuera de `CLAUDE.md`)
 
-| Tema             | Decisión                                          | Estado              |
-| ---------------- | ------------------------------------------------- | ------------------- |
-| PostgreSQL local | Docker (`docker-compose.yml`), puerto 5436        | Asumida por defecto |
-| Sesiones         | Tabla `refresh_tokens` para rotación y revocación | Asumida por defecto |
-| CI               | GitHub Actions en `cesarpi80/Biblia`              | Confirmada          |
-| Pruebas          | Vitest                                            | Asumida por defecto |
+| Tema               | Decisión                                                                       | Estado               |
+| ------------------ | ------------------------------------------------------------------------------ | -------------------- |
+| PostgreSQL local   | Docker (`docker-compose.yml`), puerto 5436                                     | Asumida por defecto  |
+| Sesiones           | Tabla `refresh_tokens` para rotación y revocación                              | Asumida por defecto  |
+| CI                 | GitHub Actions en `cesarpi80/Biblia`                                           | Confirmada           |
+| Pruebas            | Vitest                                                                         | Asumida por defecto  |
+| Refresco del caché | Proceso diario que renueva a los 28 días (no el día 1 de cada mes)             | Confirmada por Cesar |
+| FUMS               | Se reportan las lecturas de la app y del panel, con `device_id` y `session_id` | Confirmada por Cesar |
+| Pasajes requeridos | Hasta que existan las series (Fase 2), todo `passages` cuenta como "en uso"    | Temporal             |
 
 ## Puntos abiertos detectados en `CLAUDE.md`
 
-1. **Presupuesto de llamadas y series de iglesia.** Las series propias de los pastores comparten el tope global de 4,500. 50 iglesias con una serie de 5 días ya suman 2,500 llamadas al mes. Decidir antes de la Fase 2: cupo por iglesia, aprobación previa o pasajes solo del catálogo.
+1. **Presupuesto de llamadas y series de iglesia.** Las series propias de los pastores comparten el tope global de 4,500. Con la renovación a los 28 días, cada serie de 5 días cuesta hasta 100 llamadas en un mes (50 pares pasaje-versión × 2 renovaciones): 45 series llenan el tope. Decidir antes de la Fase 2: cupo por iglesia, aprobación previa o pasajes solo del catálogo.
 2. **Tablas o campos que faltan en la sección 6:** `refresh_tokens`, `crisis_resources`, marca `is_sensitive` en `topics`, hora del recordatorio en `users`.
 3. **Referencia cruzada:** la sección 3, punto 2, dice "sección 7"; el proceso programado está en la sección 8.
-4. **Correo saliente:** la aprobación de iglesias envía correo al pastor; falta elegir proveedor (Fase 3).
+4. **Atribución del plan Starter:** las condiciones exigen una cita visible con enlace a https://api.bible en la interfaz. Va junto al aviso de copyright (Fase 2).
+5. **Alerta al super administrador:** por ahora una sincronización omitida por presupuesto queda en la bitácora del panel y en el registro del servidor; el aviso por correo llega con el proveedor de correo (Fase 3).
+6. **Correo saliente:** la aprobación de iglesias envía correo al pastor; falta elegir proveedor (Fase 3).

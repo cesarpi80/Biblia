@@ -47,6 +47,10 @@ Todo el diseño del backend gira alrededor de estas reglas de API.Bible. Si una 
 8. **Uso no comercial estricto.** No agregues anuncios, compras, niveles de pago ni funciones "premium".
 9. **No copies textos bíblicos de otras fuentes** (archivos de GitHub, otras APIs, tu propio conocimiento). Los únicos textos bíblicos en la base son los que devuelve API.Bible.
 
+10. **Atribución del plan Starter.** Las condiciones exigen "a visible citation and hyperlink to https://api.bible" dentro de la interfaz. Va junto al aviso de copyright.
+
+**Confirmado en docs.api.bible (2026-11-27):** URL base `https://rest.api.bible/v1`, encabezado `api-key`, pasajes en `GET /bibles/{bibleId}/passages/{passageId}` (máx. 200 versículos por llamada), FUMS desde servidor con `GET https://fums.api.bible/f3?t=…&dId=…&sId=…&uId=…` (admite varios `t`). Los IDs de RVR1960 y KJV no están publicados: salen de `GET /bibles` con la clave de la cuenta. La documentación no confirma si el token de FUMS llega como `meta.fumsToken` en las respuestas de pasajes; verificarlo con la primera llamada real.
+
 **Antes de implementar el cliente de la API**, consulta `https://docs.api.bible` para confirmar la URL base, los encabezados, los identificadores de las Biblias (RVR1960 y KJV) y el mecanismo actual de FUMS. No los asumas.
 
 ### Pendientes que Cesar debe confirmar con support@api.bible
@@ -115,7 +119,7 @@ Usa UUID como llave primaria y `created_at` / `updated_at` en todas las tablas.
 - `bible_versions`: code (`RVR1960`|`KJV`), api_bible_id, language, copyright_text
 - `passage_cache`: passage_id, bible_version_id, content, fums_token, fetched_at. Llave única (passage_id, bible_version_id).
 - `bible_api_calls`: month (`YYYY-MM`), count. Se incrementa en cada llamada real.
-- `fums_queue`: fums_token, user_ref, viewed_at, sent_at
+- `fums_queue`: fums_token, user_ref, device_id, session_id, viewed_at, sent_at. Se reportan las lecturas de la app y del panel web (decisión de Cesar, 2026-11-27) con `GET https://fums.api.bible/f3`.
 - `monthly_book`: month, book_code, segment_number, from_chapter, to_chapter, active_from, active_to
 
 **Comunidad** (todas con `church_id`)
@@ -176,12 +180,14 @@ Cesar y un pastor revisor proveen el contenido. Crea el esquema, el editor y **u
 
 Proceso programado en `/apps/api/src/bible-sync`.
 
-**Sincronización mensual (día 1, 03:00 UTC):**
+**Renovación diaria (03:00 UTC).** Decidido por Cesar el 2026-11-27: una sincronización el día 1 de cada mes dejaría huecos de 31 días, y API.Bible exige renovar al menos cada 30.
 1. Reúne todas las referencias de `passages` usadas por series publicadas.
-2. Calcula las llamadas necesarias: pasajes × versiones activas (RVR1960 y KJV) + capítulos del libro del mes.
-3. Si el total supera 4,500, **no ejecuta nada** y alerta al super administrador con el desglose.
+2. Calcula las llamadas necesarias hoy: pares pasaje × versión activa (RVR1960 y KJV) que faltan en caché o que cumplen **28 días**, más los capítulos del libro del mes.
+3. Si el uso del mes más esas llamadas supera 4,500, **no ejecuta nada** y alerta al super administrador con el desglose.
 4. Pide cada pasaje, guarda contenido, token de FUMS y copyright; incrementa `bible_api_calls`.
 5. Borra de `passage_cache` lo que ya no pertenece a ninguna serie publicada.
+
+Con renovación cada 28 días, un pasaje puede pedirse dos veces en un mismo mes calendario. La proyección mensual cuenta ese peor caso.
 
 **Sincronización al publicar:** cuando una serie pasa a `published`, pide solo sus pasajes faltantes, respetando el tope.
 
