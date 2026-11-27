@@ -1,0 +1,57 @@
+import * as Notifications from 'expo-notifications';
+import { Platform } from 'react-native';
+import { i18n } from './i18n';
+
+const CHANNEL_ID = 'study-reminders';
+
+export type ReminderResult = 'scheduled' | 'off' | 'denied';
+
+Notifications.setNotificationHandler({
+  handleNotification: () =>
+    Promise.resolve({
+      shouldShowBanner: true,
+      shouldShowList: true,
+      shouldPlaySound: false,
+      shouldSetBadge: false,
+    }),
+});
+
+/**
+ * Daily study reminder as a local notification at the user's chosen time.
+ * Local scheduling needs no push token; push notifications come with Phase 3.
+ */
+export async function scheduleDailyReminder(
+  time: string | null,
+  { askPermission }: { askPermission: boolean },
+): Promise<ReminderResult> {
+  await Notifications.cancelAllScheduledNotificationsAsync();
+  if (!time) return 'off';
+
+  const [hour, minute] = time.split(':').map((part) => Number.parseInt(part, 10));
+  if (hour === undefined || minute === undefined || Number.isNaN(hour) || Number.isNaN(minute)) {
+    return 'off';
+  }
+
+  let permission = await Notifications.getPermissionsAsync();
+  if (!permission.granted && askPermission && permission.canAskAgain) {
+    permission = await Notifications.requestPermissionsAsync();
+  }
+  if (!permission.granted) return 'denied';
+
+  if (Platform.OS === 'android') {
+    await Notifications.setNotificationChannelAsync(CHANNEL_ID, {
+      name: i18n.t('profile.reminder'),
+      importance: Notifications.AndroidImportance.DEFAULT,
+    });
+  }
+  await Notifications.scheduleNotificationAsync({
+    content: { title: i18n.t('profile.reminderTitle'), body: i18n.t('profile.reminderBody') },
+    trigger: {
+      type: Notifications.SchedulableTriggerInputTypes.DAILY,
+      hour,
+      minute,
+      channelId: CHANNEL_ID,
+    },
+  });
+  return 'scheduled';
+}

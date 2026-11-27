@@ -16,7 +16,8 @@ import {
   useRef,
   useState,
 } from 'react';
-import { type ClientResult, request } from './api';
+import type { z } from 'zod';
+import { type ClientResult, request, type RequestOptions } from './api';
 import { i18n } from './i18n';
 
 const REFRESH_TOKEN_KEY = 'bibleapp.refreshToken';
@@ -29,6 +30,13 @@ interface AuthContextValue {
   signIn: (input: LoginInput) => Promise<ClientResult<AuthResponse>>;
   signUp: (input: RegisterInput) => Promise<ClientResult<AuthResponse>>;
   signOut: () => Promise<void>;
+  /** Authenticated request; renews the access token once on 401. */
+  api: <S extends z.ZodType>(
+    path: string,
+    options?: Omit<RequestOptions<S>, 'accessToken'>,
+  ) => Promise<ClientResult<z.infer<S>>>;
+  /** Replaces the signed-in user after a profile change. */
+  updateUser: (user: PublicUser) => void;
 }
 
 const AuthContext = createContext<AuthContextValue | null>(null);
@@ -40,6 +48,8 @@ const AuthContext = createContext<AuthContextValue | null>(null);
 export function AuthProvider({ children }: { children: ReactNode }) {
   const [state, setState] = useState<AuthState>({ status: 'loading' });
   const accessToken = useRef<string | null>(null);
+  // Refresh tokens rotate and reuse revokes every session, so only one renewal may run at a time.
+  const renewing = useRef<Promise<boolean> | null>(null);
 
   const applySession = useCallback(async (session: AuthResponse) => {
     await SecureStore.setItemAsync(REFRESH_TOKEN_KEY, session.tokens.refreshToken);
@@ -117,9 +127,50 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     await clearSession();
   }, [clearSession]);
 
+  const renew = useCallback((): Promise<boolean> => {
+    renewing.current ??= (async () => {
+      try {
+        const refreshToken = await SecureStore.getItemAsync(REFRESH_TOKEN_KEY);
+        if (!refreshToken) return false;
+        const result = await request('/auth/refresh', {
+          method: 'POST',
+          body: { refreshToken },
+          schema: authResponseSchema,
+        });
+        if (result.ok) {
+          await applySession(result.data);
+          return true;
+        }
+        if (result.status === 401) await clearSession();
+        return false;
+      } finally {
+        renewing.current = null;
+      }
+    })();
+    return renewing.current;
+  }, [applySession, clearSession]);
+
+  const api = useCallback(
+    async <S extends z.ZodType>(
+      path: string,
+      options: Omit<RequestOptions<S>, 'accessToken'> = {},
+    ): Promise<ClientResult<z.infer<S>>> => {
+      const first = await request(path, { ...options, accessToken: accessToken.current });
+      if (first.ok || first.status !== 401) return first;
+      if (!(await renew())) return first;
+      return request(path, { ...options, accessToken: accessToken.current });
+    },
+    [renew],
+  );
+
+  const updateUser = useCallback((user: PublicUser) => {
+    void i18n.changeLanguage(user.locale);
+    setState({ status: 'signedIn', user });
+  }, []);
+
   const value = useMemo(
-    () => ({ state, signIn, signUp, signOut }),
-    [state, signIn, signUp, signOut],
+    () => ({ state, signIn, signUp, signOut, api, updateUser }),
+    [state, signIn, signUp, signOut, api, updateUser],
   );
   return <AuthContext.Provider value={value}>{children}</AuthContext.Provider>;
 }

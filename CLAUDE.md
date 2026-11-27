@@ -199,6 +199,8 @@ Con renovación cada 28 días, un pasaje puede pedirse dos veces en un mismo mes
 
 **Presupuesto de referencia:** 20 series × 5 días × 5 pasajes × 2 versiones = 1,000 llamadas al mes. El panel del super administrador muestra uso actual, proyección y cuántas series más caben.
 
+**Cupo de iglesias (decidido por Cesar el 2026-11-27):** cada iglesia publica como máximo 4 series nuevas por mes calendario, contadas por su primera publicación. Además, ninguna serie se publica si el peor caso mensual de llamadas superaría 4,500.
+
 **Reglas del cliente de API:**
 - Reintentos con espera creciente, máximo 3.
 - Si la API falla, se sigue sirviendo el caché existente mientras tenga menos de 30 días.

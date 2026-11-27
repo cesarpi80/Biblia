@@ -1,13 +1,42 @@
+import { meResponseSchema } from '@bibleapp/shared';
 import { colors, fontSizes } from '@bibleapp/ui-tokens';
+import { getCalendars } from 'expo-localization';
 import { Tabs } from 'expo-router';
+import { useEffect } from 'react';
 import { BookOpen, Church, Sun, User } from 'lucide-react-native';
 import { useTranslation } from 'react-i18next';
+import { useAuth, useCurrentUser } from '@/lib/auth';
+import { scheduleDailyReminder } from '@/lib/reminders';
 import { interFonts, useLayoutSize } from '@/lib/theme';
+
+/**
+ * Keeps the server's time zone in step with the device (day unlocks and streaks
+ * use it) and re-creates the local reminder on this device after sign-in.
+ */
+function useDeviceSync() {
+  const { api, updateUser } = useAuth();
+  const user = useCurrentUser();
+
+  useEffect(() => {
+    const timeZone = getCalendars()[0]?.timeZone;
+    if (!timeZone || timeZone === user.timeZone) return;
+    void api('/me', { method: 'PATCH', body: { timeZone }, schema: meResponseSchema }).then(
+      (result) => {
+        if (result.ok) updateUser(result.data.user);
+      },
+    );
+  }, [api, updateUser, user.timeZone]);
+
+  useEffect(() => {
+    void scheduleDailyReminder(user.reminderTime, { askPermission: false });
+  }, [user.reminderTime]);
+}
 
 /** Bottom tabs on phones; a side rail on tablets (width >= 600). */
 export default function TabsLayout() {
   const { t } = useTranslation();
   const isTablet = useLayoutSize() !== 'phone';
+  useDeviceSync();
 
   return (
     <Tabs

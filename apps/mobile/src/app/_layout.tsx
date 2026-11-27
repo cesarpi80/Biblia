@@ -5,6 +5,7 @@ import {
   Inter_700Bold,
   useFonts,
 } from '@expo-google-fonts/inter';
+import { SourceSerif4_400Regular } from '@expo-google-fonts/source-serif-4';
 import { Stack } from 'expo-router';
 import * as SplashScreen from 'expo-splash-screen';
 import { StatusBar } from 'expo-status-bar';
@@ -16,7 +17,12 @@ void SplashScreen.preventAutoHideAsync();
 
 function RootNavigator() {
   const { state } = useAuth();
-  const [fontsLoaded] = useFonts({ Inter_400Regular, Inter_600SemiBold, Inter_700Bold });
+  const [fontsLoaded] = useFonts({
+    Inter_400Regular,
+    Inter_600SemiBold,
+    Inter_700Bold,
+    SourceSerif4_400Regular,
+  });
   const ready = fontsLoaded && state.status !== 'loading';
 
   useEffect(() => {
@@ -27,8 +33,16 @@ function RootNavigator() {
 
   return (
     <Stack screenOptions={{ headerShown: false }}>
-      <Stack.Protected guard={state.status === 'signedIn'}>
+      {/* First use: the faith question assigns the track before anything else. */}
+      <Stack.Protected guard={state.status === 'signedIn' && state.user.track === null}>
+        <Stack.Screen name="onboarding" />
+      </Stack.Protected>
+      <Stack.Protected guard={state.status === 'signedIn' && state.user.track !== null}>
         <Stack.Screen name="(tabs)" />
+        <Stack.Screen name="topic/[slug]" />
+        <Stack.Screen name="series/[id]/index" />
+        <Stack.Screen name="series/[id]/day/[day]" />
+        <Stack.Screen name="series/[id]/complete" options={{ gestureEnabled: false }} />
       </Stack.Protected>
       <Stack.Protected guard={state.status === 'signedOut'}>
         <Stack.Screen name="(auth)" />

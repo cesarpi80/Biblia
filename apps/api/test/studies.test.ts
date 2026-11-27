@@ -1,13 +1,15 @@
-import type {
-  CompleteDayResponse,
-  EditorSeriesResponse,
-  MyStudiesResponse,
-  PublicUser,
-  SeriesDetail,
-  SeriesDocument,
-  SeriesSummary,
-  Topic,
-  Track,
+import {
+  blockContentSchemas,
+  BLOCK_PASSAGE_COUNT,
+  type CompleteDayResponse,
+  type EditorSeriesResponse,
+  type MyStudiesResponse,
+  type PublicUser,
+  type SeriesDetail,
+  type SeriesDocument,
+  type SeriesSummary,
+  type Topic,
+  type Track,
 } from '@bibleapp/shared';
 import { afterAll, afterEach, beforeAll, beforeEach, describe, expect, it } from 'vitest';
 import { readSeedFile, seedStudies } from '../src/seed/studies';
@@ -333,6 +335,40 @@ describe('studies for users', () => {
 
     await ctx.db.church.update({ where: { id: churchA }, data: { status: 'suspended' } });
     expect(await anxietySeries(ctx, memberA.token, 'growing')).toHaveLength(1);
+  });
+
+  it('completes the sample series in both tracks and both languages', async () => {
+    for (const track of ['exploring', 'growing'] as const) {
+      for (const locale of ['es', 'en'] as const) {
+        clock = new Date('2026-11-10T18:00:00Z');
+        const user = await member(ctx, 'visitor', null, { locale, track });
+        const id = await seededSeriesId(ctx, track);
+        const detail = (await call(ctx, user.token, 'GET', `/studies/series/${id}`)).json<{
+          series: SeriesDetail;
+        }>().series;
+        expect(detail.language).toBe(locale);
+        expect(detail.days).toHaveLength(5);
+
+        for (const day of detail.days) {
+          expect(day.title).not.toBe('');
+          for (const block of day.blocks) {
+            expect(blockContentSchemas[block.type].safeParse(block.content).success).toBe(true);
+            expect(block.passages).toHaveLength(BLOCK_PASSAGE_COUNT[block.type]);
+          }
+          const done = await call(
+            ctx,
+            user.token,
+            'POST',
+            `/studies/series/${id}/days/${day.dayNumber}/complete`,
+          );
+          expect(done.statusCode).toBe(200);
+          clock = new Date(clock.getTime() + 24 * 60 * 60 * 1000);
+        }
+        const mine = (await call(ctx, user.token, 'GET', '/me/studies')).json<MyStudiesResponse>();
+        expect(mine.completed.map((series) => series.id)).toEqual([id]);
+        expect(mine.streak.longest).toBe(5);
+      }
+    }
   });
 
   it('hides drafts from everyone outside the editor', async () => {

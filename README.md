@@ -19,13 +19,14 @@ Monorepo de la app de estudios bíblicos y comunidad de iglesias. El documento d
 
 ```sh
 pnpm install
-cp .env.example .env            # luego llena JWT_ACCESS_SECRET y JWT_REFRESH_SECRET (32+ caracteres, distintos)
+cp .env.example .env            # luego llena JWT_ACCESS_SECRET, JWT_REFRESH_SECRET y DATA_ENCRYPTION_KEY
 pnpm db:up                      # PostgreSQL en localhost:5436 (bases bibleapp y bibleapp_test)
 pnpm --filter @bibleapp/api db:generate
 pnpm --filter @bibleapp/api db:deploy
+pnpm --filter @bibleapp/api db:seed  # temas y la serie de ejemplo sobre ansiedad (en borrador)
 ```
 
-Para generar secretos: `openssl rand -hex 32`.
+Para generar secretos: `openssl rand -hex 32`. `DATA_ENCRYPTION_KEY` cifra en reposo las respuestas de diario; si se pierde, esas respuestas ya no se pueden leer.
 
 ## Desarrollo
 

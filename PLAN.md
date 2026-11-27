@@ -42,6 +42,8 @@
 
 **Listo cuando:** se completa la serie de ejemplo en ambos caminos e idiomas, en teléfono y tablet.
 
+**Estado (2026-11-27):** API, editor del panel y pantallas móviles construidos. Las pruebas completan la serie de ejemplo en ambos caminos e idiomas, y la app empaqueta para Android e iOS. Falta recorrerla en un teléfono y una tablet reales (Expo Go). Sin la clave de API.Bible, los pasajes muestran solo la referencia.
+
 ## Fase 3 — Comunidad
 
 - Capa central de filtrado por `church_id` antes que cualquier tabla de comunidad.
@@ -60,21 +62,27 @@
 
 ## Decisiones tomadas al arrancar (fuera de `CLAUDE.md`)
 
-| Tema               | Decisión                                                                       | Estado               |
-| ------------------ | ------------------------------------------------------------------------------ | -------------------- |
-| PostgreSQL local   | Docker (`docker-compose.yml`), puerto 5436                                     | Asumida por defecto  |
-| Sesiones           | Tabla `refresh_tokens` para rotación y revocación                              | Asumida por defecto  |
-| CI                 | GitHub Actions en `cesarpi80/Biblia`                                           | Confirmada           |
-| Pruebas            | Vitest                                                                         | Asumida por defecto  |
-| Refresco del caché | Proceso diario que renueva a los 28 días (no el día 1 de cada mes)             | Confirmada por Cesar |
-| FUMS               | Se reportan las lecturas de la app y del panel, con `device_id` y `session_id` | Confirmada por Cesar |
-| Pasajes requeridos | Hasta que existan las series (Fase 2), todo `passages` cuenta como "en uso"    | Temporal             |
+| Tema                    | Decisión                                                                                                                       | Estado               |
+| ----------------------- | ------------------------------------------------------------------------------------------------------------------------------ | -------------------- |
+| PostgreSQL local        | Docker (`docker-compose.yml`), puerto 5436                                                                                     | Asumida por defecto  |
+| Sesiones                | Tabla `refresh_tokens` para rotación y revocación                                                                              | Asumida por defecto  |
+| CI                      | GitHub Actions en `cesarpi80/Biblia`                                                                                           | Confirmada           |
+| Pruebas                 | Vitest                                                                                                                         | Asumida por defecto  |
+| Refresco del caché      | Proceso diario que renueva a los 28 días (no el día 1 de cada mes)                                                             | Confirmada por Cesar |
+| FUMS                    | Se reportan las lecturas de la app y del panel, con `device_id` y `session_id`                                                 | Confirmada por Cesar |
+| Pasajes requeridos      | Los citados por series publicadas                                                                                              | Fase 2               |
+| Cupo de iglesias        | 4 series nuevas por iglesia al mes calendario (UTC), contadas por su primera publicación; volver a publicar no cuenta otra vez | Confirmada por Cesar |
+| Tope al publicar        | No se publica si el peor caso mensual (pares pasaje-versión × 2) supera 4,500                                                  | Asumida por defecto  |
+| Pasajes de un estudio   | Un solo capítulo por pasaje; los rangos entre capítulos se rechazan                                                            | Asumida por defecto  |
+| Recordatorios           | Notificación local diaria en el dispositivo (sin token de push en la Fase 2)                                                   | Asumida por defecto  |
+| Vista previa del editor | Muestra solo referencias; el texto bíblico aparece únicamente en la app                                                        | Asumida por defecto  |
+| Respuestas de diario    | Cifradas en reposo con AES-256-GCM (`DATA_ENCRYPTION_KEY`)                                                                     | Asumida por defecto  |
 
 ## Puntos abiertos detectados en `CLAUDE.md`
 
-1. **Presupuesto de llamadas y series de iglesia.** Las series propias de los pastores comparten el tope global de 4,500. Con la renovación a los 28 días, cada serie de 5 días cuesta hasta 100 llamadas en un mes (50 pares pasaje-versión × 2 renovaciones): 45 series llenan el tope. Decidir antes de la Fase 2: cupo por iglesia, aprobación previa o pasajes solo del catálogo.
-2. **Tablas o campos que faltan en la sección 6:** `refresh_tokens`, `crisis_resources`, marca `is_sensitive` en `topics`, hora del recordatorio en `users`.
+1. **Presupuesto de llamadas y series de iglesia.** Resuelto con un cupo de 4 series nuevas por iglesia al mes, más el tope global: ninguna publicación pasa si el peor caso mensual superaría 4,500. A escala, el tope global es el límite real: con 5,000 iglesias, el cupo permitiría miles de series, pero el plan Starter solo alcanza para unas 45 series con pasajes distintos. Las condiciones de ministerio con licensing@americanbible.org siguen pendientes.
+2. **Tablas o campos que faltan en la sección 6:** `refresh_tokens`, `crisis_resources` (Fase 4). Ya agregados en la Fase 2: `topics.is_sensitive`, `users.reminder_time` y `users.time_zone`.
 3. **Referencia cruzada:** la sección 3, punto 2, dice "sección 7"; el proceso programado está en la sección 8.
-4. **Atribución del plan Starter:** las condiciones exigen una cita visible con enlace a https://api.bible en la interfaz. Va junto al aviso de copyright (Fase 2).
+4. **Atribución del plan Starter:** resuelto en la Fase 2. Toda pantalla de día con pasajes muestra el copyright de la API y el enlace a https://api.bible.
 5. **Alerta al super administrador:** por ahora una sincronización omitida por presupuesto queda en la bitácora del panel y en el registro del servidor; el aviso por correo llega con el proveedor de correo (Fase 3).
 6. **Correo saliente:** la aprobación de iglesias envía correo al pastor; falta elegir proveedor (Fase 3).
