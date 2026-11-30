@@ -228,4 +228,53 @@ describe('rate limits', () => {
       await closeTestContext(limited);
     }
   });
+
+  it('counts each client separately behind the proxy', async () => {
+    const limited = await createTestContext({
+      env: { TRUST_PROXY: 1 },
+      rateLimits: { credentialAttemptsPerMinute: 1 },
+    });
+    try {
+      const attempt = (ip: string) =>
+        limited.app.inject({
+          method: 'POST',
+          url: '/auth/login',
+          headers: { 'x-forwarded-for': ip },
+          payload: { email: uniqueEmail(), password: 'whatever-password' },
+        });
+      expect((await attempt('203.0.113.1')).statusCode).toBe(401);
+      expect((await attempt('203.0.113.2')).statusCode).toBe(401);
+      expect((await attempt('203.0.113.1')).statusCode).toBe(429);
+    } finally {
+      await closeTestContext(limited);
+    }
+  });
+});
+
+describe('app info', () => {
+  it('is public and null until configured', async () => {
+    const response = await ctx.app.inject({ method: 'GET', url: '/app-info' });
+    expect(response.statusCode).toBe(200);
+    expect(response.json()).toEqual({ privacyUrl: null, termsUrl: null, feedbackEmail: null });
+  });
+
+  it('returns the configured legal pages and feedback address', async () => {
+    const configured = await createTestContext({
+      env: {
+        PRIVACY_URL: 'https://example.test/privacidad',
+        TERMS_URL: 'https://example.test/terminos',
+        FEEDBACK_EMAIL: 'piloto@example.test',
+      },
+    });
+    try {
+      const response = await configured.app.inject({ method: 'GET', url: '/app-info' });
+      expect(response.json()).toEqual({
+        privacyUrl: 'https://example.test/privacidad',
+        termsUrl: 'https://example.test/terminos',
+        feedbackEmail: 'piloto@example.test',
+      });
+    } finally {
+      await closeTestContext(configured);
+    }
+  });
 });

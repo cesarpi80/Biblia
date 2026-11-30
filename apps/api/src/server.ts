@@ -20,6 +20,14 @@ const app = await buildApp({
   logger: { level: env.NODE_ENV === 'production' ? 'info' : 'debug' },
 });
 
+if (env.NODE_ENV === 'production') {
+  // The server runs without these, but the pilot needs them (README, "Piloto").
+  const missing = (['API_BIBLE_KEY', 'SMTP_HOST', 'PRIVACY_URL', 'TERMS_URL'] as const).filter(
+    (key) => !env[key],
+  );
+  if (missing.length > 0) app.log.warn({ missing }, 'production settings not configured yet');
+}
+
 const shutdown = async (): Promise<void> => {
   await app.close();
   await boss.stop();

@@ -10,6 +10,8 @@ const envSchema = z
   .object({
     NODE_ENV: z.enum(['development', 'test', 'production']).default('development'),
     PORT: z.coerce.number().int().positive().default(4000),
+    /** Reverse proxies in front of the API (1 behind Caddy); rate limits then key on the client IP. */
+    TRUST_PROXY: z.coerce.number().int().min(0).max(3).default(0),
     DATABASE_URL: z.string().min(1),
     JWT_ACCESS_SECRET: z.string().min(32),
     JWT_REFRESH_SECRET: z.string().min(32),
@@ -41,6 +43,10 @@ const envSchema = z
     S3_SECRET_KEY: optionalString,
     // Expo push service; optional unless "enhanced security" is enabled in the Expo project.
     EXPO_ACCESS_TOKEN: optionalString,
+    // Legal pages linked from sign-up and the profile, and where pilot feedback goes.
+    PRIVACY_URL: optionalString.pipe(z.url().optional()),
+    TERMS_URL: optionalString.pipe(z.url().optional()),
+    FEEDBACK_EMAIL: optionalString.pipe(z.email().optional()),
     FEATURE_GIVING_LINK: z
       .enum(['true', 'false'])
       .default('false')

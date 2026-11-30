@@ -6,6 +6,7 @@ export const TEST_DATABASE_URL =
 export const testEnv: Env = {
   NODE_ENV: 'test',
   PORT: 0,
+  TRUST_PROXY: 0,
   DATABASE_URL: TEST_DATABASE_URL,
   JWT_ACCESS_SECRET: 'test-access-secret-test-access-secret-0001',
   JWT_REFRESH_SECRET: 'test-refresh-secret-test-refresh-secret-0002',
@@ -29,5 +30,8 @@ export const testEnv: Env = {
   S3_ACCESS_KEY: undefined,
   S3_SECRET_KEY: undefined,
   EXPO_ACCESS_TOKEN: undefined,
+  PRIVACY_URL: undefined,
+  TERMS_URL: undefined,
+  FEEDBACK_EMAIL: undefined,
   FEATURE_GIVING_LINK: false,
 };

@@ -14,3 +14,4 @@ export * from './moderation';
 export * from './bible/monthly-plan';
 export * from './schemas/monthly-book';
 export * from './schemas/crisis';
+export * from './schemas/app-info';

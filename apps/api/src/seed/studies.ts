@@ -1,3 +1,4 @@
+import { existsSync } from 'node:fs';
 import { readFile } from 'node:fs/promises';
 import { seriesDocumentSchema } from '@bibleapp/shared';
 import { z } from 'zod';
@@ -55,10 +56,11 @@ const seedFileSchema = z.object({
   series: z.array(seriesDocumentSchema.omit({ topicId: true })),
 });
 
-export const ANXIETY_SERIES_FILE = new URL(
-  '../../prisma/seed-data/anxiety-series.json',
-  import.meta.url,
-);
+// apps/api/prisma/seed-data, seen from src/seed (tsx) or from dist (production image).
+const SEED_FILE = 'prisma/seed-data/anxiety-series.json';
+const fromSource = new URL(`../../${SEED_FILE}`, import.meta.url);
+const fromBuild = new URL(`../${SEED_FILE}`, import.meta.url);
+export const ANXIETY_SERIES_FILE = existsSync(fromSource) ? fromSource : fromBuild;
 
 export async function readSeedFile(file: URL = ANXIETY_SERIES_FILE) {
   return seedFileSchema.parse(JSON.parse(await readFile(file, 'utf8')));

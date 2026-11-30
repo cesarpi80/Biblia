@@ -1,7 +1,14 @@
 import { defineConfig } from 'tsup';
 
 export default defineConfig({
-  entry: ['src/server.ts', 'src/worker.ts'],
+  entry: {
+    server: 'src/server.ts',
+    worker: 'src/worker.ts',
+    // One-off commands for the production image (see README, "Piloto").
+    seed: 'src/seed/run.ts',
+    'list-bibles': 'src/bible-sync/list-bibles.ts',
+    'promote-admin': 'src/admin/promote-cli.ts',
+  },
   format: ['esm'],
   target: 'node22',
   platform: 'node',

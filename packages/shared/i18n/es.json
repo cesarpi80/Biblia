@@ -1,6 +1,6 @@
 {
   "common": {
-    "appName": "bibleapp",
+    "appName": "Biblia Pinol",
     "loading": "Cargando…",
     "comingSoon": "Muy pronto",
     "language": "Idioma",
@@ -722,5 +722,16 @@
     "languageIncomplete": "Falta completar el idioma {{language}}; no se mostrará en ese idioma.",
     "summaryLength": "En {{language}} dura unos {{minutes}} minutos; se recomiendan de 3 a 7.",
     "whereBlock": "Bloque {{block}}"
+  },
+  "legal": {
+    "notice": "Al crear una cuenta aceptas los términos de uso y la política de privacidad.",
+    "terms": "Términos de uso",
+    "privacy": "Política de privacidad",
+    "title": "Ayuda y avisos legales",
+    "feedback": "Enviar comentarios",
+    "feedbackHint": "Cuéntanos qué falló o qué mejorarías. Se abre tu correo.",
+    "feedbackSubject": "Comentarios sobre {{app}}",
+    "feedbackBody": "Escribe aquí tus comentarios:",
+    "version": "Versión {{version}}"
   }
 }

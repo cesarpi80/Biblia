@@ -1,3 +1,4 @@
+import { appInfoResponseSchema } from '@bibleapp/shared';
 import rateLimit from '@fastify/rate-limit';
 import Fastify, { type FastifyInstance, type FastifyServerOptions } from 'fastify';
 import {
@@ -75,7 +76,15 @@ export interface BuildAppOptions {
 
 export async function buildApp(options: BuildAppOptions): Promise<FastifyInstance> {
   const limits = { ...DEFAULT_RATE_LIMITS, ...options.rateLimits };
-  const app = Fastify({ logger: options.logger ?? false }).withTypeProvider<ZodTypeProvider>();
+  const app = Fastify({
+    logger: options.logger ?? false,
+    // Behind Caddy the socket is the proxy; the client IP comes from X-Forwarded-For.
+    // Trusting the first N hops is what a numeric trustProxy does; the types only take a function.
+    trustProxy:
+      options.env.TRUST_PROXY > 0
+        ? (_address: string, hop: number) => hop < options.env.TRUST_PROXY
+        : false,
+  }).withTypeProvider<ZodTypeProvider>();
 
   app.setValidatorCompiler(validatorCompiler);
   app.setSerializerCompiler(serializerCompiler);
@@ -104,6 +113,13 @@ export async function buildApp(options: BuildAppOptions): Promise<FastifyInstanc
     { schema: { response: { 200: z.object({ status: z.literal('ok') }) } } },
     () => ({ status: 'ok' as const }),
   );
+
+  const appInfo = {
+    privacyUrl: options.env.PRIVACY_URL ?? null,
+    termsUrl: options.env.TERMS_URL ?? null,
+    feedbackEmail: options.env.FEEDBACK_EMAIL ?? null,
+  };
+  app.get('/app-info', { schema: { response: { 200: appInfoResponseSchema } } }, () => appInfo);
 
   await app.register(churchPlugin, { db: options.db });
 
