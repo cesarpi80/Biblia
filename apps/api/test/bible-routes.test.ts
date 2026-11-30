@@ -76,6 +76,7 @@ describe('GET /bible/passages', () => {
         cacheId: fresh.id,
         content: [{ placeholder: true }],
         copyright: 'Fake copyright',
+        fetchedAt: fresh.fetchedAt.toISOString(),
       },
       { reference: 'ROM.8.28', version: 'RVR1960', available: false },
       { reference: 'PSA.23.1-PSA.23.6', version: 'RVR1960', available: false },

@@ -37,6 +37,7 @@ export async function readPassages(
       cacheId: row.id,
       content: row.content,
       copyright: version.copyrightText,
+      fetchedAt: row.fetchedAt.toISOString(),
     };
   });
 }

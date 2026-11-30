@@ -30,6 +30,8 @@ export const passageReadItemSchema = z.discriminatedUnion('available', [
     cacheId: z.uuid(),
     content: z.unknown(),
     copyright: z.string().nullable(),
+    /** When the server got it from API.Bible; copies on a device expire 30 days later. */
+    fetchedAt: z.iso.datetime(),
   }),
   z.object({
     reference: z.string(),

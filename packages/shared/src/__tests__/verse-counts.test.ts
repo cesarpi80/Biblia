@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { BOOK_CODES, type BookCode } from '../bible/books';
+import { referenceLabel } from '../bible/reference';
 import {
   bookVerseCount,
   chapterCount,
@@ -54,5 +55,15 @@ describe('verse counts', () => {
   it('builds whole-chapter references', () => {
     expect(chapterReference('JHN', 3)).toBe('JHN.3.1-JHN.3.36');
     expect(() => chapterReference('JUD', 2)).toThrow();
+  });
+});
+
+describe('referenceLabel', () => {
+  const name = (code: string) => (code === 'MAT' ? 'Mateo' : code);
+  it('formats ranges, single verses and ranges across chapters', () => {
+    expect(referenceLabel('MAT.6.25-MAT.6.34', name)).toBe('Mateo 6:25-34');
+    expect(referenceLabel('MAT.6.25', name)).toBe('Mateo 6:25');
+    expect(referenceLabel('MAT.6.34-MAT.7.2', name)).toBe('Mateo 6:34-7:2');
+    expect(referenceLabel('not a reference', name)).toBe('not a reference');
   });
 });

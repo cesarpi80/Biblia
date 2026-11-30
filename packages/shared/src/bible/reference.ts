@@ -56,3 +56,19 @@ export const passageRefSchema = z
   .string()
   .trim()
   .refine((value) => parsePassageRef(value) !== null, 'validation.passageRefInvalid');
+
+/**
+ * Readable label for an API.Bible passage id, e.g. `Mateo 6:25-34` or
+ * `Juan 3:36-4:2`. `bookName` turns a book code into the reader's language.
+ */
+export function referenceLabel(reference: string, bookName: (code: BookCode) => string): string {
+  const span = parsePassageRef(reference);
+  if (!span) return reference;
+  const book = bookName(span.bookCode);
+  const start = `${span.startChapter}:${span.startVerse}`;
+  if (span.startChapter !== span.endChapter) {
+    return `${book} ${start}-${span.endChapter}:${span.endVerse}`;
+  }
+  if (span.startVerse === span.endVerse) return `${book} ${start}`;
+  return `${book} ${start}-${span.endVerse}`;
+}
