@@ -228,7 +228,6 @@
     "practice": "Practicar",
     "showAll": "Mostrar todo",
     "talkToSomeone": "Quiero hablar con alguien",
-    "talkToSomeoneSoon": "Muy pronto podrás pedir contacto con una iglesia cerca de ti.",
     "passageUnavailable": "El texto de este pasaje estará disponible pronto. Puedes buscarlo con la referencia.",
     "attribution": "Textos bíblicos vía API.Bible",
     "sensitiveTitle": "No estás solo",
@@ -525,6 +524,7 @@
     "prevMonth": "Mes anterior",
     "nextMonth": "Mes siguiente",
     "eventsOn": "Eventos del {{date}}",
-    "upcoming": "Próximos"
+    "upcoming": "Próximos",
+    "openInYouTube": "Abrir en YouTube"
   }
 }

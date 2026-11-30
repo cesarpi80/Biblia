@@ -7,6 +7,7 @@ import {
   type StudyBlock,
 } from '@bibleapp/shared';
 import { colors, fontSizes, radii, spacing } from '@bibleapp/ui-tokens';
+import { router } from 'expo-router';
 import { type ReactNode, useState } from 'react';
 import { Pressable, StyleSheet, TextInput, View } from 'react-native';
 import { useTranslation } from 'react-i18next';
@@ -14,6 +15,7 @@ import type { z } from 'zod';
 import { AppText } from '@/components/AppText';
 import { Button } from '@/components/Button';
 import { Pill } from '@/components/Pill';
+import { useCurrentUser } from '@/lib/auth';
 import { interFonts, scriptureFont } from '@/lib/theme';
 import { ScriptureCard } from './ScriptureCard';
 
@@ -206,19 +208,17 @@ function Memory({
   );
 }
 
+/** Members reach their own church; visitors look for a church near them. */
 function Connect({ text, accent }: { text: string; accent: Accent }) {
   const { t } = useTranslation();
-  const [asked, setAsked] = useState(false);
+  const user = useCurrentUser();
   return (
     <Box tone={accent.soft}>
       <AppText>{text}</AppText>
-      {asked ? (
-        <AppText variant="label" style={{ color: accent.dark }}>
-          {t('studies.talkToSomeoneSoon')}
-        </AppText>
-      ) : (
-        <Button label={t('studies.talkToSomeone')} onPress={() => setAsked(true)} />
-      )}
+      <Button
+        label={t('studies.talkToSomeone')}
+        onPress={() => router.push(user.churchId ? '/church' : '/church/search')}
+      />
     </Box>
   );
 }

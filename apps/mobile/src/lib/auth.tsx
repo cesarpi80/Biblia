@@ -19,6 +19,7 @@ import {
 import type { z } from 'zod';
 import { type ClientResult, request, type RequestOptions } from './api';
 import { i18n } from './i18n';
+import { takeStoredPushToken } from './push';
 
 const REFRESH_TOKEN_KEY = 'bibleapp.refreshToken';
 
@@ -120,6 +121,15 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   );
 
   const signOut = useCallback(async () => {
+    // This device stops receiving the account's church notifications.
+    const pushToken = await takeStoredPushToken();
+    if (pushToken && accessToken.current) {
+      await request('/me/devices', {
+        method: 'DELETE',
+        body: { expoToken: pushToken },
+        accessToken: accessToken.current,
+      });
+    }
     const refreshToken = await SecureStore.getItemAsync(REFRESH_TOKEN_KEY);
     if (refreshToken) {
       await request('/auth/logout', { method: 'POST', body: { refreshToken } });

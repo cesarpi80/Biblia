@@ -6,12 +6,14 @@ import { useEffect } from 'react';
 import { BookOpen, Church, Sun, User } from 'lucide-react-native';
 import { useTranslation } from 'react-i18next';
 import { useAuth, useCurrentUser } from '@/lib/auth';
+import { registerForPush } from '@/lib/push';
 import { scheduleDailyReminder } from '@/lib/reminders';
 import { interFonts, useLayoutSize } from '@/lib/theme';
 
 /**
  * Keeps the server's time zone in step with the device (day unlocks and streaks
- * use it) and re-creates the local reminder on this device after sign-in.
+ * use it), re-creates the local reminder on this device after sign-in and
+ * registers it for church notifications.
  */
 function useDeviceSync() {
   const { api, updateUser } = useAuth();
@@ -30,6 +32,11 @@ function useDeviceSync() {
   useEffect(() => {
     void scheduleDailyReminder(user.reminderTime, { askPermission: false });
   }, [user.reminderTime]);
+
+  // Church members get push notifications; permission is asked when they join.
+  useEffect(() => {
+    if (user.churchId) void registerForPush(api, { askPermission: false });
+  }, [api, user.churchId]);
 }
 
 /** Bottom tabs on phones; a side rail on tablets (width >= 600). */

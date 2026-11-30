@@ -1,4 +1,8 @@
-import { myStudiesResponseSchema } from '@bibleapp/shared';
+import {
+  announcementsResponseSchema,
+  myStudiesResponseSchema,
+  sermonsResponseSchema,
+} from '@bibleapp/shared';
 import { colors, radii, spacing } from '@bibleapp/ui-tokens';
 import { router } from 'expo-router';
 import { Flame } from 'lucide-react-native';
@@ -7,6 +11,8 @@ import { useTranslation } from 'react-i18next';
 import { AppText } from '@/components/AppText';
 import { Button } from '@/components/Button';
 import { Card } from '@/components/Card';
+import { AnnouncementCard } from '@/components/church/AnnouncementCard';
+import { SermonCard } from '@/components/church/SermonCard';
 import { LoadState } from '@/components/LoadState';
 import { ProgressBar } from '@/components/ProgressBar';
 import { Screen } from '@/components/Screen';
@@ -15,8 +21,8 @@ import { trackColors } from '@/lib/theme';
 import { useApiData } from '@/lib/use-api-data';
 
 /**
- * Today: the pending day of the active series. The month's book, the latest
- * announcement and the next sermon join this screen in later phases.
+ * Today: the pending day of the active series and, for church members, the
+ * latest announcement and sermon. The month's book joins in Phase 4.
  */
 export default function TodayScreen() {
   const { t } = useTranslation();
@@ -24,6 +30,14 @@ export default function TodayScreen() {
   const mine = useApiData('/me/studies', myStudiesResponseSchema);
   const today = mine.data?.today;
   const streak = mine.data?.streak.current ?? 0;
+  const inChurch = user.churchId !== null;
+  const announcements = useApiData(
+    inChurch ? '/church/announcements' : null,
+    announcementsResponseSchema,
+  );
+  const sermons = useApiData(inChurch ? '/church/sermons' : null, sermonsResponseSchema);
+  const latestAnnouncement = inChurch ? announcements.data?.announcements[0] : undefined;
+  const latestSermon = inChurch ? sermons.data?.sermons[0] : undefined;
 
   return (
     <Screen>
@@ -88,6 +102,18 @@ export default function TodayScreen() {
           />
         </Card>
       )}
+      {latestAnnouncement ? (
+        <View style={{ gap: spacing(3) }}>
+          <AppText variant="label">{t('church.latestAnnouncement')}</AppText>
+          <AnnouncementCard item={latestAnnouncement} compact />
+        </View>
+      ) : null}
+      {latestSermon ? (
+        <View style={{ gap: spacing(3) }}>
+          <AppText variant="label">{t('church.latestSermon')}</AppText>
+          <SermonCard sermon={latestSermon} />
+        </View>
+      ) : null}
     </Screen>
   );
 }

@@ -52,6 +52,8 @@
 
 **Listo cuando:** dos iglesias de prueba funcionan a la vez y las pruebas demuestran que ninguna ve datos de la otra.
 
+**Estado (2026-11-30):** API, panel web y pantallas móviles construidos. Toda consulta de comunidad pasa por un cliente que inyecta `church_id` (`apps/api/src/community/scope.ts`); las pruebas recorren cada tabla con dos iglesias y confirman que ninguna ve ni cambia datos de la otra. Se probó en vivo el flujo de registro, aprobación, avisos, eventos, peticiones, contacto y todas las páginas del panel. Falta probar en teléfono real: notificaciones push (necesitan un `projectId` de EAS), el reproductor de YouTube incrustado y el diálogo del calendario. La carga de imágenes necesita un almacenamiento S3 con CORS que permita `PUT` desde el panel.
+
 ## Fase 4 — Libro del mes y pulido
 
 - Tramos de 500 versículos o menos, modo sin conexión (30 días), accesibilidad, pantallas de tablet, pantalla de crisis (`crisis_resources`).
@@ -75,6 +77,13 @@
 | Tope al publicar        | No se publica si el peor caso mensual (pares pasaje-versión × 2) supera 4,500                                                  | Asumida por defecto  |
 | Pasajes de un estudio   | Un solo capítulo por pasaje; los rangos entre capítulos se rechazan                                                            | Asumida por defecto  |
 | Recordatorios           | Notificación local diaria en el dispositivo (sin token de push en la Fase 2)                                                   | Asumida por defecto  |
+| Correo                  | SMTP genérico con nodemailer; sin `SMTP_HOST` el correo se escribe en el registro del servidor                                 | Confirmada por Cesar |
+| Cuenta del pastor       | Se crea en el formulario público; queda como visitante y pasa a `pastor` al aprobarse la iglesia                               | Confirmada por Cesar |
+| Prédicas                | YouTube Data API (`YOUTUBE_API_KEY`) solo para resolver el canal; los videos salen del feed público cada 6 horas               | Confirmada por Cesar |
+| Peticiones de oración   | Texto cifrado en reposo; las `pastor_only` solo las ven el pastor y el autor; el aviso al pastor no incluye el texto           | Asumida por defecto  |
+| Moderación              | Líderes moderan peticiones compartidas; el pastor resuelve reportes; el autor puede marcar la suya como respondida             | Asumida por defecto  |
+| Unirse con QR           | El QR contiene `bibleapp://join/CÓDIGO`; se escanea con la cámara del teléfono (sin lector dentro de la app)                   | Asumida por defecto  |
+| Calendario              | "Agregar a mi calendario" abre el diálogo del sistema; no pide permiso de leer el calendario                                   | Asumida por defecto  |
 | Vista previa del editor | Muestra solo referencias; el texto bíblico aparece únicamente en la app                                                        | Asumida por defecto  |
 | Respuestas de diario    | Cifradas en reposo con AES-256-GCM (`DATA_ENCRYPTION_KEY`)                                                                     | Asumida por defecto  |
 
@@ -84,5 +93,6 @@
 2. **Tablas o campos que faltan en la sección 6:** `refresh_tokens`, `crisis_resources` (Fase 4). Ya agregados en la Fase 2: `topics.is_sensitive`, `users.reminder_time` y `users.time_zone`.
 3. **Referencia cruzada:** la sección 3, punto 2, dice "sección 7"; el proceso programado está en la sección 8.
 4. **Atribución del plan Starter:** resuelto en la Fase 2. Toda pantalla de día con pasajes muestra el copyright de la API y el enlace a https://api.bible.
-5. **Alerta al super administrador:** por ahora una sincronización omitida por presupuesto queda en la bitácora del panel y en el registro del servidor; el aviso por correo llega con el proveedor de correo (Fase 3).
-6. **Correo saliente:** la aprobación de iglesias envía correo al pastor; falta elegir proveedor (Fase 3).
+5. **Alerta al super administrador:** una sincronización omitida por presupuesto queda en la bitácora del panel y en el registro del servidor. El correo ya existe (Fase 3); falta decidir si esta alerta también se envía por correo.
+6. **Correo saliente:** resuelto en la Fase 3 con SMTP genérico.
+7. **Borrado de cuenta (sección 13):** todavía no hay ruta para borrar la cuenta desde el perfil. Las tablas ya borran en cascada respuestas y peticiones del usuario; queda para la Fase 4.

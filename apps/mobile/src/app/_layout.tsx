@@ -43,6 +43,16 @@ function RootNavigator() {
         <Stack.Screen name="series/[id]/index" />
         <Stack.Screen name="series/[id]/day/[day]" />
         <Stack.Screen name="series/[id]/complete" options={{ gestureEnabled: false }} />
+        <Stack.Screen name="join/[code]" />
+        <Stack.Screen name="church/search" />
+        <Stack.Screen name="church/contact" />
+        <Stack.Screen name="church/announcements" />
+        <Stack.Screen name="church/sermons" />
+        <Stack.Screen name="church/sermon" />
+        <Stack.Screen name="church/prayers" />
+        <Stack.Screen name="church/new-prayer" />
+        <Stack.Screen name="church/events" />
+        <Stack.Screen name="church/report" />
       </Stack.Protected>
       <Stack.Protected guard={state.status === 'signedOut'}>
         <Stack.Screen name="(auth)" />

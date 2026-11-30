@@ -34,8 +34,17 @@ Para generar secretos: `openssl rand -hex 32`. `DATA_ENCRYPTION_KEY` cifra en re
 pnpm --filter @bibleapp/api dev      # API en http://localhost:4000
 pnpm --filter @bibleapp/web dev      # Panel en http://localhost:3000
 pnpm --filter @bibleapp/mobile start # Expo; escanea el QR con Expo Go
-pnpm --filter @bibleapp/api worker   # Tareas: renovación bíblica (03:00 UTC) y envío de FUMS
+pnpm --filter @bibleapp/api worker   # Tareas: renovación bíblica (03:00 UTC), envío de FUMS,
+                                     # avisos y recordatorios (cada 5 min) y prédicas (cada 6 h)
 ```
+
+### Comunidad
+
+- **Correo:** con `SMTP_HOST` (y `SMTP_PORT`, `SMTP_USER`, `SMTP_PASS`, `SMTP_FROM`) se envía por SMTP; sin él, el correo de aprobación se escribe en el registro del API. `WEB_URL` es el enlace del panel que va en el correo.
+- **YouTube:** `YOUTUBE_API_KEY` solo se usa al conectar un canal (1 unidad de cuota). Los videos se leen del feed público, que no gasta cuota.
+- **Imágenes:** `S3_ENDPOINT`, `S3_REGION`, `S3_BUCKET`, `S3_ACCESS_KEY`, `S3_SECRET_KEY`. El navegador sube el archivo directo al almacenamiento con una URL firmada, así que el bucket necesita CORS que permita `PUT` desde el dominio del panel. Sin estas variables, la carga de imágenes responde "no configurada".
+- **Push:** la app registra el token del teléfono cuando existe `extra.eas.projectId` en `app.json` (se crea con `eas init`). `EXPO_ACCESS_TOKEN` es opcional.
+- **Super administrador:** el primero se asigna a mano en la base, por ejemplo `update users set role='super_admin' where email='...'`.
 
 ### API.Bible
 

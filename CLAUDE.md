@@ -217,6 +217,8 @@ Con renovación cada 28 días, un pasaje puede pedirse dos veces en un mismo mes
 - **Contacto de visitantes:** un visitante que termina una serie `exploring` puede buscar iglesias por ciudad y enviar una solicitud de contacto. El pastor la ve en su panel.
 - **Moderación:** todo contenido de usuarios tiene botón de reportar. Filtro básico de palabras. El pastor resuelve los reportes de su iglesia; el super administrador puede suspender iglesias.
 
+**Decidido por Cesar el 2026-11-30:** el correo sale por SMTP genérico (`SMTP_*`); la cuenta del pastor se crea en el formulario público de registro y pasa a rol `pastor` cuando el super administrador aprueba la iglesia; el canal de YouTube se resuelve con YouTube Data API (`YOUTUBE_API_KEY`, solo en el servidor) y los videos se leen del feed público.
+
 ## 10. Panel web
 
 **Pastor y líderes**
@@ -336,8 +338,17 @@ S3_ENDPOINT=
 S3_BUCKET=
 S3_ACCESS_KEY=
 S3_SECRET_KEY=
+S3_REGION=us-east-1
 EXPO_ACCESS_TOKEN=
 FEATURE_GIVING_LINK=false
+DATA_ENCRYPTION_KEY=
+SMTP_HOST=
+SMTP_PORT=587
+SMTP_USER=
+SMTP_PASS=
+SMTP_FROM=
+WEB_URL=
+YOUTUBE_API_KEY=
 ```
 
 ## 17. Tareas de Cesar fuera del código

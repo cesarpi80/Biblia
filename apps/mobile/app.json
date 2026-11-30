@@ -14,7 +14,18 @@
     "android": {
       "package": "com.pinolsoftware.bibleapp"
     },
-    "plugins": ["expo-router", "expo-secure-store", "expo-localization", "expo-font"],
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      "expo-localization",
+      "expo-font",
+      [
+        "expo-calendar",
+        {
+          "calendarPermission": "La app agrega los eventos de tu iglesia a tu calendario. / The app adds your church's events to your calendar."
+        }
+      ]
+    ],
     "experiments": {
       "typedRoutes": true
     }

@@ -7,6 +7,7 @@ import { AppText } from '@/components/AppText';
 import { Button } from '@/components/Button';
 import { Card } from '@/components/Card';
 import { Screen } from '@/components/Screen';
+import { useCurrentUser } from '@/lib/auth';
 
 export default function SeriesCompletedScreen() {
   const { t } = useTranslation();
@@ -17,6 +18,7 @@ export default function SeriesCompletedScreen() {
     suggestionTitle?: string;
   }>();
   const streakDays = Number.parseInt(streak ?? '0', 10) || 0;
+  const user = useCurrentUser();
 
   return (
     <Screen>
@@ -41,6 +43,13 @@ export default function SeriesCompletedScreen() {
               router.replace({ pathname: '/series/[id]', params: { id: suggestionId } })
             }
           />
+        </Card>
+      ) : null}
+      {/* Visitors who finish a study can find a church and ask it to reach out. */}
+      {!user.churchId && user.track === 'exploring' ? (
+        <Card>
+          <AppText>{t('church.noChurchBody')}</AppText>
+          <Button label={t('church.searchLink')} onPress={() => router.push('/church/search')} />
         </Card>
       ) : null}
       <Button
