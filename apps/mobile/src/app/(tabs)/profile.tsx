@@ -7,16 +7,20 @@ import {
 } from '@bibleapp/shared';
 import { colors, sizes, spacing } from '@bibleapp/ui-tokens';
 import { router } from 'expo-router';
+import { MessageSquare } from 'lucide-react-native';
 import { useState } from 'react';
-import { Pressable, View } from 'react-native';
+import { Linking, Pressable, View } from 'react-native';
 import { useTranslation } from 'react-i18next';
 import { AppText } from '@/components/AppText';
 import { Button } from '@/components/Button';
 import { Card } from '@/components/Card';
+import { ListRow } from '@/components/church/ListRow';
 import { LanguageToggle } from '@/components/LanguageToggle';
+import { LegalLinks } from '@/components/LegalLinks';
 import { Pill } from '@/components/Pill';
 import { Screen } from '@/components/Screen';
 import type { ClientError } from '@/lib/api';
+import { APP_VERSION, feedbackUrl, useAppInfo } from '@/lib/app-info';
 import { useAuth, useCurrentUser } from '@/lib/auth';
 import { scheduleDailyReminder } from '@/lib/reminders';
 import { trackColors } from '@/lib/theme';
@@ -30,6 +34,7 @@ export default function ProfileScreen() {
   const { signOut, api, updateUser } = useAuth();
   const user = useCurrentUser();
   const mine = useApiData(MY_STUDIES_PATH, myStudiesResponseSchema, { offline: true });
+  const appInfo = useAppInfo();
   const [signingOut, setSigningOut] = useState(false);
   const [error, setError] = useState<ClientError | null>(null);
   const [reminderDenied, setReminderDenied] = useState(false);
@@ -121,6 +126,28 @@ export default function ProfileScreen() {
       <View style={{ gap: spacing(2) }}>
         <AppText variant="label">{t('common.language')}</AppText>
         <LanguageToggle onSelect={(locale: Locale) => void save({ locale })} />
+      </View>
+
+      <View style={{ gap: spacing(2) }}>
+        <AppText variant="label">{t('legal.title')}</AppText>
+        {appInfo?.feedbackEmail ? (
+          <ListRow
+            icon={MessageSquare}
+            label={t('legal.feedback')}
+            hint={t('legal.feedbackHint')}
+            onPress={() =>
+              void Linking.openURL(
+                feedbackUrl(
+                  appInfo.feedbackEmail ?? '',
+                  t('legal.feedbackSubject', { app: t('common.appName') }),
+                  t('legal.feedbackBody'),
+                ),
+              )
+            }
+          />
+        ) : null}
+        <LegalLinks info={appInfo} />
+        <AppText variant="secondary">{t('legal.version', { version: APP_VERSION })}</AppText>
       </View>
 
       {error ? (

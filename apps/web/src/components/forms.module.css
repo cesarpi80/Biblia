@@ -109,3 +109,17 @@
   color: var(--color-community-dark);
   font-weight: 600;
 }
+
+.legal {
+  margin: calc(var(--space) * 4) 0 0;
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  text-align: center;
+}
+
+.legal a {
+  display: inline-block;
+  min-height: var(--touch-min);
+  line-height: var(--touch-min);
+  color: var(--color-community);
+}

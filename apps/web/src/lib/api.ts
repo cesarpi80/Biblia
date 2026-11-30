@@ -1,5 +1,6 @@
 import 'server-only';
 import { type ApiError, apiErrorSchema } from '@bibleapp/shared';
+import { headers as requestHeaders } from 'next/headers';
 import type { z } from 'zod';
 
 const API_URL = process.env.API_URL ?? 'http://localhost:4000';
@@ -15,6 +16,19 @@ interface ApiRequestOptions<S extends z.ZodType> {
   schema?: S;
 }
 
+/**
+ * The visitor's address as Caddy reported it, so the API rate-limits each
+ * person and not the panel as a whole (CLAUDE.md section 13). Outside a
+ * request (there is none at build time) there is nothing to forward.
+ */
+export async function forwardedFor(): Promise<string | null> {
+  try {
+    return (await requestHeaders()).get('x-forwarded-for');
+  } catch {
+    return null;
+  }
+}
+
 /** Server-side call to the bibleapp API. The browser never talks to the API directly. */
 export async function apiRequest<S extends z.ZodType>(
   path: string,
@@ -23,6 +37,8 @@ export async function apiRequest<S extends z.ZodType>(
   const headers: Record<string, string> = {};
   if (body !== undefined) headers['content-type'] = 'application/json';
   if (accessToken) headers.authorization = `Bearer ${accessToken}`;
+  const client = await forwardedFor();
+  if (client) headers['x-forwarded-for'] = client;
 
   let response: Response;
   try {

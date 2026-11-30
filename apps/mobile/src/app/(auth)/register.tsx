@@ -9,15 +9,18 @@ import { Button } from '@/components/Button';
 import { Card } from '@/components/Card';
 import { Checkbox } from '@/components/Checkbox';
 import { LanguageToggle } from '@/components/LanguageToggle';
+import { LegalLinks } from '@/components/LegalLinks';
 import { Screen } from '@/components/Screen';
 import { TextField } from '@/components/TextField';
 import { type ClientError, fieldErrors } from '@/lib/api';
+import { useAppInfo } from '@/lib/app-info';
 import { useAuth } from '@/lib/auth';
 import { currentLocale } from '@/lib/i18n';
 
 export default function RegisterScreen() {
   const { t } = useTranslation();
   const { signUp } = useAuth();
+  const appInfo = useAppInfo();
   const [displayName, setDisplayName] = useState('');
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
@@ -92,6 +95,7 @@ export default function RegisterScreen() {
         />
         {ageError ? <AppText variant="error">{t(ageError)}</AppText> : null}
         <Button label={t('auth.registerButton')} onPress={() => void submit()} loading={loading} />
+        <LegalLinks info={appInfo} notice />
         <Link href="/login" style={styles.link}>
           <AppText style={styles.linkText}>{t('auth.haveAccount')}</AppText>
         </Link>

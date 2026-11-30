@@ -4,11 +4,18 @@ import { ACCESS_COOKIE, REFRESH_COOKIE, sessionCookieOptions } from './lib/sessi
 
 const API_URL = process.env.API_URL ?? 'http://localhost:4000';
 
-async function refreshTokens(refreshToken: string): Promise<AuthTokens | null> {
+async function refreshTokens(
+  refreshToken: string,
+  client: string | null,
+): Promise<AuthTokens | null> {
   try {
     const response = await fetch(`${API_URL}/auth/refresh`, {
       method: 'POST',
-      headers: { 'content-type': 'application/json' },
+      // Forward the visitor's address so the API rate-limits each person.
+      headers: {
+        'content-type': 'application/json',
+        ...(client ? { 'x-forwarded-for': client } : {}),
+      },
       body: JSON.stringify({ refreshToken }),
       cache: 'no-store',
     });
@@ -31,7 +38,7 @@ export async function proxy(request: NextRequest): Promise<NextResponse> {
   const refreshToken = request.cookies.get(REFRESH_COOKIE)?.value;
 
   if (!hasAccess && refreshToken) {
-    const tokens = await refreshTokens(refreshToken);
+    const tokens = await refreshTokens(refreshToken, request.headers.get('x-forwarded-for'));
     if (tokens) {
       // Expose the new cookies to this render and send them to the browser.
       request.cookies.set(ACCESS_COOKIE, tokens.accessToken);
