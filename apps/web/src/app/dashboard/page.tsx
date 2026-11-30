@@ -60,6 +60,12 @@ export default async function DashboardPage() {
           {user.role === 'super_admin' ? (
             <Link href="/dashboard/bible-usage">{t('web.bibleUsageLink')}</Link>
           ) : null}
+          {user.role === 'super_admin' ? (
+            <Link href="/dashboard/admin/monthly-book">{t('monthlyBook.title')}</Link>
+          ) : null}
+          {user.role === 'super_admin' ? (
+            <Link href="/dashboard/admin/crisis">{t('crisis.adminTitle')}</Link>
+          ) : null}
         </nav>
       </main>
     </div>

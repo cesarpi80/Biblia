@@ -627,7 +627,10 @@
     "readingPlan": "Plan de lectura",
     "lockedUntil": "Se abre el {{date}}",
     "closed": "Tramo terminado",
-    "openHint": "Puedes leer los capítulos {{from}} a {{to}} mientras dura este tramo."
+    "openHint": "Puedes leer los capítulos {{from}} a {{to}} mientras dura este tramo.",
+    "colSegment": "Tramo",
+    "colChapters": "Capítulos",
+    "colDates": "Fechas"
   },
   "crisis": {
     "adminTitle": "Recursos de crisis",

@@ -65,6 +65,10 @@ export default async function BibleUsagePage() {
           </p>
         </article>
         <article className={styles.stat}>
+          <h2>{t('bibleUsage.monthlyBook')}</h2>
+          <p className={styles.value}>{number.format(usage.monthlyBookWorstCase)}</p>
+        </article>
+        <article className={styles.stat}>
           <h2>{t('bibleUsage.capacity')}</h2>
           <p className={styles.value}>{number.format(usage.additionalSeriesCapacity)}</p>
           <p className={styles.muted}>{t('bibleUsage.capacityHint')}</p>

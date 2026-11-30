@@ -627,7 +627,10 @@
     "readingPlan": "Reading plan",
     "lockedUntil": "Opens on {{date}}",
     "closed": "Block finished",
-    "openHint": "You can read chapters {{from}} to {{to}} while this block lasts."
+    "openHint": "You can read chapters {{from}} to {{to}} while this block lasts.",
+    "colSegment": "Block",
+    "colChapters": "Chapters",
+    "colDates": "Dates"
   },
   "crisis": {
     "adminTitle": "Crisis resources",
