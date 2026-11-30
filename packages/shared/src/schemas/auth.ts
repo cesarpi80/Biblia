@@ -76,3 +76,9 @@ export const meResponseSchema = z.object({
   user: publicUserSchema,
 });
 export type MeResponse = z.infer<typeof meResponseSchema>;
+
+/** DELETE /me: removes the account with its answers and prayer requests. */
+export const deleteAccountInputSchema = z.object({
+  password: z.string().min(1, 'validation.passwordRequired').max(PASSWORD_MAX_LENGTH),
+});
+export type DeleteAccountInput = z.infer<typeof deleteAccountInputSchema>;

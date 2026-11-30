@@ -33,6 +33,7 @@ import { registerErrorHandling } from './plugins/errors';
 import { authRoutes } from './routes/auth';
 import { bibleRoutes } from './routes/bible';
 import { churchRoutes } from './routes/churches';
+import { crisisRoutes } from './routes/crisis';
 import { communityRoutes } from './routes/community';
 import { editorRoutes } from './routes/editor';
 import { studyRoutes } from './routes/studies';
@@ -119,6 +120,8 @@ export async function buildApp(options: BuildAppOptions): Promise<FastifyInstanc
     quota: new QuotaGuard(options.db, options.env.BIBLE_API_MONTHLY_HARD_LIMIT),
     store: new PassageCacheStore(options.db),
     requiredPassages,
+    jobs: options.jobs,
+    now: options.now ?? (() => new Date()),
   });
 
   const sealer = new Sealer(options.env.DATA_ENCRYPTION_KEY);
@@ -166,6 +169,8 @@ export async function buildApp(options: BuildAppOptions): Promise<FastifyInstanc
     jobs: options.jobs,
     now,
   });
+
+  await app.register(crisisRoutes, { db: options.db });
 
   if (options.extraRoutes) await options.extraRoutes(app);
 

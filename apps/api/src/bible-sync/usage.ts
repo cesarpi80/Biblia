@@ -1,6 +1,7 @@
 import { BIBLE_VERSION_CODES, type BibleUsageResponse } from '@bibleapp/shared';
 import type { Db } from '../db';
 import type { PassageCacheStore } from './cache-store';
+import { MonthlyBookService, monthlyBookCalls } from './monthly-book';
 import {
   API_BIBLE_PLAN_MONTHLY_LIMIT,
   daysToMs,
@@ -60,8 +61,34 @@ export async function bibleUsage(
   }
 
   const versionCount = activeVersions.length || BIBLE_VERSION_CODES.length;
+  const book = await new MonthlyBookService(db).current(now);
+  const monthlyBookWorstCase = book ? monthlyBookCalls(book, versionCount) : 0;
+  if (book) {
+    const today = now.toISOString().slice(0, 10);
+    const chapters = await db.passage.findMany({
+      where: { reference: { in: book.openChapters.map((item) => item.reference) } },
+      select: { id: true },
+    });
+    for (const segment of book.segments) {
+      const segmentEnd = new Date(`${segment.activeTo}T00:00:00Z`);
+      const end = segmentEnd < monthEnd ? segmentEnd : monthEnd;
+      if (segment.segmentNumber === book.currentSegment) {
+        for (const chapter of chapters) {
+          for (const version of activeVersions) {
+            const last = fetchedAt.get(`${chapter.id}:${version.id}`);
+            const dueAt = last ? new Date(last.getTime() + daysToMs(REFRESH_AFTER_DAYS)) : now;
+            remaining += callsUntil(dueAt < now ? now : dueAt, end);
+          }
+        }
+      } else if (segment.activeFrom > today) {
+        const chapterCount = segment.toChapter - segment.fromChapter + 1;
+        const start = new Date(`${segment.activeFrom}T00:00:00Z`);
+        remaining += chapterCount * activeVersions.length * callsUntil(start, end);
+      }
+    }
+  }
   const requiredPairs = required.length * activeVersions.length;
-  const worstCaseMonthlyCalls = requiredPairs * WORST_CASE_CALLS_PER_PAIR;
+  const worstCaseMonthlyCalls = requiredPairs * WORST_CASE_CALLS_PER_PAIR + monthlyBookWorstCase;
   const callsPerSeries = PASSAGES_PER_SERIES * versionCount * WORST_CASE_CALLS_PER_PAIR;
   const staleBefore = now.getTime() - daysToMs(MAX_CACHE_AGE_DAYS);
 
@@ -79,6 +106,7 @@ export async function bibleUsage(
     projectedMonthTotal: used + remaining,
     requiredPairs,
     worstCaseMonthlyCalls,
+    monthlyBookWorstCase,
     additionalSeriesCapacity: Math.max(
       0,
       Math.floor((quota.limit - worstCaseMonthlyCalls) / callsPerSeries),

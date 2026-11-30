@@ -15,3 +15,4 @@ export class AppError extends Error {
 
 export const unauthorized = (): AppError => new AppError(401, 'errors.unauthorized');
 export const forbidden = (): AppError => new AppError(403, 'errors.forbidden');
+export const notFound = (): AppError => new AppError(404, 'errors.notFound');

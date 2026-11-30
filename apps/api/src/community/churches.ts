@@ -13,7 +13,7 @@ import {
 } from '@bibleapp/shared';
 import type { FastifyBaseLogger } from 'fastify';
 import type { Db } from '../db';
-import { AppError, forbidden } from '../errors';
+import { AppError, forbidden, notFound } from '../errors';
 import { type Church, Prisma } from '../generated/prisma/client';
 import type { ChurchContext } from './plugin';
 import { churchScoped } from './scope';
@@ -21,7 +21,6 @@ import type { FileStorage, Mailer } from './services';
 import { keyBelongsTo } from './services';
 
 type Logger = Pick<FastifyBaseLogger, 'info' | 'warn' | 'error'>;
-const notFound = (): AppError => new AppError(404, 'errors.notFound');
 
 export function generateJoinCode(): string {
   return Array.from(

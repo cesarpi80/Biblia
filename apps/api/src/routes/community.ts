@@ -41,7 +41,7 @@ import {
 } from '../community/services';
 import type { Sealer } from '../crypto/sealed';
 import type { Db } from '../db';
-import { AppError, forbidden } from '../errors';
+import { AppError, forbidden, notFound } from '../errors';
 import type { Prisma } from '../generated/prisma/client';
 
 export interface CommunityRoutesOptions {
@@ -55,7 +55,6 @@ export interface CommunityRoutesOptions {
 }
 
 const idParams = z.object({ id: z.uuid() });
-const notFound = (): AppError => new AppError(404, 'errors.notFound');
 const DAY = 24 * 60 * 60 * 1000;
 
 type AnnouncementRow = Prisma.AnnouncementGetPayload<{

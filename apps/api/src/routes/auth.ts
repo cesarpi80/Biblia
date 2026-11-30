@@ -1,5 +1,6 @@
 import {
   authResponseSchema,
+  deleteAccountInputSchema,
   loginInputSchema,
   meResponseSchema,
   refreshInputSchema,
@@ -66,6 +67,20 @@ export const authRoutes: FastifyPluginAsyncZod<AuthRoutesOptions> = (
       const user = await db.user.findUnique({ where: { id } });
       if (!user) throw unauthorized();
       return { user: toPublicUser(user) };
+    },
+  );
+
+  app.delete(
+    '/me',
+    {
+      preHandler: app.authenticate,
+      config: { rateLimit: credentialRateLimit },
+      schema: { body: deleteAccountInputSchema, response: { 204: z.null() } },
+    },
+    async (request, reply) => {
+      const { id } = requireAuthUser(request);
+      await authService.deleteAccount(id, request.body.password);
+      return reply.status(204).send(null);
     },
   );
 

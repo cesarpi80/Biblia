@@ -13,15 +13,15 @@ import {
 } from '@bibleapp/shared';
 import type { JobQueue } from '../bible-sync/jobs';
 import type { RequiredPassagesProvider } from '../bible-sync/required-passages';
+import { MonthlyBookService } from '../bible-sync/monthly-book';
 import type { Db } from '../db';
-import { AppError, forbidden } from '../errors';
+import { AppError, forbidden, notFound } from '../errors';
 import { type Passage, Prisma } from '../generated/prisma/client';
 import type { AuthUser } from '../plugins/auth';
 
 /** Where an editor may write: super admins own the global catalogue, pastors their church. */
 export type EditorAccess = { scope: 'global' } | { scope: 'church'; churchId: string };
 
-const notFound = (): AppError => new AppError(404, 'errors.notFound');
 const WORST_CASE_CALLS_PER_PAIR = 2;
 const DEFAULT_DAYS = 5;
 const DEFAULT_MINUTES = 10;
@@ -323,8 +323,9 @@ export class EditorService {
       series.status === 'published'
         ? 0
         : validation.passages.filter((reference) => !requiredRefs.has(reference)).length;
+    const monthlyBook = await new MonthlyBookService(this.db).worstMonthCalls(this.now(), versions);
     const worstCaseMonthlyCallsAfter =
-      (required.length + newPassages) * versions * WORST_CASE_CALLS_PER_PAIR;
+      (required.length + newPassages) * versions * WORST_CASE_CALLS_PER_PAIR + monthlyBook;
 
     let churchPublishedThisMonth: number | null = null;
     if (series.scope === 'church' && series.churchId) {

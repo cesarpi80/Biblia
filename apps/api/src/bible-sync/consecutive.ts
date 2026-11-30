@@ -1,69 +1,62 @@
-import { bookIndex, type BookCode, type PassageSpan } from '@bibleapp/shared';
+import { chapterCount, type PassageSpan, versePosition, versesInChapter } from '@bibleapp/shared';
 
 export interface CachedSpan extends PassageSpan {
   verseCount: number;
 }
 
-function compareStart(a: CachedSpan, b: CachedSpan): number {
-  return (
-    bookIndex(a.bookCode) - bookIndex(b.bookCode) ||
-    a.startChapter - b.startChapter ||
-    a.startVerse - b.startVerse
-  );
-}
-
-interface RunEnd {
-  bookCode: BookCode;
-  chapter: number;
-  verse: number;
-}
-
 /**
- * Whether `next` continues the block ending at `end`. Chapter lengths are not
- * known here, so the check is deliberately conservative: a span starting at
- * verse 1 of the following chapter, or at 1:1 of the following book, is
- * treated as touching the block. That can only overstate a block, never hide one.
+ * A span placed on one numbering of every verse of the Bible. `start > end`
+ * when the span lies wholly past the table (another versification): it still
+ * touches its neighbours, and all its verses count as `extra`.
  */
-function continuesRun(end: RunEnd, next: CachedSpan): boolean {
-  if (next.bookCode === end.bookCode) {
-    if (next.startChapter < end.chapter) return true;
-    if (next.startChapter === end.chapter) return next.startVerse <= end.verse + 1;
-    return next.startChapter === end.chapter + 1 && next.startVerse === 1;
-  }
-  return (
-    bookIndex(next.bookCode) === bookIndex(end.bookCode) + 1 &&
-    next.startChapter === 1 &&
-    next.startVerse === 1
-  );
+interface Interval {
+  start: number;
+  end: number;
+  /** Verses the table cannot place, added in full so sizes stay upper bounds. */
+  extra: number;
 }
 
-function isAfter(a: RunEnd, span: CachedSpan): boolean {
-  return a.chapter > span.endChapter || (a.chapter === span.endChapter && a.verse >= span.endVerse);
+/** Position of a verse; verses past the end of the table map just after the chapter. */
+function place(span: PassageSpan, chapter: number, verse: number, edge: 'start' | 'end'): number {
+  const lastChapter = chapterCount(span.bookCode);
+  const inBook = Math.min(chapter, lastChapter);
+  const verses = versesInChapter(span.bookCode, inBook) ?? 1;
+  const last = versePosition(span.bookCode, inBook, verses) ?? 0;
+  if (chapter > lastChapter || verse > verses) return edge === 'start' ? last + 1 : last;
+  return versePosition(span.bookCode, chapter, verse) ?? last;
+}
+
+function toInterval(span: CachedSpan): Interval {
+  const start = place(span, span.startChapter, span.startVerse, 'start');
+  const end = place(span, span.endChapter, span.endVerse, 'end');
+  const placed = Math.max(0, end - start + 1);
+  return { start, end, extra: Math.max(0, span.verseCount - placed) };
 }
 
 /**
  * Sizes of the consecutive blocks formed by the given spans of one Bible
- * version. Overlapping spans are added in full, so sizes are upper bounds.
+ * version, using the verses-per-chapter table, so a passage that ends a
+ * chapter touches one that starts the next. Overlapping verses count once.
  */
 export function consecutiveRuns(spans: readonly CachedSpan[]): number[] {
-  const sorted = [...spans].sort(compareStart);
+  const intervals = spans.map(toInterval).sort((a, b) => a.start - b.start || a.end - b.end);
   const runs: number[] = [];
-  let end: RunEnd | null = null;
-  let size = 0;
+  let current: { end: number; size: number } | null = null;
 
-  for (const span of sorted) {
-    if (end && continuesRun(end, span)) {
-      size += span.verseCount;
-      if (span.bookCode !== end.bookCode || !isAfter(end, span)) {
-        end = { bookCode: span.bookCode, chapter: span.endChapter, verse: span.endVerse };
-      }
+  for (const interval of intervals) {
+    if (current && interval.start <= current.end + 1) {
+      current.size +=
+        Math.max(0, interval.end - Math.max(current.end, interval.start - 1)) + interval.extra;
+      current.end = Math.max(current.end, interval.end, interval.start - 1);
     } else {
-      if (end) runs.push(size);
-      size = span.verseCount;
-      end = { bookCode: span.bookCode, chapter: span.endChapter, verse: span.endVerse };
+      if (current) runs.push(current.size);
+      current = {
+        end: Math.max(interval.end, interval.start - 1),
+        size: Math.max(0, interval.end - interval.start + 1) + interval.extra,
+      };
     }
   }
-  if (end) runs.push(size);
+  if (current) runs.push(current.size);
   return runs;
 }
 

@@ -113,6 +113,29 @@ export class AuthService {
     });
   }
 
+  /**
+   * Store requirement: the user deletes their own account. Answers, prayer
+   * requests, reactions, progress and devices go with it (cascades); a church
+   * application still pending is withdrawn. The last pastor must hand over first.
+   */
+  async deleteAccount(userId: string, password: string): Promise<void> {
+    const user = await this.db.user.findUnique({ where: { id: userId } });
+    if (!user) throw unauthorized();
+    if (!(await verifyPassword(user.passwordHash, password))) {
+      throw new AppError(403, 'errors.wrongPassword');
+    }
+    if (user.role === 'pastor' && user.churchId) {
+      const pastors = await this.db.user.count({
+        where: { churchId: user.churchId, role: 'pastor' },
+      });
+      if (pastors <= 1) throw new AppError(409, 'errors.lastPastor');
+    }
+    await this.db.$transaction([
+      this.db.church.deleteMany({ where: { applicantId: userId, status: 'pending' } }),
+      this.db.user.delete({ where: { id: userId } }),
+    ]);
+  }
+
   private async revokeAllForUser(userId: string): Promise<void> {
     await this.db.refreshToken.updateMany({
       where: { userId, revokedAt: null },

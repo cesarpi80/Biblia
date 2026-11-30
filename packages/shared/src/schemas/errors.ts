@@ -23,6 +23,8 @@ export const API_ERROR_CODES = [
   'errors.storageUnavailable',
   'errors.youtubeChannelNotFound',
   'errors.youtubeUnavailable',
+  'errors.wrongPassword',
+  'errors.monthInPast',
 ] as const;
 export const apiErrorCodeSchema = z.enum(API_ERROR_CODES);
 export type ApiErrorCode = z.infer<typeof apiErrorCodeSchema>;

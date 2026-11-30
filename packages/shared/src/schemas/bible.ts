@@ -77,6 +77,8 @@ export const bibleUsageResponseSchema = z.object({
   requiredPairs: z.number().int(),
   /** Worst-case calls in one month (two refreshes per pair in 31-day months). */
   worstCaseMonthlyCalls: z.number().int(),
+  /** Part of the worst case that belongs to the book of the month. */
+  monthlyBookWorstCase: z.number().int(),
   /** How many more 5-day series (5 passages a day, all versions) fit in the worst case. */
   additionalSeriesCapacity: z.number().int(),
   versions: z.array(

@@ -636,3 +636,43 @@ model Report {
   @@index([churchId, status])
   @@map("reports")
 }
+
+// ---------------------------------------------------------------------------
+// Book of the month (CLAUDE.md section 8) and crisis help (section 7)
+// ---------------------------------------------------------------------------
+
+/** One row per segment: whole chapters, 500 verses or fewer, cached one at a time. */
+model MonthlyBook {
+  id            String   @id @default(uuid()) @db.Uuid
+  /// YYYY-MM
+  month         String
+  bookCode      String   @map("book_code")
+  segmentNumber Int      @map("segment_number")
+  fromChapter   Int      @map("from_chapter")
+  toChapter     Int      @map("to_chapter")
+  verseCount    Int      @map("verse_count")
+  activeFrom    DateTime @map("active_from") @db.Date
+  /// Exclusive: the first day of the next segment.
+  activeTo      DateTime @map("active_to") @db.Date
+  createdAt     DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt     DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  @@unique([month, segmentNumber])
+  @@index([activeFrom, activeTo])
+  @@map("monthly_book")
+}
+
+/// Help lines shown for crisis topics; edited by the super admin.
+model CrisisResource {
+  id        String   @id @default(uuid()) @db.Uuid
+  /// ISO 3166-1 alpha-2
+  country   String
+  name      String
+  phone     String?
+  url       String?
+  createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  @@index([country])
+  @@map("crisis_resources")
+}

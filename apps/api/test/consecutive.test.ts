@@ -30,16 +30,29 @@ describe('consecutive cached blocks', () => {
     expect(consecutiveRuns([span('MAT.6.25-MAT.6.29'), span('MAT.6.31-MAT.6.34')])).toEqual([5, 4]);
   });
 
-  it('assumes a chapter that starts at verse 1 may continue the previous one', () => {
+  it('joins the end of a chapter with the start of the next', () => {
     expect(maxConsecutiveRun([span('MAT.6.25-MAT.6.34'), span('MAT.7.1-MAT.7.5')])).toBe(15);
   });
 
-  it('assumes 1:1 of the next book may continue the previous book', () => {
+  it('keeps a chapter apart when the previous one does not reach its last verse', () => {
+    expect(consecutiveRuns([span('MAT.6.25-MAT.6.33'), span('MAT.7.1-MAT.7.5')])).toEqual([9, 5]);
+  });
+
+  it('joins the last verse of a book with 1:1 of the next book', () => {
     expect(maxConsecutiveRun([span('MAL.4.5-MAL.4.6'), span('MAT.1.1-MAT.1.3')])).toBe(5);
   });
 
-  it('counts overlapping passages in full (upper bound)', () => {
-    expect(maxConsecutiveRun([span('MAT.6.25-MAT.6.34'), span('MAT.6.30-MAT.6.34')])).toBe(15);
+  it('counts overlapping verses once', () => {
+    expect(maxConsecutiveRun([span('MAT.6.25-MAT.6.34'), span('MAT.6.30-MAT.6.34')])).toBe(10);
+  });
+
+  it('adds verses beyond the table in full (other versifications)', () => {
+    // Joel has 3 chapters in the table; a 4-chapter versification still counts every verse.
+    expect(maxConsecutiveRun([span('JOL.3.20-JOL.3.21'), span('JOL.4.1-JOL.4.3', 3)])).toBe(5);
+  });
+
+  it('measures whole chapters across a chapter boundary', () => {
+    expect(maxConsecutiveRun([span('JHN.3.1-JHN.3.36'), span('JHN.4.1-JHN.4.54', 54)])).toBe(90);
   });
 
   it('does not merge a passage nested inside a longer one into a later gap', () => {
@@ -49,7 +62,7 @@ describe('consecutive cached blocks', () => {
         span('ROM.8.5-ROM.8.6'),
         span('ROM.8.30-ROM.8.31'),
       ]),
-    ).toEqual([22, 2]);
+    ).toEqual([20, 2]);
   });
 
   it('measures exactly 500 and 501', () => {

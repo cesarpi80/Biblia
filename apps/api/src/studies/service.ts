@@ -13,12 +13,10 @@ import {
 } from '@bibleapp/shared';
 import type { Sealer } from '../crypto/sealed';
 import type { Db } from '../db';
-import { AppError } from '../errors';
+import { AppError, notFound } from '../errors';
 import type { Prisma } from '../generated/prisma/client';
 import { computeStreak, nextDayUnlocked } from './calendar';
 import { displayLanguage, loadViewer, type Viewer, visibleSeriesWhere } from './viewer';
-
-const notFound = (): AppError => new AppError(404, 'errors.notFound');
 
 const summaryInclude = {
   topic: true,

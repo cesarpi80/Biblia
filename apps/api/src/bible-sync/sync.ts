@@ -10,6 +10,7 @@ import type {
 import { CacheBlockLimitError, type PassageCacheStore } from './cache-store';
 import { BibleApiError, type BibleApiClient } from './client';
 import { daysToMs, monthKey, REFRESH_AFTER_DAYS } from './constants';
+import { MonthlyBookService } from './monthly-book';
 import type { QuotaGuard } from './quota';
 import type { RequiredPassagesProvider } from './required-passages';
 import { type BibleVersionIds, ensureBibleVersions } from './versions';
@@ -100,7 +101,15 @@ export class BibleSyncService {
         });
       }
 
-      const required = await this.options.requiredPassages(db);
+      // Study passages plus the chapters of the book-of-the-month segment in force.
+      const [studies, monthly] = await Promise.all([
+        this.options.requiredPassages(db),
+        new MonthlyBookService(db).currentPassages(startedAt),
+      ]);
+      const required = [...new Map([...studies, ...monthly].map((p) => [p.id, p])).values()];
+      // Drop what is no longer used first: when the book of the month moves to its
+      // next segment, the old one leaves the cache before the new one arrives.
+      const deleted = only ? 0 : await store.deleteUnused(required.map((passage) => passage.id));
       const targets = only ? required.filter((passage) => only.has(passage.id)) : required;
       const due = await this.duePairs(targets, versions, kind === 'publish');
 
@@ -110,6 +119,7 @@ export class BibleSyncService {
         usedBefore,
         hardLimit: quota.limit,
         needed: due.length,
+        monthlyBookChapters: monthly.length,
         missing: due.filter((pair) => pair.reason === 'missing').length,
         refresh: due.filter((pair) => pair.reason === 'refresh').length,
         byVersion: Object.fromEntries(
@@ -118,7 +128,7 @@ export class BibleSyncService {
       };
       if (usedBefore + due.length > quota.limit) {
         logger?.warn(breakdown, 'bible sync skipped: monthly API.Bible budget would be exceeded');
-        return await finish('skipped_budget', due.length, 0, breakdown);
+        return await finish('skipped_budget', due.length, 0, { ...breakdown, deleted });
       }
 
       const failures: PairFailure[] = [];
@@ -166,7 +176,6 @@ export class BibleSyncService {
         }
       }
 
-      const deleted = only ? 0 : await store.deleteUnused(required.map((passage) => passage.id));
       const madeCalls = (await quota.used(this.now())) - usedBefore;
       const details = { ...breakdown, failures, blockLimitSkipped, quotaExhausted, deleted };
       const clean = failures.length === 0 && blockLimitSkipped.length === 0;
