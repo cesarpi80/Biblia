@@ -93,7 +93,8 @@
     "expiresBeforePublish": "El vencimiento debe ser después de la publicación.",
     "endsBeforeStart": "El final debe ser después del inicio.",
     "monthInvalid": "Elige un mes válido.",
-    "phoneOrUrl": "Escribe un teléfono o un enlace."
+    "phoneOrUrl": "Escribe un teléfono o un enlace.",
+    "repeatedBook": "No repitas libros."
   },
   "errors": {
     "validation": "Revisa los datos del formulario.",
@@ -118,7 +119,14 @@
     "youtubeChannelNotFound": "No encontramos ese canal de YouTube.",
     "youtubeUnavailable": "YouTube no respondió. Inténtalo más tarde.",
     "wrongPassword": "La contraseña no es correcta.",
-    "monthInPast": "Ese mes ya pasó."
+    "monthInPast": "Ese mes ya pasó.",
+    "monthlyPlan_noBooks": "Elige al menos un libro.",
+    "monthlyPlan_tooManyBooks": "Un mes puede tener hasta 8 libros.",
+    "monthlyPlan_repeatedBook": "Un libro aparece dos veces en el mes.",
+    "monthlyPlan_tooLong": "Esos libros pasan de 15 minutos de lectura al día en promedio. Elige menos.",
+    "readingNotOpen": "Esa lectura no está disponible hoy.",
+    "summaryInvalid": "El resumen tiene errores; revísalos antes de publicar.",
+    "summaryNotOpen": "El resumen se abre el último día de lectura o al terminar todas tus lecturas."
   },
   "bibleUsage": {
     "title": "Uso de la API bíblica",
@@ -608,14 +616,13 @@
   },
   "monthlyBook": {
     "title": "Libro del mes",
-    "adminIntro": "Elige un libro para cada mes. El servidor lo divide en tramos de capítulos completos de 500 versículos o menos y solo guarda en caché el tramo vigente.",
+    "adminIntro": "Elige uno o varios libros para cada mes. El servidor reparte sus capítulos completos en lecturas diarias y forma tramos de 500 versículos o menos; solo el tramo vigente se guarda en caché.",
     "month": "Mes",
     "book": "Libro",
-    "choose": "Guardar libro",
+    "choose": "Guardar plan",
     "none": "Todavía no hay libro para este mes.",
     "noneApp": "Este mes todavía no hay libro asignado.",
     "segment": "Tramo {{number}}",
-    "chapters": "Capítulos {{from}} a {{to}}",
     "reference": "{{book}} {{chapter}}",
     "verses": "{{count}} versículos",
     "dates": "Del {{from}} al {{to}}",
@@ -627,10 +634,43 @@
     "readingPlan": "Plan de lectura",
     "lockedUntil": "Se abre el {{date}}",
     "closed": "Tramo terminado",
-    "openHint": "Puedes leer los capítulos {{from}} a {{to}} mientras dura este tramo.",
     "colSegment": "Tramo",
-    "colChapters": "Capítulos",
-    "colDates": "Fechas"
+    "colDates": "Fechas",
+    "books": "Libros, en orden de lectura",
+    "addBook": "Agregar libro",
+    "preview": "Vista previa",
+    "perDay": "≈ {{minutes}} min al día",
+    "total": "Total: {{time}}",
+    "minutes": "{{count}} min",
+    "hoursMinutes": "{{hours}} h {{minutes}} min",
+    "day": "Día {{number}}",
+    "readingDays": "{{count}} días con lectura",
+    "catchUp": "Día para ponerte al día",
+    "colDay": "Día",
+    "colReading": "Lectura",
+    "colMinutes": "Minutos",
+    "showDays": "Ver las lecturas diarias",
+    "summaryStatus_none": "Sin resumen",
+    "summaryStatus_draft": "Resumen en borrador",
+    "summaryStatus_published": "Resumen publicado",
+    "editSummary": "Escribir el resumen",
+    "markRead": "Ya la leí",
+    "read": "Leída",
+    "unmark": "Marcar como no leída",
+    "progress": "{{read}} de {{total}} lecturas",
+    "streak": "Racha: {{count}} días",
+    "readingTime": "≈ {{minutes}} min de lectura",
+    "noReadingToday": "Hoy no hay lectura nueva. Aprovecha para ponerte al día.",
+    "pending": "Pendiente",
+    "catchUpHint": "Puedes leer las lecturas atrasadas mientras dure el tramo vigente.",
+    "summaryTitle": "Resumen del mes",
+    "summaryReady": "El resumen del mes está listo.",
+    "summaryOpensOn": "El resumen se abre el {{date}} o al terminar todas tus lecturas.",
+    "openSummary": "Leer el resumen",
+    "badges": "Insignias",
+    "noBadges": "Todavía no tienes insignias. Empieza con la lectura de hoy.",
+    "newBadge": "Nueva insignia: {{name}}",
+    "allDays": "Todas las lecturas"
   },
   "crisis": {
     "adminTitle": "Recursos de crisis",
@@ -654,5 +694,32 @@
     "banner": "Sin conexión. Ves lo que está guardado en este dispositivo.",
     "journalQueued": "Guardado en este dispositivo. Se enviará cuando vuelva la conexión.",
     "notSaved": "Este contenido no está guardado en el dispositivo. Conéctate para verlo."
+  },
+  "badges": {
+    "month_complete": "Mes completo",
+    "book_complete": "Libro terminado: {{book}}",
+    "streak_7": "7 días seguidos",
+    "streak_30": "30 días seguidos"
+  },
+  "summaryEditor": {
+    "title": "Resumen de {{month}}",
+    "intro": "Unos 5 minutos de lectura con lo más importante de los libros del mes. Puede citar hasta 5 pasajes de esos libros. Se muestra el último día de lectura.",
+    "minutes": "≈ {{minutes}} min en {{language}}",
+    "back": "Volver al libro del mes",
+    "needsPlan": "Primero guarda los libros del mes."
+  },
+  "summaryIssues": {
+    "summaryEmpty": "El resumen no tiene bloques.",
+    "summaryBlockType": "Este tipo de bloque no va en el resumen.",
+    "summaryPassagesCount": "El resumen cita {{count}} pasajes; el máximo es 5.",
+    "blockPassagesCount": "Este bloque necesita {{expected}} pasaje(s).",
+    "passageInvalid": "La referencia {{reference}} no es válida.",
+    "passageCrossChapter": "El pasaje {{reference}} cruza capítulos; usa un solo capítulo.",
+    "passageTooLong": "El pasaje {{reference}} tiene {{verses}} versículos; el máximo es 20.",
+    "passageOutsideBooks": "El pasaje {{reference}} no es de los libros del mes.",
+    "noCompleteLanguage": "El resumen no está completo en ningún idioma.",
+    "languageIncomplete": "Falta completar el idioma {{language}}; no se mostrará en ese idioma.",
+    "summaryLength": "En {{language}} dura unos {{minutes}} minutos; se recomiendan de 3 a 7.",
+    "whereBlock": "Bloque {{block}}"
   }
 }

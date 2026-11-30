@@ -73,6 +73,9 @@ model User {
   events             Event[]
   contactRequests    ContactRequest[]
   reports            Report[]
+  monthlySummaries   MonthlySummary[]
+  monthlyReadings    UserMonthlyReading[]
+  badges             UserBadge[]
 
   @@index([churchId])
   @@map("users")
@@ -187,7 +190,8 @@ model BibleVersion {
   createdAt     DateTime         @default(now()) @map("created_at") @db.Timestamptz(3)
   updatedAt     DateTime         @updatedAt @map("updated_at") @db.Timestamptz(3)
 
-  cache PassageCache[]
+  cache      PassageCache[]
+  wordCounts PassageWordCount[]
 
   @@map("bible_versions")
 }
@@ -207,8 +211,9 @@ model Passage {
   createdAt    DateTime  @default(now()) @map("created_at") @db.Timestamptz(3)
   updatedAt    DateTime  @updatedAt @map("updated_at") @db.Timestamptz(3)
 
-  cache  PassageCache[]
-  blocks BlockPassage[]
+  cache      PassageCache[]
+  blocks     BlockPassage[]
+  wordCounts PassageWordCount[]
 
   @@map("passages")
 }
@@ -641,15 +646,29 @@ model Report {
 // Book of the month (CLAUDE.md section 8) and crisis help (section 7)
 // ---------------------------------------------------------------------------
 
-/** One row per segment: whole chapters, 500 verses or fewer, cached one at a time. */
+/// The month's reading: one or more books read in order (decided 2026-11-30).
+model MonthlyPlan {
+  id        String   @id @default(uuid()) @db.Uuid
+  /// YYYY-MM
+  month     String   @unique
+  books     String[]
+  createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  segments MonthlyBook[]
+  days     MonthlyBookDay[]
+  summary  MonthlySummary?
+  readings UserMonthlyReading[]
+
+  @@map("monthly_plans")
+}
+
+/// One row per segment: consecutive reading days of 500 verses or fewer, cached one at a time.
 model MonthlyBook {
   id            String   @id @default(uuid()) @db.Uuid
   /// YYYY-MM
   month         String
-  bookCode      String   @map("book_code")
   segmentNumber Int      @map("segment_number")
-  fromChapter   Int      @map("from_chapter")
-  toChapter     Int      @map("to_chapter")
   verseCount    Int      @map("verse_count")
   activeFrom    DateTime @map("active_from") @db.Date
   /// Exclusive: the first day of the next segment.
@@ -657,9 +676,99 @@ model MonthlyBook {
   createdAt     DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
   updatedAt     DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
 
+  plan MonthlyPlan @relation(fields: [month], references: [month], onDelete: Cascade)
+
   @@unique([month, segmentNumber])
   @@index([activeFrom, activeTo])
   @@map("monthly_book")
+}
+
+/// One daily reading of whole chapters; catch-up days have no chapters.
+model MonthlyBookDay {
+  id            String   @id @default(uuid()) @db.Uuid
+  month         String
+  dayNumber     Int      @map("day_number")
+  date          DateTime @db.Date
+  segmentNumber Int      @map("segment_number")
+  /// API.Bible ids of whole chapters, e.g. JHN.3.1-JHN.3.36, in reading order.
+  chapters      String[]
+  verseCount    Int      @map("verse_count")
+  createdAt     DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt     DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  plan MonthlyPlan @relation(fields: [month], references: [month], onDelete: Cascade)
+
+  @@unique([month, dayNumber])
+  @@map("monthly_book_days")
+}
+
+/// End-of-month summary written by the central team, as editor blocks in both languages.
+model MonthlySummary {
+  id          String       @id @default(uuid()) @db.Uuid
+  month       String       @unique
+  /// EditorBlock[]: per-language content and passage references, never scripture.
+  blocks      Json
+  status      SeriesStatus @default(draft)
+  authorId    String?      @map("author_id") @db.Uuid
+  publishedAt DateTime?    @map("published_at") @db.Timestamptz(3)
+  createdAt   DateTime     @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt   DateTime     @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  plan   MonthlyPlan @relation(fields: [month], references: [month], onDelete: Cascade)
+  author User?       @relation(fields: [authorId], references: [id], onDelete: SetNull)
+
+  @@map("monthly_summaries")
+}
+
+/// Words of a passage per version, counted when it was fetched; only the number is kept.
+model PassageWordCount {
+  id             String   @id @default(uuid()) @db.Uuid
+  passageId      String   @map("passage_id") @db.Uuid
+  bibleVersionId String   @map("bible_version_id") @db.Uuid
+  wordCount      Int      @map("word_count")
+  createdAt      DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt      DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  passage      Passage      @relation(fields: [passageId], references: [id], onDelete: Cascade)
+  bibleVersion BibleVersion @relation(fields: [bibleVersionId], references: [id], onDelete: Cascade)
+
+  @@unique([passageId, bibleVersionId])
+  @@map("passage_word_counts")
+}
+
+/// "I read today's reading".
+model UserMonthlyReading {
+  id        String   @id @default(uuid()) @db.Uuid
+  userId    String   @map("user_id") @db.Uuid
+  month     String
+  dayNumber Int      @map("day_number")
+  readAt    DateTime @default(now()) @map("read_at") @db.Timestamptz(3)
+  createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  user User        @relation(fields: [userId], references: [id], onDelete: Cascade)
+  plan MonthlyPlan @relation(fields: [month], references: [month], onDelete: Cascade)
+
+  @@unique([userId, month, dayNumber])
+  @@map("user_monthly_readings")
+}
+
+/// Digital badges for the reading plan; no commercial value.
+model UserBadge {
+  id        String   @id @default(uuid()) @db.Uuid
+  userId    String   @map("user_id") @db.Uuid
+  /// month_complete | book_complete | streak_7 | streak_30
+  code      String
+  /// What the badge was earned for: the month, "month:BOOK", or "" for streaks.
+  ref       String   @default("")
+  earnedAt  DateTime @default(now()) @map("earned_at") @db.Timestamptz(3)
+  createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, code, ref])
+  @@map("user_badges")
 }
 
 /// Help lines shown for crisis topics; edited by the super admin.

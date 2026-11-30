@@ -185,7 +185,7 @@ export interface SeriesValidation {
 
 const CLOSING_BLOCKS: readonly BlockType[] = ['prayer', 'memory', 'connect'];
 
-function blockContentValid(type: BlockType, content: unknown): boolean {
+export function blockContentValid(type: BlockType, content: unknown): boolean {
   return (
     content !== null &&
     content !== undefined &&

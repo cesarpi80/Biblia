@@ -93,7 +93,8 @@
     "expiresBeforePublish": "The expiry must be after the publish date.",
     "endsBeforeStart": "The end must be after the start.",
     "monthInvalid": "Choose a valid month.",
-    "phoneOrUrl": "Enter a phone number or a link."
+    "phoneOrUrl": "Enter a phone number or a link.",
+    "repeatedBook": "Do not repeat books."
   },
   "errors": {
     "validation": "Please check the form.",
@@ -118,7 +119,14 @@
     "youtubeChannelNotFound": "We couldn't find that YouTube channel.",
     "youtubeUnavailable": "YouTube didn't respond. Try again later.",
     "wrongPassword": "That password is not correct.",
-    "monthInPast": "That month has already passed."
+    "monthInPast": "That month has already passed.",
+    "monthlyPlan_noBooks": "Choose at least one book.",
+    "monthlyPlan_tooManyBooks": "A month can have up to 8 books.",
+    "monthlyPlan_repeatedBook": "A book appears twice in the month.",
+    "monthlyPlan_tooLong": "Those books average more than 15 minutes of reading a day. Choose fewer.",
+    "readingNotOpen": "That reading is not available today.",
+    "summaryInvalid": "The summary has errors; fix them before publishing.",
+    "summaryNotOpen": "The summary opens on the last reading day or once you finish all your readings."
   },
   "bibleUsage": {
     "title": "Bible API usage",
@@ -608,14 +616,13 @@
   },
   "monthlyBook": {
     "title": "Book of the month",
-    "adminIntro": "Choose a book for each month. The server splits it into blocks of whole chapters of 500 verses or fewer and caches only the block in force.",
+    "adminIntro": "Choose one or more books for each month. The server spreads their whole chapters into daily readings and groups them into segments of 500 verses or fewer; only the current segment is cached.",
     "month": "Month",
     "book": "Book",
-    "choose": "Save book",
+    "choose": "Save plan",
     "none": "No book chosen for this month yet.",
     "noneApp": "No book has been chosen for this month yet.",
     "segment": "Block {{number}}",
-    "chapters": "Chapters {{from}} to {{to}}",
     "reference": "{{book}} {{chapter}}",
     "verses": "{{count}} verses",
     "dates": "{{from}} to {{to}}",
@@ -627,10 +634,43 @@
     "readingPlan": "Reading plan",
     "lockedUntil": "Opens on {{date}}",
     "closed": "Block finished",
-    "openHint": "You can read chapters {{from}} to {{to}} while this block lasts.",
     "colSegment": "Block",
-    "colChapters": "Chapters",
-    "colDates": "Dates"
+    "colDates": "Dates",
+    "books": "Books, in reading order",
+    "addBook": "Add book",
+    "preview": "Preview",
+    "perDay": "≈ {{minutes}} min a day",
+    "total": "Total: {{time}}",
+    "minutes": "{{count}} min",
+    "hoursMinutes": "{{hours}} h {{minutes}} min",
+    "day": "Day {{number}}",
+    "readingDays": "{{count}} days with a reading",
+    "catchUp": "Catch-up day",
+    "colDay": "Day",
+    "colReading": "Reading",
+    "colMinutes": "Minutes",
+    "showDays": "See the daily readings",
+    "summaryStatus_none": "No summary",
+    "summaryStatus_draft": "Summary in draft",
+    "summaryStatus_published": "Summary published",
+    "editSummary": "Write the summary",
+    "markRead": "I read it",
+    "read": "Read",
+    "unmark": "Mark as not read",
+    "progress": "{{read}} of {{total}} readings",
+    "streak": "Streak: {{count}} days",
+    "readingTime": "≈ {{minutes}} min of reading",
+    "noReadingToday": "No new reading today. A good day to catch up.",
+    "pending": "Pending",
+    "catchUpHint": "You can read missed readings while the current segment lasts.",
+    "summaryTitle": "Month summary",
+    "summaryReady": "The month summary is ready.",
+    "summaryOpensOn": "The summary opens on {{date}} or once you finish all your readings.",
+    "openSummary": "Read the summary",
+    "badges": "Badges",
+    "noBadges": "You have no badges yet. Start with today's reading.",
+    "newBadge": "New badge: {{name}}",
+    "allDays": "All readings"
   },
   "crisis": {
     "adminTitle": "Crisis resources",
@@ -654,5 +694,32 @@
     "banner": "Offline. You are seeing what is saved on this device.",
     "journalQueued": "Saved on this device. It will be sent when you are back online.",
     "notSaved": "This is not saved on the device. Connect to see it."
+  },
+  "badges": {
+    "month_complete": "Month complete",
+    "book_complete": "Book finished: {{book}}",
+    "streak_7": "7 days in a row",
+    "streak_30": "30 days in a row"
+  },
+  "summaryEditor": {
+    "title": "Summary for {{month}}",
+    "intro": "About 5 minutes of reading with the key points of the month's books. It can cite up to 5 passages from those books. It is shown on the last reading day.",
+    "minutes": "≈ {{minutes}} min in {{language}}",
+    "back": "Back to the book of the month",
+    "needsPlan": "Save the month's books first."
+  },
+  "summaryIssues": {
+    "summaryEmpty": "The summary has no blocks.",
+    "summaryBlockType": "This block type does not belong in the summary.",
+    "summaryPassagesCount": "The summary cites {{count}} passages; the maximum is 5.",
+    "blockPassagesCount": "This block needs {{expected}} passage(s).",
+    "passageInvalid": "The reference {{reference}} is not valid.",
+    "passageCrossChapter": "The passage {{reference}} crosses chapters; use a single chapter.",
+    "passageTooLong": "The passage {{reference}} has {{verses}} verses; the maximum is 20.",
+    "passageOutsideBooks": "The passage {{reference}} is not from the month's books.",
+    "noCompleteLanguage": "The summary is not complete in any language.",
+    "languageIncomplete": "{{language}} is incomplete; the summary will not be shown in that language.",
+    "summaryLength": "In {{language}} it takes about {{minutes}} minutes; 3 to 7 is recommended.",
+    "whereBlock": "Block {{block}}"
   }
 }

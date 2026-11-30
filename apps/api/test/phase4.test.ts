@@ -1,19 +1,19 @@
 import {
   type AdminMonthlyBooksResponse,
+  type AdminMonthlyPlan,
   type BibleUsageResponse,
   type CrisisResponse,
-  type MonthlyBook,
   type MonthlyBookResponse,
-  planMonthlyBook,
+  planMonth,
 } from '@bibleapp/shared';
 import { afterAll, beforeAll, beforeEach, describe, expect, it } from 'vitest';
 import { PassageCacheStore } from '../src/bible-sync/cache-store';
 import { BibleApiClient } from '../src/bible-sync/client';
-import { MonthlyBookService } from '../src/bible-sync/monthly-book';
+import { MonthlyBookService, type StoredPlan } from '../src/bible-sync/monthly-book';
 import { QuotaGuard } from '../src/bible-sync/quota';
 import type { RequiredPassagesProvider } from '../src/bible-sync/required-passages';
 import { BibleSyncService } from '../src/bible-sync/sync';
-import { createFakeApiBible, createPassage, noSleep } from './fake-api-bible';
+import { createFakeApiBible, noSleep } from './fake-api-bible';
 import {
   closeTestContext,
   createChurch,
@@ -70,26 +70,30 @@ async function cachedChapters(): Promise<number[]> {
   return [...new Set(rows.map((row) => row.passage.startChapter))].sort((a, b) => a - b);
 }
 
-function range(from: number, to: number): number[] {
-  return Array.from({ length: to - from + 1 }, (_, index) => from + index);
+function segmentChapters(plan: StoredPlan, segmentNumber: number): number[] {
+  return plan.days
+    .filter((day) => day.segmentNumber === segmentNumber)
+    .flatMap((day) => day.chapters.map((item) => item.chapter));
 }
 
 describe('book of the month in the bible cache', () => {
   it('caches only the segment in force and swaps it when the next one starts', async () => {
-    const book = await new MonthlyBookService(ctx.db).set('2026-11', 'GEN', NOW);
+    const book = await new MonthlyBookService(ctx.db).set('2026-11', ['GEN'], NOW);
     const [first, second] = book.segments;
     if (!first || !second) throw new Error('Genesis should have several segments');
 
     const day1 = new Date(`${first.activeFrom}T03:00:00Z`);
     const run1 = makeSync(day1);
     expect((await run1.sync.run()).status).toBe('completed');
-    expect(await cachedChapters()).toEqual(range(first.fromChapter, first.toChapter));
-    expect(await ctx.db.passageCache.count()).toBe((first.toChapter - first.fromChapter + 1) * 2);
+    expect(await cachedChapters()).toEqual(segmentChapters(book, 1));
+    expect(await ctx.db.passageCache.count()).toBe(segmentChapters(book, 1).length * 2);
+    // Only the number of words is kept beside the cache, for the reading times.
+    expect(await ctx.db.passageWordCount.count()).toBe(segmentChapters(book, 1).length * 2);
 
     const day2 = new Date(`${second.activeFrom}T03:00:00Z`);
     const run2 = makeSync(day2);
     expect((await run2.sync.run()).status).toBe('completed');
-    expect(await cachedChapters()).toEqual(range(second.fromChapter, second.toChapter));
+    expect(await cachedChapters()).toEqual(segmentChapters(book, 2));
     for (const size of (await run2.store.maxBlockByVersion()).values()) {
       expect(size).toBeLessThanOrEqual(500);
     }
@@ -97,8 +101,11 @@ describe('book of the month in the bible cache', () => {
 
   it('never lets a study passage next to the segment push a block past 500 verses', async () => {
     // Proverbs 1-16 is a 473-verse segment; Proverbs 17 (28 verses) would make 501.
-    await new MonthlyBookService(ctx.db).set('2026-11', 'PRO', NOW);
-    const study = await createPassage(ctx.db, 'PRO.17.1-PRO.17.28');
+    await new MonthlyBookService(ctx.db).set('2026-11', ['PRO'], NOW);
+    // The plan already created the row for the whole chapter.
+    const study = await ctx.db.passage.findUniqueOrThrow({
+      where: { reference: 'PRO.17.1-PRO.17.28' },
+    });
     const { sync, store } = makeSync(new Date('2026-11-01T03:00:00Z'), () =>
       Promise.resolve([study]),
     );
@@ -114,7 +121,7 @@ describe('book of the month in the bible cache', () => {
   });
 
   it('serves no chapter once its 30 days are over', async () => {
-    await new MonthlyBookService(ctx.db).set('2026-11', 'JUD', NOW);
+    await new MonthlyBookService(ctx.db).set('2026-11', ['JUD'], NOW);
     await makeSync(new Date('2026-11-01T03:00:00Z')).sync.run();
     const reader = await member(ctx, 'member');
     clock = new Date('2026-12-02T12:00:00Z');
@@ -136,7 +143,7 @@ describe('book of the month routes', () => {
       method: 'PUT',
       url: '/admin/monthly-books/2026-12',
       headers: { authorization: `Bearer ${pastor.token}` },
-      payload: { bookCode: 'JHN' },
+      payload: { books: ['JHN'] },
     });
     expect(denied.statusCode).toBe(403);
 
@@ -144,7 +151,7 @@ describe('book of the month routes', () => {
       method: 'PUT',
       url: '/admin/monthly-books/2026-10',
       headers: { authorization: `Bearer ${admin.token}` },
-      payload: { bookCode: 'JHN' },
+      payload: { books: ['JHN'] },
     });
     expect(past.statusCode).toBe(400);
     expect(past.json<{ error: { code: string } }>().error.code).toBe('errors.monthInPast');
@@ -153,10 +160,17 @@ describe('book of the month routes', () => {
       method: 'PUT',
       url: '/admin/monthly-books/2026-12',
       headers: { authorization: `Bearer ${admin.token}` },
-      payload: { bookCode: 'JHN' },
+      payload: { books: ['JHN'] },
     });
     expect(next.statusCode).toBe(200);
-    expect(next.json<MonthlyBook>().segments).toEqual(planMonthlyBook('JHN', '2026-12'));
+    const saved = next.json<AdminMonthlyPlan>();
+    expect(saved.segments).toEqual(planMonth(['JHN'], '2026-12').segments);
+    expect(saved.days).toHaveLength(31);
+    // John has 21 chapters for 31 days: the other days are for catching up.
+    const readingDays = saved.days.filter((day) => day.chapters.length > 0);
+    expect(readingDays).toHaveLength(21);
+    expect(readingDays.every((day) => day.minutes > 0)).toBe(true);
+    expect(saved.bookTotals[0]?.bookCode).toBe('JHN');
     // Next month's book waits for the daily sync.
     expect(ctx.jobs).toEqual([]);
 
@@ -164,7 +178,7 @@ describe('book of the month routes', () => {
       method: 'PUT',
       url: '/admin/monthly-books/2026-11',
       headers: { authorization: `Bearer ${admin.token}` },
-      payload: { bookCode: 'MRK' },
+      payload: { books: ['MRK'] },
     });
     expect(current.statusCode).toBe(200);
     expect(ctx.jobs).toEqual([{ kind: 'manual' }]);
@@ -175,9 +189,9 @@ describe('book of the month routes', () => {
       headers: { authorization: `Bearer ${admin.token}` },
     });
     const body = list.json<AdminMonthlyBooksResponse>();
-    expect(body.items.map((item) => [item.month, item.bookCode])).toEqual([
-      ['2026-11', 'MRK'],
-      ['2026-12', 'JHN'],
+    expect(body.items.map((item) => [item.month, item.books])).toEqual([
+      ['2026-11', ['MRK']],
+      ['2026-12', ['JHN']],
     ]);
     expect(body.items[0]?.estimatedCalls).toBeGreaterThan(0);
   });
@@ -193,7 +207,7 @@ describe('book of the month routes', () => {
         method: 'PUT',
         url: '/admin/monthly-books/2026-12',
         headers: { authorization: `Bearer ${admin.token}` },
-        payload: { bookCode: 'PSA' },
+        payload: { books: ['PSA'] },
       });
       expect(response.statusCode).toBe(409);
       expect(response.json<{ error: { code: string } }>().error.code).toBe(
@@ -204,7 +218,7 @@ describe('book of the month routes', () => {
     }
   });
 
-  it('shows the app the segment in force and only its chapters', async () => {
+  it('shows the app the daily readings and opens only the segment in force', async () => {
     const user = await member(ctx, 'visitor');
     const empty = await ctx.app.inject({
       method: 'GET',
@@ -213,7 +227,7 @@ describe('book of the month routes', () => {
     });
     expect(empty.json<MonthlyBookResponse>().book).toBeNull();
 
-    const plan = await new MonthlyBookService(ctx.db).set('2026-11', 'GEN', NOW);
+    const plan = await new MonthlyBookService(ctx.db).set('2026-11', ['GEN'], NOW);
     const response = await ctx.app.inject({
       method: 'GET',
       url: '/bible/monthly-book',
@@ -224,16 +238,22 @@ describe('book of the month routes', () => {
       (s) => s.activeFrom <= '2026-11-15' && '2026-11-15' < s.activeTo,
     );
     expect(book?.currentSegment).toBe(inForce?.segmentNumber);
-    expect(book?.openChapters.map((item) => item.chapter)).toEqual(
-      range(inForce?.fromChapter ?? 0, inForce?.toChapter ?? -1),
-    );
-    expect(book?.openChapters[0]?.reference).toMatch(/^GEN\.\d+\.1-GEN\.\d+\.\d+$/);
     expect(book?.days).toHaveLength(30);
+    expect(book?.today).toBe('2026-11-15');
+    const open = book?.days.filter((day) => day.open).map((day) => day.date) ?? [];
+    // Days of the segment in force, up to today.
+    expect(open).toEqual(
+      plan.days
+        .filter((day) => day.segmentNumber === inForce?.segmentNumber && day.date <= '2026-11-15')
+        .map((day) => day.date),
+    );
+    expect(book?.days[0]?.chapters[0]?.reference).toBe('GEN.1.1-GEN.1.31');
+    expect(book?.totalMinutes).toBeGreaterThan(200);
   });
 
   it('adds the book of the month to the usage projection', async () => {
     const admin = await member(ctx, 'super_admin');
-    await new MonthlyBookService(ctx.db).set('2026-11', 'RUT', NOW);
+    await new MonthlyBookService(ctx.db).set('2026-11', ['RUT'], NOW);
     const response = await ctx.app.inject({
       method: 'GET',
       url: '/admin/bible/usage',

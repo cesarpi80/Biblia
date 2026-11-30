@@ -1,21 +1,26 @@
 import {
   adminMonthlyBooksResponseSchema,
+  adminMonthlyPlanSchema,
+  adminSummaryResponseSchema,
+  badgesResponseSchema,
   bibleUsageResponseSchema,
+  markReadingResponseSchema,
   monthKeySchema,
-  monthlyBookInputSchema,
   monthlyBookResponseSchema,
-  monthlyBookSchema,
+  monthlyPlanInputSchema,
+  monthlySummaryResponseSchema,
   passageReadQuerySchema,
   passageReadResponseSchema,
   passageViewsInputSchema,
   passageViewsResponseSchema,
+  summaryDocumentSchema,
 } from '@bibleapp/shared';
 import type { FastifyPluginAsyncZod } from 'fastify-type-provider-zod';
 import { z } from 'zod';
 import { monthKey } from '../bible-sync/constants';
 import { enqueueViews } from '../bible-sync/fums';
 import type { JobQueue } from '../bible-sync/jobs';
-import { MonthlyBookService, monthlyBookCalls } from '../bible-sync/monthly-book';
+import { MonthlyBookService } from '../bible-sync/monthly-book';
 import { readPassages } from '../bible-sync/reader';
 import { bibleUsage, type UsageDeps } from '../bible-sync/usage';
 import { AppError } from '../errors';
@@ -81,13 +86,52 @@ export const bibleRoutes: FastifyPluginAsyncZod<BibleRoutesOptions> = (app, deps
     if (month === monthKey(deps.now())) await deps.jobs.enqueueBibleSync({ kind: 'manual' });
   }
 
+  async function adminLocale(userId: string) {
+    const user = await deps.db.user.findUnique({ where: { id: userId }, select: { locale: true } });
+    return user?.locale ?? 'es';
+  }
+
   app.get(
     '/bible/monthly-book',
     {
       preHandler: app.authenticate,
       schema: { response: { 200: monthlyBookResponseSchema } },
     },
-    async () => ({ book: await monthly.current(deps.now()) }),
+    async (request) => ({ book: await monthly.forUser(requireAuthUser(request).id, deps.now()) }),
+  );
+
+  const dayParams = z.object({ dayNumber: z.coerce.number().int().min(1).max(31) });
+  for (const [method, read] of [
+    ['post', true],
+    ['delete', false],
+  ] as const) {
+    app[method](
+      '/bible/monthly-book/days/:dayNumber/read',
+      {
+        preHandler: app.authenticate,
+        schema: { params: dayParams, response: { 200: markReadingResponseSchema } },
+      },
+      async (request) =>
+        monthly.mark(requireAuthUser(request).id, request.params.dayNumber, read, deps.now()),
+    );
+  }
+
+  app.get(
+    '/bible/monthly-book/summary',
+    {
+      preHandler: app.authenticate,
+      schema: { response: { 200: monthlySummaryResponseSchema } },
+    },
+    async (request) => monthly.summaryForUser(requireAuthUser(request).id, deps.now()),
+  );
+
+  app.get(
+    '/me/badges',
+    {
+      preHandler: app.authenticate,
+      schema: { response: { 200: badgesResponseSchema } },
+    },
+    async (request) => ({ badges: await monthly.badges(requireAuthUser(request).id) }),
   );
 
   app.get(
@@ -96,14 +140,14 @@ export const bibleRoutes: FastifyPluginAsyncZod<BibleRoutesOptions> = (app, deps
       preHandler: app.authorize('super_admin'),
       schema: { response: { 200: adminMonthlyBooksResponseSchema } },
     },
-    async () => {
+    async (request) => {
       const currentMonth = monthKey(deps.now());
-      const [books, budget] = await Promise.all([monthly.fromMonth(currentMonth), budgetContext()]);
+      const [budget, locale] = await Promise.all([
+        budgetContext(),
+        adminLocale(requireAuthUser(request).id),
+      ]);
       return {
-        items: books.map((book) => ({
-          ...book,
-          estimatedCalls: monthlyBookCalls(book, budget.versions),
-        })),
+        items: await monthly.adminPlans(currentMonth, locale, budget.versions),
         currentMonth,
         hardLimit: deps.quota.limit,
         seriesWorstCase: budget.seriesWorstCase,
@@ -117,23 +161,27 @@ export const bibleRoutes: FastifyPluginAsyncZod<BibleRoutesOptions> = (app, deps
       preHandler: app.authorize('super_admin'),
       schema: {
         params: monthParams,
-        body: monthlyBookInputSchema,
-        response: { 200: monthlyBookSchema },
+        body: monthlyPlanInputSchema,
+        response: { 200: adminMonthlyPlanSchema },
       },
     },
     async (request) => {
       const { month } = request.params;
+      const { books } = request.body;
       const budget = await budgetContext();
-      const calls = monthlyBookCalls(
-        monthly.preview(month, request.body.bookCode),
-        budget.versions,
-      );
-      if (budget.seriesWorstCase + calls > deps.quota.limit) {
+      const existing = await monthly.plan(month);
+      const preview = { ...monthly.preview(month, books), summary: existing?.summary ?? null };
+      if (budget.seriesWorstCase + monthly.calls(preview, budget.versions) > deps.quota.limit) {
         throw new AppError(409, 'errors.bibleBudgetExceeded');
       }
-      const book = await monthly.set(month, request.body.bookCode, deps.now());
+      await monthly.set(month, books, deps.now());
       await resyncIfCurrent(month);
-      return book;
+      const locale = await adminLocale(requireAuthUser(request).id);
+      const saved = (await monthly.adminPlans(month, locale, budget.versions)).find(
+        (item) => item.month === month,
+      );
+      if (!saved) throw new AppError(404, 'errors.notFound');
+      return saved;
     },
   );
 
@@ -149,6 +197,58 @@ export const bibleRoutes: FastifyPluginAsyncZod<BibleRoutesOptions> = (app, deps
       return reply.status(204).send(null);
     },
   );
+
+  app.get(
+    '/admin/monthly-books/:month/summary',
+    {
+      preHandler: app.authorize('super_admin'),
+      schema: { params: monthParams, response: { 200: adminSummaryResponseSchema } },
+    },
+    async (request) => monthly.summaryForAdmin(request.params.month),
+  );
+
+  app.put(
+    '/admin/monthly-books/:month/summary',
+    {
+      preHandler: app.authorize('super_admin'),
+      schema: {
+        params: monthParams,
+        body: summaryDocumentSchema,
+        response: { 200: adminSummaryResponseSchema },
+      },
+    },
+    async (request) => {
+      const summary = await monthly.saveSummary(
+        request.params.month,
+        request.body,
+        requireAuthUser(request).id,
+      );
+      await resyncIfCurrent(request.params.month);
+      return summary;
+    },
+  );
+
+  for (const [action, status] of [
+    ['publish', 'published'],
+    ['unpublish', 'draft'],
+  ] as const) {
+    app.post(
+      `/admin/monthly-books/:month/summary/${action}`,
+      {
+        preHandler: app.authorize('super_admin'),
+        schema: { params: monthParams, response: { 200: adminSummaryResponseSchema } },
+      },
+      async (request) => {
+        const budget = await budgetContext();
+        const summary = await monthly.setSummaryStatus(request.params.month, status, deps.now(), {
+          versions: budget.versions,
+          available: deps.quota.limit - budget.seriesWorstCase,
+        });
+        await resyncIfCurrent(request.params.month);
+        return summary;
+      },
+    );
+  }
 
   return Promise.resolve();
 };

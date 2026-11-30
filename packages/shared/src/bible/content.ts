@@ -121,3 +121,9 @@ export function scripturePlainText(content: unknown): string {
     .replace(/\s+/g, ' ')
     .trim();
 }
+
+/** Words in a passage, to time the readings. Only the number is ever stored. */
+export function scriptureWordCount(content: unknown): number {
+  const text = scripturePlainText(content);
+  return text ? text.split(' ').length : 0;
+}

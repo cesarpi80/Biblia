@@ -1,3 +1,4 @@
+import { scriptureWordCount } from '@bibleapp/shared';
 import type { FastifyBaseLogger } from 'fastify';
 import type { Db } from '../db';
 import type {
@@ -150,6 +151,18 @@ export class BibleSyncService {
             verseCount: fetched.verseCount,
             fumsToken: fetched.fumsToken,
             fetchedAt: this.now(),
+          });
+          // Only the number of words is kept, to time the readings after the cache moves on.
+          const wordCount = scriptureWordCount(fetched.content);
+          await db.passageWordCount.upsert({
+            where: {
+              passageId_bibleVersionId: {
+                passageId: pair.passage.id,
+                bibleVersionId: pair.version.id,
+              },
+            },
+            create: { passageId: pair.passage.id, bibleVersionId: pair.version.id, wordCount },
+            update: { wordCount },
           });
           if (!fetched.fumsToken) {
             logger?.warn(label, 'API.Bible response had no meta.fumsToken');

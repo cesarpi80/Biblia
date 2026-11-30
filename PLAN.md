@@ -69,6 +69,19 @@
 
 Falta probar en teléfono y tablet reales: el modo sin conexión (modo avión), la pantalla dividida en iPad y los lectores de pantalla (VoiceOver y TalkBack).
 
+## Fase 4b — Lecturas guiadas del libro del mes
+
+Pedida por Cesar el 2026-11-30 para que la gente lea guiada día a día.
+
+- **Lecturas por día:** el mes se reparte en lecturas diarias de capítulos completos (nunca se parte un capítulo), lo más parejas posible en versículos. Un mes puede tener varios libros seguidos (por ejemplo 1, 2 y 3 Juan y Judas). Si hay menos capítulos que días, los días sobrantes quedan para ponerse al día.
+- **Tramos:** se forman agrupando días seguidos que sumen 500 versículos o menos, así que el cambio de tramo siempre cae entre dos días. La caché sigue guardando capítulos completos.
+- **Tiempo de lectura:** 180 palabras por minuto. Antes de tener el texto se estiman 25 palabras por versículo; cuando el servidor ya tiene el texto en caché, cuenta sus palabras reales (guarda solo el número). Se muestra por día, por libro y por mes. El panel rechaza un mes de más de 15 minutos diarios en promedio.
+- **Progreso:** "Leí la lectura de hoy" se guarda en el servidor, con barra de progreso del mes y racha de días. Solo se pueden leer y marcar los días del tramo vigente, hasta hoy (límite de la licencia).
+- **Premios:** insignias digitales por completar el mes, terminar un libro y rachas de 7 y 30 días. Sin valor comercial.
+- **Resumen del mes:** lo escribe Cesar en el panel, en español e inglés, con bloques del editor de estudios (idea, pregunta para descubrir, pasaje, versículo para memorizar, paso para hoy, oración). Unos 5 minutos de lectura y hasta 5 pasajes clave de los libros del mes, que cuentan en el presupuesto de llamadas. Se abre el último día de lectura del mes o antes si la persona terminó todas sus lecturas.
+
+**Listo cuando:** las pruebas demuestran que ningún día parte un capítulo, que cada capítulo de los libros del mes se lee exactamente una vez, que ningún tramo pasa de 500 versículos y que las insignias se otorgan una sola vez.
+
 ## Fase 5 — Piloto
 
 - Compilaciones EAS para TestFlight y prueba interna de Google Play con 1 a 3 iglesias reales.
@@ -101,6 +114,9 @@ Falta probar en teléfono y tablet reales: el modo sin conexión (modo avión), 
 | Líneas de crisis        | La tabla `crisis_resources` empieza vacía; las captura el super administrador después de verificarlas                          | Confirmada por Cesar |
 | Diario sin conexión     | Las respuestas pendientes van al almacén seguro del sistema (Keychain / Keystore) y se borran al enviarse                      | Confirmada por Cesar |
 | Fechas de los tramos    | Los tramos cambian por día UTC; la sincronización de las 03:00 UTC carga el nuevo tramo                                        | Asumida por defecto  |
+| Lecturas diarias        | Capítulos completos por día; varios libros por mes; 180 palabras por minuto                                                    | Confirmada por Cesar |
+| Progreso y premios      | Progreso de lectura en el servidor; insignias digitales (mes completo, libro terminado, rachas de 7 y 30 días)                 | Confirmada por Cesar |
+| Resumen                 | Uno por mes, escrito por Cesar con el editor de bloques; sin bloques que guarden respuestas                                    | Asumida por defecto  |
 | Libro del mes actual    | Cambiar o quitar el libro del mes en curso lanza una sincronización manual en vez de esperar a las 03:00 UTC                   | Asumida por defecto  |
 
 ## Puntos abiertos detectados en `CLAUDE.md`

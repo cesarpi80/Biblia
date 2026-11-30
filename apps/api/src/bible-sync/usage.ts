@@ -1,7 +1,7 @@
-import { BIBLE_VERSION_CODES, type BibleUsageResponse } from '@bibleapp/shared';
+import { BIBLE_VERSION_CODES, type BibleUsageResponse, segmentOn } from '@bibleapp/shared';
 import type { Db } from '../db';
 import type { PassageCacheStore } from './cache-store';
-import { MonthlyBookService, monthlyBookCalls } from './monthly-book';
+import { MonthlyBookService, publishedSummaryPassages } from './monthly-book';
 import {
   API_BIBLE_PLAN_MONTHLY_LIMIT,
   daysToMs,
@@ -61,30 +61,44 @@ export async function bibleUsage(
   }
 
   const versionCount = activeVersions.length || BIBLE_VERSION_CODES.length;
-  const book = await new MonthlyBookService(db).current(now);
-  const monthlyBookWorstCase = book ? monthlyBookCalls(book, versionCount) : 0;
-  if (book) {
+  const monthly = new MonthlyBookService(db);
+  const plan = await monthly.plan(monthKey(now));
+  const monthlyBookWorstCase = plan ? monthly.calls(plan, versionCount) : 0;
+  if (plan) {
     const today = now.toISOString().slice(0, 10);
-    const chapters = await db.passage.findMany({
-      where: { reference: { in: book.openChapters.map((item) => item.reference) } },
-      select: { id: true },
-    });
-    for (const segment of book.segments) {
-      const segmentEnd = new Date(`${segment.activeTo}T00:00:00Z`);
-      const end = segmentEnd < monthEnd ? segmentEnd : monthEnd;
-      if (segment.segmentNumber === book.currentSegment) {
-        for (const chapter of chapters) {
-          for (const version of activeVersions) {
-            const last = fetchedAt.get(`${chapter.id}:${version.id}`);
-            const dueAt = last ? new Date(last.getTime() + daysToMs(REFRESH_AFTER_DAYS)) : now;
-            remaining += callsUntil(dueAt < now ? now : dueAt, end);
-          }
-        }
-      } else if (segment.activeFrom > today) {
-        const chapterCount = segment.toChapter - segment.fromChapter + 1;
-        const start = new Date(`${segment.activeFrom}T00:00:00Z`);
-        remaining += chapterCount * activeVersions.length * callsUntil(start, end);
+    const current = segmentOn(plan.segments, today);
+    const chaptersOf = (segmentNumber: number) =>
+      plan.days
+        .filter((day) => day.segmentNumber === segmentNumber)
+        .flatMap((day) => day.chapters.map((item) => item.reference));
+    // What is cached now: the current segment until it ends, the summary until the month ends.
+    const cachedUntil = new Map<string, Date>();
+    for (const reference of publishedSummaryPassages(plan)) cachedUntil.set(reference, monthEnd);
+    if (current) {
+      const segmentEnd = new Date(`${current.activeTo}T00:00:00Z`);
+      for (const reference of chaptersOf(current.segmentNumber)) {
+        cachedUntil.set(reference, segmentEnd < monthEnd ? segmentEnd : monthEnd);
       }
+    }
+    const passages = await db.passage.findMany({
+      where: { reference: { in: [...cachedUntil.keys()] } },
+      select: { id: true, reference: true },
+    });
+    for (const passage of passages) {
+      const end = cachedUntil.get(passage.reference) ?? monthEnd;
+      for (const version of activeVersions) {
+        const last = fetchedAt.get(`${passage.id}:${version.id}`);
+        const dueAt = last ? new Date(last.getTime() + daysToMs(REFRESH_AFTER_DAYS)) : now;
+        remaining += callsUntil(dueAt < now ? now : dueAt, end);
+      }
+    }
+    for (const segment of plan.segments.filter((item) => item.activeFrom > today)) {
+      const start = new Date(`${segment.activeFrom}T00:00:00Z`);
+      const segmentEnd = new Date(`${segment.activeTo}T00:00:00Z`);
+      remaining +=
+        chaptersOf(segment.segmentNumber).length *
+        activeVersions.length *
+        callsUntil(start, segmentEnd < monthEnd ? segmentEnd : monthEnd);
     }
   }
   const requiredPairs = required.length * activeVersions.length;

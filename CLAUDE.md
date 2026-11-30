@@ -221,6 +221,8 @@ Con renovación cada 28 días, un pasaje puede pedirse dos veces en un mismo mes
 
 **Decidido por Cesar el 2026-11-30 (fase 4):** los tramos del libro del mes se calculan con una tabla de versículos por capítulo en el código (solo números, sin texto bíblico); `crisis_resources` empieza vacía y la llena el super administrador; las respuestas de diario escritas sin conexión esperan en el almacén seguro del sistema.
 
+**Decidido por Cesar el 2026-11-30 (fase 4b):** el libro del mes se lee en lecturas diarias de capítulos completos (sin partir capítulos); un mes puede tener varios libros seguidos; el tiempo de lectura usa 180 palabras por minuto; el progreso se guarda en el servidor y da insignias; Cesar escribe un resumen de unos 5 minutos al final de cada mes.
+
 ## 10. Panel web
 
 **Pastor y líderes**
