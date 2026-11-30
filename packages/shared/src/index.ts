@@ -8,3 +8,5 @@ export * from './schemas/bible';
 export * from './schemas/studies';
 export * from './schemas/studies-api';
 export * from './bible/content';
+export * from './schemas/community';
+export * from './moderation';

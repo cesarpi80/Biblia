@@ -79,7 +79,13 @@
     "required": "This field is required.",
     "tooLong": "The text is too long.",
     "timeInvalid": "Use the HH:MM format.",
-    "slugInvalid": "Use lowercase letters, numbers and hyphens."
+    "slugInvalid": "Use lowercase letters, numbers and hyphens.",
+    "joinCodeInvalid": "The code has 8 letters or numbers.",
+    "countryInvalid": "Use the 2-letter country code (for example US).",
+    "urlInvalid": "Enter a valid web address starting with https://.",
+    "fileTooLarge": "The file is larger than 5 MB.",
+    "expiresBeforePublish": "The expiry must be after the publish date.",
+    "endsBeforeStart": "The end must be after the start."
   },
   "errors": {
     "validation": "Please check the form.",
@@ -94,7 +100,15 @@
     "conflict": "This action is not possible right now.",
     "seriesInvalid": "The series does not meet the publishing rules.",
     "churchMonthlyLimit": "Your church already published the {{limit}} new series allowed this month.",
-    "bibleBudgetExceeded": "Publishing this series would exceed the monthly Bible API cap."
+    "bibleBudgetExceeded": "Publishing this series would exceed the monthly Bible API cap.",
+    "contentBlocked": "The text contains words that are not allowed. Please review it and try again.",
+    "joinCodeInvalid": "We couldn't find a church with that code.",
+    "alreadyInChurch": "You already belong to a church. Leave it before joining another one.",
+    "lastPastor": "You are the only pastor. Name another pastor before leaving.",
+    "churchNotApproved": "Your church is not active yet.",
+    "storageUnavailable": "Image uploads are not configured.",
+    "youtubeChannelNotFound": "We couldn't find that YouTube channel.",
+    "youtubeUnavailable": "YouTube didn't respond. Try again later."
   },
   "bibleUsage": {
     "title": "Bible API usage",
@@ -292,5 +306,20 @@
     "previewPassage": "The Bible text appears in the app.",
     "unsaved": "Unsaved changes",
     "confirmDelete": "Delete this draft? This cannot be undone."
+  },
+  "notifications": {
+    "announcementTitle": "New announcement from {{church}}",
+    "announcementBody": "{{title}}",
+    "eventTomorrowTitle": "Tomorrow",
+    "eventSoonTitle": "In one hour",
+    "eventBody": "{{title}}",
+    "contactTitle": "New contact request",
+    "contactBody": "Someone would like to talk with your church. See it in the panel.",
+    "privatePrayerTitle": "New private request",
+    "privatePrayerBody": "A member shared a prayer request for the pastor only."
+  },
+  "emails": {
+    "approvedSubject": "{{church}} is now active",
+    "approvedBody": "Hello {{name}},\n\nWe approved the registration of {{church}}. You can now sign in as pastor on the panel:\n\n{{url}}\n\nFrom there you can share the code so your members can join.\n\nBlessings."
   }
 }

@@ -88,7 +88,7 @@ export async function seedStudies(db: Db, file: URL = ANXIETY_SERIES_FILE): Prom
     db,
     requiredPassages: () => Promise.resolve([]),
     hardLimit: 0,
-    jobs: { enqueueBibleSync: () => Promise.resolve() },
+    jobs: { enqueueBibleSync: () => Promise.resolve(), enqueueCommunity: () => Promise.resolve() },
   });
 
   let createdSeries = 0;

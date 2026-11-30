@@ -23,6 +23,24 @@ const envSchema = z
       .pipe(z.url()),
     API_BIBLE_ID_RVR1960: optionalString,
     API_BIBLE_ID_KJV: optionalString,
+    /** Public URL of the web panel, used in emails. */
+    WEB_URL: optionalString.transform((value) => value ?? 'http://localhost:3000').pipe(z.url()),
+    // Outgoing email (church approval). Without SMTP_HOST, emails are only logged.
+    SMTP_HOST: optionalString,
+    SMTP_PORT: z.coerce.number().int().positive().default(587),
+    SMTP_USER: optionalString,
+    SMTP_PASS: optionalString,
+    SMTP_FROM: optionalString,
+    // YouTube Data API key, server only: resolves channel addresses to channel ids.
+    YOUTUBE_API_KEY: optionalString,
+    // S3-compatible storage for logos and announcement images; uploads are off without it.
+    S3_ENDPOINT: optionalString,
+    S3_REGION: optionalString.transform((value) => value ?? 'us-east-1'),
+    S3_BUCKET: optionalString,
+    S3_ACCESS_KEY: optionalString,
+    S3_SECRET_KEY: optionalString,
+    // Expo push service; optional unless "enhanced security" is enabled in the Expo project.
+    EXPO_ACCESS_TOKEN: optionalString,
     FEATURE_GIVING_LINK: z
       .enum(['true', 'false'])
       .default('false')

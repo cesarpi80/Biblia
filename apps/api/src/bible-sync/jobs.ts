@@ -1,6 +1,7 @@
 import type { FastifyBaseLogger } from 'fastify';
 import type { PgBoss } from 'pg-boss';
 import { z } from 'zod';
+import { COMMUNITY_QUEUE, type CommunityJob, communityJobSchema } from '../community/jobs';
 import type { Db } from '../db';
 import { dispatchFums } from './fums';
 import type { BibleSyncService } from './sync';
@@ -16,9 +17,12 @@ const syncJobSchema = z.discriminatedUnion('kind', [
 ]);
 export type BibleSyncJob = z.infer<typeof syncJobSchema>;
 
-/** How the API asks the worker to run a sync (e.g. after a series is published). */
+/** How the API hands work to the worker process. */
 export interface JobQueue {
+  /** E.g. after a series is published. */
   enqueueBibleSync(job: BibleSyncJob): Promise<void>;
+  /** Notifications and sermon imports. */
+  enqueueCommunity(job: CommunityJob): Promise<void>;
 }
 
 /** Creates the queues; safe to call from both the API and the worker. */
@@ -26,12 +30,16 @@ export async function ensureQueues(boss: PgBoss): Promise<void> {
   // The sync retries API calls itself; a job retry would spend the budget twice.
   await boss.createQueue(BIBLE_SYNC_QUEUE, { policy: 'singleton', retryLimit: 0 });
   await boss.createQueue(FUMS_DISPATCH_QUEUE, { policy: 'exclusive' });
+  await boss.createQueue(COMMUNITY_QUEUE, { retryLimit: 0 });
 }
 
 export function pgBossJobQueue(boss: PgBoss): JobQueue {
   return {
     async enqueueBibleSync(job) {
       await boss.send(BIBLE_SYNC_QUEUE, syncJobSchema.parse(job));
+    },
+    async enqueueCommunity(job) {
+      await boss.send(COMMUNITY_QUEUE, communityJobSchema.parse(job));
     },
   };
 }

@@ -15,6 +15,16 @@ import {
   type RequiredPassagesProvider,
 } from './bible-sync/required-passages';
 import { TokenService } from './auth/tokens';
+import { ChurchService } from './community/churches';
+import { churchPlugin } from './community/plugin';
+import { SermonService } from './community/sermons';
+import {
+  createMailer,
+  createS3Storage,
+  type FileStorage,
+  type Mailer,
+  YouTubeClient,
+} from './community/services';
 import { Sealer } from './crypto/sealed';
 import type { Db } from './db';
 import type { Env } from './env';
@@ -22,6 +32,8 @@ import { authPlugin } from './plugins/auth';
 import { registerErrorHandling } from './plugins/errors';
 import { authRoutes } from './routes/auth';
 import { bibleRoutes } from './routes/bible';
+import { churchRoutes } from './routes/churches';
+import { communityRoutes } from './routes/community';
 import { editorRoutes } from './routes/editor';
 import { studyRoutes } from './routes/studies';
 import { EditorService } from './studies/editor';
@@ -52,6 +64,10 @@ export interface BuildAppOptions {
   jobs: JobQueue;
   /** Clock override for tests. */
   now?: () => Date;
+  /** External services; tests pass fakes so no real email, YouTube or S3 call is made. */
+  mailer?: Mailer;
+  youtube?: YouTubeClient;
+  storage?: FileStorage | null;
   /** Extra routes registered after the core ones (used by tests). */
   extraRoutes?: (app: FastifyInstance) => Promise<void> | void;
 }
@@ -88,9 +104,12 @@ export async function buildApp(options: BuildAppOptions): Promise<FastifyInstanc
     () => ({ status: 'ok' as const }),
   );
 
+  await app.register(churchPlugin, { db: options.db });
+
+  const authService = new AuthService(options.db, tokens);
   await app.register(authRoutes, {
     db: options.db,
-    authService: new AuthService(options.db, tokens),
+    authService,
     credentialAttemptsPerMinute: limits.credentialAttemptsPerMinute,
   });
 
@@ -116,6 +135,36 @@ export async function buildApp(options: BuildAppOptions): Promise<FastifyInstanc
       jobs: options.jobs,
       ...(options.now ? { now: options.now } : {}),
     }),
+  });
+
+  const now = options.now ?? (() => new Date());
+  const storage = options.storage !== undefined ? options.storage : createS3Storage(options.env);
+  const youtube = options.youtube ?? new YouTubeClient({ apiKey: options.env.YOUTUBE_API_KEY });
+  const churches = new ChurchService({
+    db: options.db,
+    mailer: options.mailer ?? createMailer(options.env, app.log),
+    storage,
+    logger: app.log,
+    webUrl: options.env.WEB_URL,
+    givingEnabled: options.env.FEATURE_GIVING_LINK,
+    now,
+  });
+  await app.register(churchRoutes, {
+    db: options.db,
+    authService,
+    churches,
+    storage,
+    jobs: options.jobs,
+    credentialAttemptsPerMinute: limits.credentialAttemptsPerMinute,
+  });
+  await app.register(communityRoutes, {
+    db: options.db,
+    churches,
+    sermons: new SermonService(options.db, youtube, app.log, now),
+    youtube,
+    sealer,
+    jobs: options.jobs,
+    now,
   });
 
   if (options.extraRoutes) await options.extraRoutes(app);

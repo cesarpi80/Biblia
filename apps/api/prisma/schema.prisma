@@ -59,13 +59,20 @@ model User {
   createdAt    DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
   updatedAt    DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
 
-  church         Church?              @relation(fields: [churchId], references: [id], onDelete: SetNull)
-  deviceTokens   DeviceToken[]
-  refreshTokens  RefreshToken[]
-  authoredSeries Series[]
-  seriesProgress UserSeriesProgress[]
-  dayCompletions UserDayCompletion[]
-  blockAnswers   UserBlockAnswer[]
+  church             Church?              @relation(fields: [churchId], references: [id], onDelete: SetNull)
+  deviceTokens       DeviceToken[]
+  refreshTokens      RefreshToken[]
+  authoredSeries     Series[]
+  seriesProgress     UserSeriesProgress[]
+  dayCompletions     UserDayCompletion[]
+  blockAnswers       UserBlockAnswer[]
+  churchApplications Church[]             @relation("ChurchApplicant")
+  announcements      Announcement[]
+  prayerRequests     PrayerRequest[]
+  prayerReactions    PrayerReaction[]
+  events             Event[]
+  contactRequests    ContactRequest[]
+  reports            Report[]
 
   @@index([churchId])
   @@map("users")
@@ -79,17 +86,32 @@ model Church {
   country          String
   languageMode     LanguageMode @default(es) @map("language_mode")
   joinCode         String       @unique @map("join_code")
+  /// Storage key of the logo (column kept as logo_url from section 6); served through a signed URL.
   logoUrl          String?      @map("logo_url")
   youtubeChannelId String?      @map("youtube_channel_id")
   givingUrl        String?      @map("giving_url")
   contactEmail     String       @map("contact_email")
   status           ChurchStatus @default(pending)
+  /// Who filled in the public sign-up form; becomes pastor on approval.
+  applicantId      String?      @map("applicant_id") @db.Uuid
+  reviewedAt       DateTime?    @map("reviewed_at") @db.Timestamptz(3)
+  /// Last successful read of the channel's public video feed.
+  sermonsSyncedAt  DateTime?    @map("sermons_synced_at") @db.Timestamptz(3)
   createdAt        DateTime     @default(now()) @map("created_at") @db.Timestamptz(3)
   updatedAt        DateTime     @updatedAt @map("updated_at") @db.Timestamptz(3)
 
-  users  User[]
-  series Series[]
+  users           User[]
+  series          Series[]
+  applicant       User?            @relation("ChurchApplicant", fields: [applicantId], references: [id], onDelete: SetNull)
+  announcements   Announcement[]
+  sermons         Sermon[]
+  prayerRequests  PrayerRequest[]
+  prayerReactions PrayerReaction[]
+  events          Event[]
+  contactRequests ContactRequest[]
+  reports         Report[]
 
+  @@index([status, country, city])
   @@map("churches")
 }
 
@@ -441,4 +463,176 @@ model UserBlockAnswer {
 
   @@unique([userId, blockId])
   @@map("user_block_answers")
+}
+
+// ---------------------------------------------------------------------------
+// Community (CLAUDE.md section 9). Every table carries church_id and is only
+// queried through the church-scoped client in src/community/scope.ts.
+// ---------------------------------------------------------------------------
+
+enum PrayerVisibility {
+  church
+  pastor_only
+}
+
+enum PrayerStatus {
+  open
+  answered
+  hidden
+}
+
+enum ContactStatus {
+  open
+  handled
+}
+
+enum ReportTarget {
+  prayer_request
+  announcement
+  event
+}
+
+enum ReportStatus {
+  open
+  resolved
+  dismissed
+}
+
+model Announcement {
+  id         String    @id @default(uuid()) @db.Uuid
+  churchId   String    @map("church_id") @db.Uuid
+  title      String
+  body       String
+  /// Storage key of the optional image; served through a signed URL.
+  imageKey   String?   @map("image_key")
+  pinned     Boolean   @default(false)
+  publishAt  DateTime  @map("publish_at") @db.Timestamptz(3)
+  expiresAt  DateTime? @map("expires_at") @db.Timestamptz(3)
+  authorId   String?   @map("author_id") @db.Uuid
+  /// Set once the push notification for this announcement went out.
+  notifiedAt DateTime? @map("notified_at") @db.Timestamptz(3)
+  createdAt  DateTime  @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt  DateTime  @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  church Church @relation(fields: [churchId], references: [id], onDelete: Cascade)
+  author User?  @relation(fields: [authorId], references: [id], onDelete: SetNull)
+
+  @@index([churchId, publishAt])
+  @@map("announcements")
+}
+
+model Sermon {
+  id             String   @id @default(uuid()) @db.Uuid
+  churchId       String   @map("church_id") @db.Uuid
+  youtubeVideoId String   @map("youtube_video_id")
+  title          String
+  thumbnailUrl   String?  @map("thumbnail_url")
+  publishedAt    DateTime @map("published_at") @db.Timestamptz(3)
+  /// Pastors can hide single videos from the app.
+  hidden         Boolean  @default(false)
+  createdAt      DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt      DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  church Church @relation(fields: [churchId], references: [id], onDelete: Cascade)
+
+  @@unique([churchId, youtubeVideoId])
+  @@index([churchId, publishedAt])
+  @@map("sermons")
+}
+
+/// `body` holds an AES-256-GCM envelope: pastor-only requests are sensitive data.
+model PrayerRequest {
+  id         String           @id @default(uuid()) @db.Uuid
+  churchId   String           @map("church_id") @db.Uuid
+  userId     String           @map("user_id") @db.Uuid
+  body       Json
+  visibility PrayerVisibility
+  anonymous  Boolean          @default(false)
+  status     PrayerStatus     @default(open)
+  createdAt  DateTime         @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt  DateTime         @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  church    Church           @relation(fields: [churchId], references: [id], onDelete: Cascade)
+  user      User             @relation(fields: [userId], references: [id], onDelete: Cascade)
+  reactions PrayerReaction[]
+
+  @@index([churchId, visibility, status, createdAt])
+  @@index([userId])
+  @@map("prayer_requests")
+}
+
+/// "Estoy orando".
+model PrayerReaction {
+  id        String   @id @default(uuid()) @db.Uuid
+  churchId  String   @map("church_id") @db.Uuid
+  requestId String   @map("request_id") @db.Uuid
+  userId    String   @map("user_id") @db.Uuid
+  createdAt DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  church  Church        @relation(fields: [churchId], references: [id], onDelete: Cascade)
+  request PrayerRequest @relation(fields: [requestId], references: [id], onDelete: Cascade)
+  user    User          @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([requestId, userId])
+  @@index([churchId])
+  @@map("prayer_reactions")
+}
+
+model Event {
+  id          String   @id @default(uuid()) @db.Uuid
+  churchId    String   @map("church_id") @db.Uuid
+  title       String
+  description String   @default("")
+  location    String   @default("")
+  startsAt    DateTime @map("starts_at") @db.Timestamptz(3)
+  endsAt      DateTime @map("ends_at") @db.Timestamptz(3)
+  allDay      Boolean  @default(false) @map("all_day")
+  authorId    String?  @map("author_id") @db.Uuid
+  /// Reminders already sent, so each goes out once.
+  reminded24h Boolean  @default(false) @map("reminded_24h")
+  reminded1h  Boolean  @default(false) @map("reminded_1h")
+  createdAt   DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt   DateTime @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  church Church @relation(fields: [churchId], references: [id], onDelete: Cascade)
+  author User?  @relation(fields: [authorId], references: [id], onDelete: SetNull)
+
+  @@index([churchId, startsAt])
+  @@map("events")
+}
+
+model ContactRequest {
+  id        String        @id @default(uuid()) @db.Uuid
+  churchId  String        @map("church_id") @db.Uuid
+  userId    String        @map("user_id") @db.Uuid
+  message   String
+  status    ContactStatus @default(open)
+  createdAt DateTime      @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt DateTime      @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  church Church @relation(fields: [churchId], references: [id], onDelete: Cascade)
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([churchId, status])
+  @@map("contact_requests")
+}
+
+model Report {
+  id         String       @id @default(uuid()) @db.Uuid
+  churchId   String       @map("church_id") @db.Uuid
+  targetType ReportTarget @map("target_type")
+  targetId   String       @map("target_id") @db.Uuid
+  reporterId String       @map("reporter_id") @db.Uuid
+  reason     String
+  status     ReportStatus @default(open)
+  createdAt  DateTime     @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt  DateTime     @updatedAt @map("updated_at") @db.Timestamptz(3)
+
+  church   Church @relation(fields: [churchId], references: [id], onDelete: Cascade)
+  reporter User   @relation(fields: [reporterId], references: [id], onDelete: Cascade)
+
+  @@unique([reporterId, targetType, targetId])
+  @@index([churchId, status])
+  @@map("reports")
 }

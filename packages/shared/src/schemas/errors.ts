@@ -15,6 +15,14 @@ export const API_ERROR_CODES = [
   'errors.seriesInvalid',
   'errors.churchMonthlyLimit',
   'errors.bibleBudgetExceeded',
+  'errors.contentBlocked',
+  'errors.joinCodeInvalid',
+  'errors.alreadyInChurch',
+  'errors.lastPastor',
+  'errors.churchNotApproved',
+  'errors.storageUnavailable',
+  'errors.youtubeChannelNotFound',
+  'errors.youtubeUnavailable',
 ] as const;
 export const apiErrorCodeSchema = z.enum(API_ERROR_CODES);
 export type ApiErrorCode = z.infer<typeof apiErrorCodeSchema>;

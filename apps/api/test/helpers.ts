@@ -2,6 +2,9 @@ import type { AuthResponse, Role } from '@bibleapp/shared';
 import type { FastifyInstance } from 'fastify';
 import { type BuildAppOptions, buildApp } from '../src/app';
 import type { BibleSyncJob, JobQueue } from '../src/bible-sync/jobs';
+import { generateJoinCode } from '../src/community/churches';
+import type { CommunityJob } from '../src/community/jobs';
+import { type MailMessage, YouTubeClient } from '../src/community/services';
 import { createDb, type Db } from '../src/db';
 import type { Env } from '../src/env';
 import { testEnv } from './test-env';
@@ -11,29 +14,53 @@ export interface TestContext {
   db: Db;
   /** Jobs the API enqueued; tests never run a real worker. */
   jobs: BibleSyncJob[];
+  communityJobs: CommunityJob[];
+  /** Emails the API sent through the fake mailer. */
+  mails: MailMessage[];
 }
+
+/** A YouTube client that fails loudly if a test forgets to pass its own fake. */
+const offlineYouTube = new YouTubeClient({
+  apiKey: 'test-youtube-key',
+  fetch: () => Promise.reject(new Error('tests never call YouTube')),
+});
 
 export async function createTestContext(
   options: Omit<BuildAppOptions, 'env' | 'db' | 'jobs'> & { env?: Partial<Env> } = {},
 ): Promise<TestContext> {
   const db = createDb(testEnv.DATABASE_URL);
   const jobs: BibleSyncJob[] = [];
+  const communityJobs: CommunityJob[] = [];
   const jobQueue: JobQueue = {
     enqueueBibleSync: (job) => {
       jobs.push(job);
       return Promise.resolve();
     },
+    enqueueCommunity: (job) => {
+      communityJobs.push(job);
+      return Promise.resolve();
+    },
   };
+  const mails: MailMessage[] = [];
   // High defaults so ordinary tests never trip the limiter; limiter tests override them.
+  // External services are fakes: no test sends email, calls YouTube or touches S3.
   const app = await buildApp({
     db,
     jobs: jobQueue,
+    mailer: {
+      send: (message) => {
+        mails.push(message);
+        return Promise.resolve();
+      },
+    },
+    youtube: offlineYouTube,
+    storage: null,
     ...options,
     env: { ...testEnv, ...options.env },
     rateLimits: { credentialAttemptsPerMinute: 1000, writesPerMinute: 1000, ...options.rateLimits },
   });
   await app.ready();
-  return { app, db, jobs };
+  return { app, db, jobs, communityJobs, mails };
 }
 
 export async function closeTestContext({ app, db }: TestContext): Promise<void> {
@@ -43,7 +70,8 @@ export async function closeTestContext({ app, db }: TestContext): Promise<void> 
 
 export async function resetDb(db: Db): Promise<void> {
   await db.$executeRawUnsafe(
-    `TRUNCATE TABLE user_block_answers, user_day_completions, user_series_progress,
+    `TRUNCATE TABLE reports, contact_requests, events, prayer_reactions, prayer_requests,
+      sermons, announcements, user_block_answers, user_day_completions, user_series_progress,
       block_passages, day_blocks, series_days, series, topics, refresh_tokens, device_tokens,
       users, churches, passage_cache, passages, bible_versions, bible_api_calls,
       bible_sync_runs, fums_queue RESTART IDENTITY CASCADE`,
@@ -105,7 +133,7 @@ export async function createChurch(
       slug: `iglesia-${suffix}`,
       city: 'Monterrey',
       country: 'MX',
-      joinCode: `CODE${suffix}`,
+      joinCode: generateJoinCode(),
       contactEmail: `pastor${suffix}@example.com`,
       languageMode: overrides.languageMode ?? 'es',
       status: overrides.status ?? 'approved',

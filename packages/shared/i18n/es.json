@@ -79,7 +79,13 @@
     "required": "Este campo es obligatorio.",
     "tooLong": "El texto es demasiado largo.",
     "timeInvalid": "Usa el formato HH:MM.",
-    "slugInvalid": "Usa minúsculas, números y guiones."
+    "slugInvalid": "Usa minúsculas, números y guiones.",
+    "joinCodeInvalid": "El código tiene 8 letras o números.",
+    "countryInvalid": "Usa el código de país de 2 letras (por ejemplo MX).",
+    "urlInvalid": "Escribe una dirección web válida que empiece con https://.",
+    "fileTooLarge": "El archivo pesa más de 5 MB.",
+    "expiresBeforePublish": "El vencimiento debe ser después de la publicación.",
+    "endsBeforeStart": "El final debe ser después del inicio."
   },
   "errors": {
     "validation": "Revisa los datos del formulario.",
@@ -94,7 +100,15 @@
     "conflict": "Esta acción no se puede hacer en el estado actual.",
     "seriesInvalid": "La serie no cumple las reglas para publicarse.",
     "churchMonthlyLimit": "Tu iglesia ya publicó las {{limit}} series nuevas permitidas este mes.",
-    "bibleBudgetExceeded": "Publicar esta serie superaría el tope mensual de la API bíblica."
+    "bibleBudgetExceeded": "Publicar esta serie superaría el tope mensual de la API bíblica.",
+    "contentBlocked": "El texto contiene palabras no permitidas. Revísalo e inténtalo de nuevo.",
+    "joinCodeInvalid": "No encontramos una iglesia con ese código.",
+    "alreadyInChurch": "Ya perteneces a una iglesia. Sal de ella antes de unirte a otra.",
+    "lastPastor": "Eres el único pastor. Nombra a otro pastor antes de salir.",
+    "churchNotApproved": "Tu iglesia todavía no está activa.",
+    "storageUnavailable": "La carga de imágenes no está configurada.",
+    "youtubeChannelNotFound": "No encontramos ese canal de YouTube.",
+    "youtubeUnavailable": "YouTube no respondió. Inténtalo más tarde."
   },
   "bibleUsage": {
     "title": "Uso de la API bíblica",
@@ -292,5 +306,20 @@
     "previewPassage": "El texto bíblico aparece en la app.",
     "unsaved": "Cambios sin guardar",
     "confirmDelete": "¿Eliminar este borrador? No se puede deshacer."
+  },
+  "notifications": {
+    "announcementTitle": "Nuevo aviso de {{church}}",
+    "announcementBody": "{{title}}",
+    "eventTomorrowTitle": "Mañana",
+    "eventSoonTitle": "En una hora",
+    "eventBody": "{{title}}",
+    "contactTitle": "Nueva solicitud de contacto",
+    "contactBody": "Alguien quiere hablar con tu iglesia. Revísala en el panel.",
+    "privatePrayerTitle": "Nueva petición privada",
+    "privatePrayerBody": "Un miembro compartió una petición solo para el pastor."
+  },
+  "emails": {
+    "approvedSubject": "{{church}} ya está activa",
+    "approvedBody": "Hola, {{name}}:\n\nAprobamos el registro de {{church}}. Ya puedes iniciar sesión como pastor en el panel:\n\n{{url}}\n\nDesde ahí puedes compartir el código para que tus miembros se unan.\n\nBendiciones."
   }
 }
