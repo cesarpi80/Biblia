@@ -312,14 +312,8 @@ describe('community', () => {
       expect(ctx.mails[0]?.to).toBe(email);
       expect(ctx.mails[0]?.text).toContain('http://panel.test');
 
-      // The access token carries the old role until renewed; a fresh sign-in sees the church.
-      const login = await ctx.app.inject({
-        method: 'POST',
-        url: '/auth/login',
-        payload: { email, password: VALID_PASSWORD },
-      });
-      const fresh = login.json<AuthResponse>().tokens.accessToken;
-      const after = (await call(ctx, fresh, 'GET', '/me/church')).json<MyChurchResponse>();
+      // Roles are read from the database on every request, so the same token now sees the church.
+      const after = (await call(ctx, token, 'GET', '/me/church')).json<MyChurchResponse>();
       expect(after.church?.myRole).toBe('pastor');
       expect(after.application).toBeNull();
 

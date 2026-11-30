@@ -1,7 +1,9 @@
 import Link from 'next/link';
 import { redirect } from 'next/navigation';
+import { myChurchResponseSchema } from '@bibleapp/shared';
 import { logoutAction } from '@/app/actions';
 import { getT } from '@/lib/i18n';
+import { apiGet } from '@/lib/panel';
 import { getCurrentUser } from '@/lib/session';
 import styles from './dashboard.module.css';
 
@@ -9,6 +11,10 @@ export default async function DashboardPage() {
   const user = await getCurrentUser();
   if (!user) redirect('/login');
   const t = await getT();
+  const mine =
+    user.role === 'super_admin' ? null : await apiGet('/me/church', myChurchResponseSchema);
+  const application = mine?.ok ? mine.data.application : null;
+  const churchName = mine?.ok ? mine.data.church?.name : undefined;
 
   return (
     <div className={styles.shell}>
@@ -28,8 +34,26 @@ export default async function DashboardPage() {
           <dd>{user.email}</dd>
           <dt>{t('profile.role')}</dt>
           <dd>{t(`profile.roles.${user.role}`)}</dd>
+          {churchName ? (
+            <>
+              <dt>{t('nav.church')}</dt>
+              <dd>{churchName}</dd>
+            </>
+          ) : null}
         </dl>
+        {application ? (
+          <section className={styles.notice} role="status">
+            <strong>{t('registerChurch.pendingTitle')}</strong>
+            <span>{t('registerChurch.pendingBody', { church: application.name })}</span>
+          </section>
+        ) : null}
         <nav className={styles.nav}>
+          {(user.role === 'pastor' || user.role === 'leader') && churchName ? (
+            <Link href="/dashboard/church">{t('panel.link')}</Link>
+          ) : null}
+          {user.role === 'super_admin' ? (
+            <Link href="/dashboard/admin/churches">{t('admin.churchesLink')}</Link>
+          ) : null}
           {user.role === 'super_admin' || (user.role === 'pastor' && user.churchId) ? (
             <Link href="/dashboard/series">{t('editor.link')}</Link>
           ) : null}

@@ -39,6 +39,9 @@ export function LoginForm() {
       <Link href="/register" className={styles.link}>
         {t('auth.noAccount')}
       </Link>
+      <Link href="/register-church" className={styles.link}>
+        {t('registerChurch.link')}
+      </Link>
     </form>
   );
 }

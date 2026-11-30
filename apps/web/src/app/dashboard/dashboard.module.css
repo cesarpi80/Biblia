@@ -67,3 +67,15 @@
   color: var(--color-community);
   font-weight: 600;
 }
+
+.notice {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--space) * 2);
+  max-width: 480px;
+  margin-top: calc(var(--space) * 6);
+  padding: calc(var(--space) * 5);
+  border-radius: var(--radius-card);
+  background: var(--color-community-soft);
+  color: var(--color-community-dark);
+}
