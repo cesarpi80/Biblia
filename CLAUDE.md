@@ -219,6 +219,8 @@ Con renovación cada 28 días, un pasaje puede pedirse dos veces en un mismo mes
 
 **Decidido por Cesar el 2026-11-30:** el correo sale por SMTP genérico (`SMTP_*`); la cuenta del pastor se crea en el formulario público de registro y pasa a rol `pastor` cuando el super administrador aprueba la iglesia; el canal de YouTube se resuelve con YouTube Data API (`YOUTUBE_API_KEY`, solo en el servidor) y los videos se leen del feed público.
 
+**Decidido por Cesar el 2026-11-30 (fase 4):** los tramos del libro del mes se calculan con una tabla de versículos por capítulo en el código (solo números, sin texto bíblico); `crisis_resources` empieza vacía y la llena el super administrador; las respuestas de diario escritas sin conexión esperan en el almacén seguro del sistema.
+
 ## 10. Panel web
 
 **Pastor y líderes**

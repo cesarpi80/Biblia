@@ -46,6 +46,12 @@ pnpm --filter @bibleapp/api worker   # Tareas: renovación bíblica (03:00 UTC),
 - **Push:** la app registra el token del teléfono cuando existe `extra.eas.projectId` en `app.json` (se crea con `eas init`). `EXPO_ACCESS_TOKEN` es opcional.
 - **Super administrador:** el primero se asigna a mano en la base, por ejemplo `update users set role='super_admin' where email='...'`.
 
+### Libro del mes y crisis
+
+- **Libro del mes:** el super administrador lo elige en el panel (`/dashboard/admin/monthly-book`) para el mes en curso o los siguientes. Los tramos se calculan con la tabla de `packages/shared/src/bible/verse-counts.ts`.
+- **Recursos de crisis:** se capturan en `/dashboard/admin/crisis`. Verifica cada número con una fuente oficial; la app no trae ninguno precargado.
+- **Sin conexión:** la app guarda en el dispositivo la serie activa y el tramo vigente cada 6 horas mientras se usa. Para probarlo, abre la app con conexión, activa el modo avión y vuelve a abrirla.
+
 ### API.Bible
 
 La clave vive solo en el `.env` del servidor. Con `API_BIBLE_KEY` puesta, este comando lista las Biblias de tu cuenta que parecen RVR1960 o KJV (gasta 1 llamada, que se cuenta en el tope mensual):

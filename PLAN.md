@@ -58,6 +58,17 @@
 
 - Tramos de 500 versículos o menos, modo sin conexión (30 días), accesibilidad, pantallas de tablet, pantalla de crisis (`crisis_resources`).
 
+**Estado (2026-11-30):** construida.
+
+- **Libro del mes:** el super administrador elige un libro por mes en el panel. El servidor lo divide en tramos de capítulos completos de 500 versículos o menos, con la menor cantidad de tramos y lo más parejos posible, y les reparte los días del mes según sus versículos. La sincronización diaria guarda solo el tramo vigente y borra el anterior antes de cargar el siguiente. Los bloques consecutivos se miden con la tabla de versículos por capítulo, así que un estudio pegado al tramo tampoco pasa de 500. El libro cuenta en el presupuesto mensual de llamadas y en el tope al publicar series.
+- **Sin conexión:** la serie activa y el tramo vigente, con sus pasajes, se guardan en el dispositivo. Cada pasaje vence 30 días después de que el servidor lo obtuvo de API.Bible. Las respuestas de diario escritas sin conexión esperan en el almacén seguro del sistema y se envían al volver la conexión. Las lecturas hechas sin conexión se reportan a FUMS después. Al cerrar sesión o borrar la cuenta se borra todo lo guardado.
+- **Crisis:** los temas sensibles muestran primero el aviso de emergencias, luego la iglesia del usuario y las líneas de ayuda de su país (el de su iglesia o el del teléfono). El super administrador captura las líneas en el panel; la tabla empieza vacía.
+- **Borrado de cuenta:** desde el perfil, con contraseña. El último pastor de una iglesia no puede borrarse sin nombrar a otro, y una solicitud de iglesia pendiente se retira.
+- **Tablet:** Estudios y Mi iglesia muestran la lista a la izquierda y el detalle a la derecha.
+- **Accesibilidad:** los títulos se anuncian como encabezados, los botones conservan su nombre mientras cargan, los objetivos táctiles miden 44 puntos o más y las referencias se leen como "Mateo 6:25-34".
+
+Falta probar en teléfono y tablet reales: el modo sin conexión (modo avión), la pantalla dividida en iPad y los lectores de pantalla (VoiceOver y TalkBack).
+
 ## Fase 5 — Piloto
 
 - Compilaciones EAS para TestFlight y prueba interna de Google Play con 1 a 3 iglesias reales.
@@ -86,13 +97,19 @@
 | Calendario              | "Agregar a mi calendario" abre el diálogo del sistema; no pide permiso de leer el calendario                                   | Asumida por defecto  |
 | Vista previa del editor | Muestra solo referencias; el texto bíblico aparece únicamente en la app                                                        | Asumida por defecto  |
 | Respuestas de diario    | Cifradas en reposo con AES-256-GCM (`DATA_ENCRYPTION_KEY`)                                                                     | Asumida por defecto  |
+| Conteo de versículos    | Tabla de versículos por capítulo en el código (solo números, versificación KJV) para armar los tramos sin gastar llamadas      | Confirmada por Cesar |
+| Líneas de crisis        | La tabla `crisis_resources` empieza vacía; las captura el super administrador después de verificarlas                          | Confirmada por Cesar |
+| Diario sin conexión     | Las respuestas pendientes van al almacén seguro del sistema (Keychain / Keystore) y se borran al enviarse                      | Confirmada por Cesar |
+| Fechas de los tramos    | Los tramos cambian por día UTC; la sincronización de las 03:00 UTC carga el nuevo tramo                                        | Asumida por defecto  |
+| Libro del mes actual    | Cambiar o quitar el libro del mes en curso lanza una sincronización manual en vez de esperar a las 03:00 UTC                   | Asumida por defecto  |
 
 ## Puntos abiertos detectados en `CLAUDE.md`
 
 1. **Presupuesto de llamadas y series de iglesia.** Resuelto con un cupo de 4 series nuevas por iglesia al mes, más el tope global: ninguna publicación pasa si el peor caso mensual superaría 4,500. A escala, el tope global es el límite real: con 5,000 iglesias, el cupo permitiría miles de series, pero el plan Starter solo alcanza para unas 45 series con pasajes distintos. Las condiciones de ministerio con licensing@americanbible.org siguen pendientes.
-2. **Tablas o campos que faltan en la sección 6:** `refresh_tokens`, `crisis_resources` (Fase 4). Ya agregados en la Fase 2: `topics.is_sensitive`, `users.reminder_time` y `users.time_zone`.
+2. **Tablas o campos que faltan en la sección 6:** `refresh_tokens` y `crisis_resources` (agregada en la Fase 4). Ya agregados en la Fase 2: `topics.is_sensitive`, `users.reminder_time` y `users.time_zone`.
 3. **Referencia cruzada:** la sección 3, punto 2, dice "sección 7"; el proceso programado está en la sección 8.
 4. **Atribución del plan Starter:** resuelto en la Fase 2. Toda pantalla de día con pasajes muestra el copyright de la API y el enlace a https://api.bible.
 5. **Alerta al super administrador:** una sincronización omitida por presupuesto queda en la bitácora del panel y en el registro del servidor. El correo ya existe (Fase 3); falta decidir si esta alerta también se envía por correo.
 6. **Correo saliente:** resuelto en la Fase 3 con SMTP genérico.
-7. **Borrado de cuenta (sección 13):** todavía no hay ruta para borrar la cuenta desde el perfil. Las tablas ya borran en cascada respuestas y peticiones del usuario; queda para la Fase 4.
+7. **Borrado de cuenta (sección 13):** resuelto en la Fase 4.
+8. **Política de privacidad y términos (sección 13):** deben enlazarse desde el registro y el perfil, pero aún no existen los documentos (tarea 6 de la sección 17). Falta la dirección donde se publicarán.
