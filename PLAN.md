@@ -93,6 +93,15 @@ Pedida por Cesar el 2026-11-30 para que la gente lea guiada día a día.
 
 - Compilaciones EAS para TestFlight y prueba interna de Google Play con 1 a 3 iglesias reales.
 
+**Estado (2026-11-30):** preparada en el código; falta lo que depende de las cuentas de Cesar (VPS, dominio, Apple, Google, Expo, API.Bible). Guía completa en [`docs/piloto.md`](docs/piloto.md).
+
+- **Servidor:** `deploy/docker-compose.yml` con PostgreSQL, migraciones automáticas, API, worker, panel, Caddy con HTTPS y un respaldo diario (14 días). Se probó completo en local: migraciones, temas iniciales, API y panel detrás de Caddy, el respaldo y el límite de intentos con IPs falsificadas.
+- **Límite por persona:** el API confía en un solo proxy (`TRUST_PROXY=1`) y el panel le reenvía la IP de quien lo usa, así que los límites de intentos cuentan a cada persona y no al panel entero.
+- **App:** `app.config.ts` y `eas.json` (perfiles `production` y `preview`). La compilación falla si la dirección del servidor no es `https://`. Icono, pantalla de inicio e icono de notificaciones provisionales.
+- **Avisos legales y comentarios:** `PRIVACY_URL`, `TERMS_URL` y `FEEDBACK_EMAIL` se leen de `GET /app-info`. Se enlazan en el registro (app y panel) y en el perfil. "Enviar comentarios" abre el correo con la versión de la app y el sistema del teléfono, sin datos de la cuenta.
+- **Super administrador:** `admin:promote` (o `node dist/promote-admin.js` en el servidor) promueve una cuenta ya registrada sin pasar contraseñas por la terminal.
+- **CI:** valida la configuración de Expo y compila las dos imágenes Docker en cada push.
+
 ## Decisiones tomadas al arrancar (fuera de `CLAUDE.md`)
 
 | Tema                    | Decisión                                                                                                                       | Estado               |
@@ -125,6 +134,10 @@ Pedida por Cesar el 2026-11-30 para que la gente lea guiada día a día.
 | Progreso y premios      | Progreso de lectura en el servidor; insignias digitales (mes completo, libro terminado, rachas de 7 y 30 días)                 | Confirmada por Cesar |
 | Resumen                 | Uno por mes, escrito por Cesar con el editor de bloques; sin bloques que guarden respuestas                                    | Asumida por defecto  |
 | Libro del mes actual    | Cambiar o quitar el libro del mes en curso lanza una sincronización manual en vez de esperar a las 03:00 UTC                   | Asumida por defecto  |
+| Servidor del piloto     | Un VPS con Docker Compose y Caddy; las imágenes se compilan en el propio VPS                                                   | Confirmada por Cesar |
+| Nombre provisional      | "Biblia Pinol" en la app, las tiendas y el panel hasta definir el nombre final                                                 | Confirmada por Cesar |
+| Errores en el piloto    | Solo los registros del servidor y "Enviar comentarios"; sin servicios externos de reportes                                     | Confirmada por Cesar |
+| Icono                   | Provisional: libro abierto de trazo en blanco sobre el color de Explorando                                                     | Confirmada por Cesar |
 
 ## Puntos abiertos detectados en `CLAUDE.md`
 
@@ -135,4 +148,4 @@ Pedida por Cesar el 2026-11-30 para que la gente lea guiada día a día.
 5. **Alerta al super administrador:** una sincronización omitida por presupuesto queda en la bitácora del panel y en el registro del servidor. El correo ya existe (Fase 3); falta decidir si esta alerta también se envía por correo.
 6. **Correo saliente:** resuelto en la Fase 3 con SMTP genérico.
 7. **Borrado de cuenta (sección 13):** resuelto en la Fase 4.
-8. **Política de privacidad y términos (sección 13):** deben enlazarse desde el registro y el perfil, pero aún no existen los documentos (tarea 6 de la sección 17). Falta la dirección donde se publicarán.
+8. **Política de privacidad y términos (sección 13):** los enlaces ya existen en el registro y el perfil y se activan con `PRIVACY_URL` y `TERMS_URL`. Faltan los documentos (tarea 6 de la sección 17).

@@ -1,0 +1,12 @@
+# Caddy gets and renews the certificates on its own. It replaces any
+# X-Forwarded-For sent by clients, so the API sees the real client address.
+{$API_DOMAIN} {
+	encode zstd gzip
+	reverse_proxy api:4000
+}
+
+{$PANEL_DOMAIN} {
+	encode zstd gzip
+	header Strict-Transport-Security "max-age=31536000"
+	reverse_proxy web:3000
+}

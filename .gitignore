@@ -16,3 +16,6 @@ next-env.d.ts
 .DS_Store
 Thumbs.db
 apps/web/AGENTS.md
+
+# Production database dumps (deploy/backup.sh)
+deploy/backups/

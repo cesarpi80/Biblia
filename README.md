@@ -43,8 +43,9 @@ pnpm --filter @bibleapp/api worker   # Tareas: renovación bíblica (03:00 UTC),
 - **Correo:** con `SMTP_HOST` (y `SMTP_PORT`, `SMTP_USER`, `SMTP_PASS`, `SMTP_FROM`) se envía por SMTP; sin él, el correo de aprobación se escribe en el registro del API. `WEB_URL` es el enlace del panel que va en el correo.
 - **YouTube:** `YOUTUBE_API_KEY` solo se usa al conectar un canal (1 unidad de cuota). Los videos se leen del feed público, que no gasta cuota.
 - **Imágenes:** `S3_ENDPOINT`, `S3_REGION`, `S3_BUCKET`, `S3_ACCESS_KEY`, `S3_SECRET_KEY`. El navegador sube el archivo directo al almacenamiento con una URL firmada, así que el bucket necesita CORS que permita `PUT` desde el dominio del panel. Sin estas variables, la carga de imágenes responde "no configurada".
-- **Push:** la app registra el token del teléfono cuando existe `extra.eas.projectId` en `app.json` (se crea con `eas init`). `EXPO_ACCESS_TOKEN` es opcional.
-- **Super administrador:** el primero se asigna a mano en la base, por ejemplo `update users set role='super_admin' where email='...'`.
+- **Push:** la app registra el token del teléfono cuando `EAS_PROJECT_ID` de `apps/mobile/app.config.ts` tiene el id que da `eas init`. `EXPO_ACCESS_TOKEN` es opcional.
+- **Super administrador:** regístrate en la app o el panel y luego ejecuta `pnpm --filter @bibleapp/api admin:promote tu@correo.com`. La cuenta no debe pertenecer a ninguna iglesia.
+- **Avisos legales y comentarios:** `PRIVACY_URL` y `TERMS_URL` se enlazan en el registro (app y panel) y en el perfil; `FEEDBACK_EMAIL` activa "Enviar comentarios" en el perfil.
 
 ### Libro del mes y crisis
 
@@ -70,6 +71,10 @@ EXPO_PUBLIC_API_URL=http://192.168.x.x:4000
 ```
 
 En el emulador de Android usa `http://10.0.2.2:4000`.
+
+## Piloto
+
+El servidor de producción es `deploy/docker-compose.yml`: PostgreSQL, migraciones, API, worker, panel, Caddy (HTTPS automático) y un respaldo diario. La app se compila con EAS (`apps/mobile/eas.json`). Los pasos completos, incluido el borrador de privacidad para las tiendas, están en [`docs/piloto.md`](docs/piloto.md).
 
 ## Verificaciones
 

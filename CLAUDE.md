@@ -223,6 +223,8 @@ Con renovación cada 28 días, un pasaje puede pedirse dos veces en un mismo mes
 
 **Decidido por Cesar el 2026-11-30 (fase 4b):** el libro del mes se lee en lecturas diarias de capítulos completos (sin partir capítulos); un mes puede tener varios libros seguidos; el tiempo de lectura usa 180 palabras por minuto; el progreso se guarda en el servidor y da insignias; Cesar escribe un resumen de unos 5 minutos al final de cada mes.
 
+**Decidido por Cesar el 2026-11-30 (fase 5):** el piloto corre en un VPS con Docker (`deploy/`); la app usa el nombre provisional "Biblia Pinol" y un icono provisional; durante el piloto no hay servicios externos de reportes de errores, solo los registros del servidor y el botón "Enviar comentarios".
+
 ## 10. Panel web
 
 **Pastor y líderes**

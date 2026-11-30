@@ -1,0 +1,19 @@
+# Images are built from the repository root (deploy/docker-compose.yml).
+**/node_modules
+**/dist
+**/.next
+**/.expo
+**/coverage
+**/*.tsbuildinfo
+.git
+.github
+.env
+.env.*
+!.env.example
+deploy
+docker
+apps/api/src/generated
+apps/api/test
+# The mobile app is never built here; pnpm only needs its manifest.
+apps/mobile/*
+!apps/mobile/package.json
