@@ -1,8 +1,10 @@
-import { adminMonthlyBooksResponseSchema, BOOK_CODES } from '@bibleapp/shared';
+import { adminMonthlyBooksResponseSchema } from '@bibleapp/shared';
 import Link from 'next/link';
 import { notFound, redirect } from 'next/navigation';
+import { BookPlanForm } from '@/components/panel/BookPlanForm';
 import { Notice } from '@/components/panel/Notice';
 import styles from '@/components/panel/panel.module.css';
+import { formatDuration } from '@/lib/duration';
 import { getLocale, getT } from '@/lib/i18n';
 import { apiGet, readNotice } from '@/lib/panel';
 import { getCurrentUser } from '@/lib/session';
@@ -34,6 +36,7 @@ export default async function MonthlyBookPage({
   const number = new Intl.NumberFormat(locale);
   const formatDay = (iso: string, offsetDays = 0) =>
     day.format(new Date(Date.parse(`${iso}T00:00:00Z`) + offsetDays * DAY_MS));
+  const bookName = (code: string) => t(`books.${code}`);
 
   return (
     <main className={`${styles.main} ${styles.centered}`}>
@@ -56,35 +59,7 @@ export default async function MonthlyBookPage({
               })}
             </p>
             <form action={setMonthlyBookAction} className={styles.form}>
-              <label className={styles.field}>
-                <span>{t('monthlyBook.month')}</span>
-                <input
-                  type="month"
-                  name="month"
-                  required
-                  min={list.data.currentMonth}
-                  defaultValue={list.data.currentMonth}
-                  className={styles.input}
-                />
-              </label>
-              <label className={styles.field}>
-                <span>{t('monthlyBook.book')}</span>
-                <select name="bookCode" required defaultValue="">
-                  <option value="" disabled>
-                    —
-                  </option>
-                  {BOOK_CODES.map((code) => (
-                    <option key={code} value={code}>
-                      {t(`books.${code}`)}
-                    </option>
-                  ))}
-                </select>
-              </label>
-              <div className={styles.actions}>
-                <button type="submit" className={styles.primary}>
-                  {t('monthlyBook.choose')}
-                </button>
-              </div>
+              <BookPlanForm currentMonth={list.data.currentMonth} />
             </form>
           </section>
 
@@ -92,52 +67,111 @@ export default async function MonthlyBookPage({
             <p className={styles.muted}>{t('monthlyBook.none')}</p>
           ) : (
             <ul className={styles.list}>
-              {list.data.items.map((book) => (
-                <li key={book.month} className={styles.item}>
-                  <h3>
-                    {monthName.format(new Date(`${book.month}-01T00:00:00Z`))} ·{' '}
-                    {t(`books.${book.bookCode}`)}
-                  </h3>
-                  <div className={styles.meta}>
-                    <span>{t('monthlyBook.estimatedCalls', { count: book.estimatedCalls })}</span>
-                  </div>
-                  <table className={styles.table}>
-                    <thead>
-                      <tr>
-                        <th scope="col">{t('monthlyBook.colSegment')}</th>
-                        <th scope="col">{t('monthlyBook.colChapters')}</th>
-                        <th scope="col">{t('monthlyBook.colDates')}</th>
-                      </tr>
-                    </thead>
-                    <tbody>
-                      {book.segments.map((segment) => (
-                        <tr key={segment.segmentNumber}>
-                          <td>{t('monthlyBook.segment', { number: segment.segmentNumber })}</td>
-                          <td>
-                            {t('monthlyBook.chapters', {
-                              from: segment.fromChapter,
-                              to: segment.toChapter,
-                            })}{' '}
-                            · {t('monthlyBook.verses', { count: segment.verseCount })}
-                          </td>
-                          <td>
-                            {t('monthlyBook.dates', {
-                              from: formatDay(segment.activeFrom),
-                              to: formatDay(segment.activeTo, -1),
-                            })}
-                          </td>
+              {list.data.items.map((plan) => {
+                const readingDays = plan.days.filter((item) => item.chapters.length > 0);
+                return (
+                  <li key={plan.month} className={styles.item}>
+                    <h3>
+                      {monthName.format(new Date(`${plan.month}-01T00:00:00Z`))} ·{' '}
+                      {plan.books.map(bookName).join(', ')}
+                    </h3>
+                    <div className={styles.meta}>
+                      <span>{t('monthlyBook.readingDays', { count: readingDays.length })}</span>
+                      <span>{t('monthlyBook.perDay', { minutes: plan.averageDailyMinutes })}</span>
+                      <span>
+                        {t('monthlyBook.total', { time: formatDuration(plan.totalMinutes, t) })}
+                      </span>
+                      <span>{t('monthlyBook.estimatedCalls', { count: plan.estimatedCalls })}</span>
+                      <span className={styles.badge}>
+                        {t(`monthlyBook.summaryStatus_${plan.summaryStatus}`)}
+                      </span>
+                    </div>
+                    {plan.bookTotals.length > 1 ? (
+                      <p className={styles.hint}>
+                        {plan.bookTotals
+                          .map(
+                            (total) =>
+                              `${bookName(total.bookCode)}: ${formatDuration(total.minutes, t)}`,
+                          )
+                          .join(' · ')}
+                      </p>
+                    ) : null}
+
+                    <table className={styles.table}>
+                      <thead>
+                        <tr>
+                          <th scope="col">{t('monthlyBook.colSegment')}</th>
+                          <th scope="col">{t('monthlyBook.colDates')}</th>
                         </tr>
-                      ))}
-                    </tbody>
-                  </table>
-                  <form action={removeMonthlyBookAction} className={styles.actions}>
-                    <input type="hidden" name="month" value={book.month} />
-                    <button type="submit" className={styles.danger}>
-                      {t('common.remove')}
-                    </button>
-                  </form>
-                </li>
-              ))}
+                      </thead>
+                      <tbody>
+                        {plan.segments.map((segment) => (
+                          <tr key={segment.segmentNumber}>
+                            <td>
+                              {t('monthlyBook.segment', { number: segment.segmentNumber })} ·{' '}
+                              {t('monthlyBook.verses', { count: segment.verseCount })}
+                            </td>
+                            <td>
+                              {t('monthlyBook.dates', {
+                                from: formatDay(segment.activeFrom),
+                                to: formatDay(segment.activeTo, -1),
+                              })}
+                            </td>
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+
+                    <details className={styles.details}>
+                      <summary>{t('monthlyBook.showDays')}</summary>
+                      <table className={styles.table}>
+                        <thead>
+                          <tr>
+                            <th scope="col">{t('monthlyBook.colDay')}</th>
+                            <th scope="col">{t('monthlyBook.colReading')}</th>
+                            <th scope="col">{t('monthlyBook.colMinutes')}</th>
+                          </tr>
+                        </thead>
+                        <tbody>
+                          {plan.days.map((item) => (
+                            <tr key={item.dayNumber}>
+                              <td>{formatDay(item.date)}</td>
+                              <td>
+                                {item.chapters.length === 0
+                                  ? t('monthlyBook.catchUp')
+                                  : item.chapters
+                                      .map((chapter) =>
+                                        t('monthlyBook.reference', {
+                                          book: bookName(chapter.bookCode),
+                                          chapter: chapter.chapter,
+                                        }),
+                                      )
+                                      .join(', ')}
+                              </td>
+                              <td>{item.minutes > 0 ? item.minutes : '—'}</td>
+                            </tr>
+                          ))}
+                        </tbody>
+                      </table>
+                    </details>
+
+                    <div className={styles.actions}>
+                      <Link
+                        href={`/dashboard/admin/monthly-book/${plan.month}/summary`}
+                        className={styles.secondary}
+                      >
+                        {t('monthlyBook.editSummary')}
+                      </Link>
+                      <form action={removeMonthlyBookAction}>
+                        <input type="hidden" name="month" value={plan.month} />
+                        <button type="submit" className={styles.danger}>
+                          {t('common.remove')}
+                        </button>
+                      </form>
+                    </div>
+                  </li>
+                );
+              })}
             </ul>
           )}
         </>

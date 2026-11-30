@@ -670,7 +670,8 @@
     "badges": "Insignias",
     "noBadges": "Todavía no tienes insignias. Empieza con la lectura de hoy.",
     "newBadge": "Nueva insignia: {{name}}",
-    "allDays": "Todas las lecturas"
+    "allDays": "Todas las lecturas",
+    "segmentsCount": "{{count}} tramos de caché"
   },
   "crisis": {
     "adminTitle": "Recursos de crisis",

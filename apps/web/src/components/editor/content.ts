@@ -68,28 +68,31 @@ export function newBlock(type: BlockType, passageCount: number): EditorBlock {
 }
 
 /** What gets validated and saved: blank option lines and blank optional intros are dropped. */
-export function normalizeDocument(doc: SeriesDocument): SeriesDocument {
-  const clean = (content: unknown): unknown => {
-    if (content === null) return null;
-    const record = { ...asRecord(content) };
-    if (Array.isArray(record.options)) {
-      record.options = record.options.filter(
-        (item): item is string => typeof item === 'string' && item.trim() !== '',
-      );
-    }
-    if (record.intro === '') delete record.intro;
-    return record;
+function cleanContent(content: unknown): unknown {
+  if (content === null) return null;
+  const record = { ...asRecord(content) };
+  if (Array.isArray(record.options)) {
+    record.options = record.options.filter(
+      (item): item is string => typeof item === 'string' && item.trim() !== '',
+    );
+  }
+  if (record.intro === '') delete record.intro;
+  return record;
+}
+
+/** Trims references and drops empty optional fields, as the validator expects. */
+export function normalizeBlock(block: EditorBlock): EditorBlock {
+  return {
+    ...block,
+    passages: block.passages.map((reference) => reference.trim()),
+    content: { es: cleanContent(block.content.es), en: cleanContent(block.content.en) },
   };
+}
+
+export function normalizeDocument(doc: SeriesDocument): SeriesDocument {
   return {
     ...doc,
-    days: doc.days.map((day) => ({
-      ...day,
-      blocks: day.blocks.map((block) => ({
-        ...block,
-        passages: block.passages.map((reference) => reference.trim()),
-        content: { es: clean(block.content.es), en: clean(block.content.en) },
-      })),
-    })),
+    days: doc.days.map((day) => ({ ...day, blocks: day.blocks.map(normalizeBlock) })),
   };
 }
 

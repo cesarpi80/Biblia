@@ -82,6 +82,13 @@ Pedida por Cesar el 2026-11-30 para que la gente lea guiada día a día.
 
 **Listo cuando:** las pruebas demuestran que ningún día parte un capítulo, que cada capítulo de los libros del mes se lee exactamente una vez, que ningún tramo pasa de 500 versículos y que las insignias se otorgan una sola vez.
 
+**Estado (2026-11-30):** construida. Las pruebas recorren los 66 libros y confirman que cada capítulo se lee una sola vez y en orden, sin partir ninguno, y que ningún tramo pasa de 500 versículos. Las insignias se otorgan una sola vez aunque se desmarque y se vuelva a marcar. Se probó en vivo: plan de cuatro libros cortos, rechazo de un mes demasiado largo, marcar lecturas, insignias, resumen publicado y las páginas del panel.
+
+- Cambiar los libros de un mes borra el progreso de ese mes (los números de día cambian) y regresa a borrador un resumen cuyos pasajes ya no son de esos libros. Volver a guardar los mismos libros no borra nada.
+- Los planes que existían antes de esta fase se borraron con la migración; hay que elegir los libros de nuevo.
+- Los tiempos usan el conteo real de palabras de cada versión en cuanto el servidor descarga el capítulo; solo se guarda el número.
+- Marcar una lectura necesita conexión; leer sin conexión sí funciona.
+
 ## Fase 5 — Piloto
 
 - Compilaciones EAS para TestFlight y prueba interna de Google Play con 1 a 3 iglesias reales.

@@ -670,7 +670,8 @@
     "badges": "Badges",
     "noBadges": "You have no badges yet. Start with today's reading.",
     "newBadge": "New badge: {{name}}",
-    "allDays": "All readings"
+    "allDays": "All readings",
+    "segmentsCount": "{{count}} cache segments"
   },
   "crisis": {
     "adminTitle": "Crisis resources",

@@ -1,5 +1,6 @@
 import {
   monthlyBookResponseSchema,
+  monthlySummaryResponseSchema,
   myStudiesResponseSchema,
   seriesDetailResponseSchema,
 } from '@bibleapp/shared';
@@ -15,6 +16,7 @@ const PREFETCH_EVERY_MS = 6 * 60 * 60 * 1000;
 
 export const MY_STUDIES_PATH = '/me/studies';
 export const MONTHLY_BOOK_PATH = '/bible/monthly-book';
+export const SUMMARY_PATH = '/bible/monthly-book/summary';
 export const seriesPath = (id: string) => `/studies/series/${encodeURIComponent(id)}`;
 
 let lastPrefetch = 0;
@@ -58,8 +60,21 @@ export function useOfflineSync(): void {
         const monthly = await api(MONTHLY_BOOK_PATH, { schema: monthlyBookResponseSchema });
         if (monthly.ok) {
           await saveOffline(user.id, MONTHLY_BOOK_PATH, monthly.data);
-          const refs = monthly.data.book?.openChapters.map((item) => item.reference) ?? [];
+          // The whole cached segment, so the coming days can be read offline too.
+          const book = monthly.data.book;
+          const refs =
+            book?.days
+              .filter((day) => day.segmentNumber === book.currentSegment)
+              .flatMap((day) => day.chapters.map((item) => item.reference)) ?? [];
           await prefetchPassages(api, user.id, refs, VERSION_FOR_LOCALE[user.locale]);
+          if (book?.summary.available) {
+            const summary = await api(SUMMARY_PATH, { schema: monthlySummaryResponseSchema });
+            if (summary.ok) {
+              await saveOffline(user.id, SUMMARY_PATH, summary.data);
+              const keys = summary.data.blocks.flatMap((block) => block.passages);
+              await prefetchPassages(api, user.id, keys, VERSION_FOR_LOCALE[user.locale]);
+            }
+          }
         }
         lastPrefetch = Date.now();
       } finally {

@@ -1,4 +1,10 @@
-import { type MonthlyBookResponse, monthlyBookResponseSchema, segmentOn } from '@bibleapp/shared';
+import {
+  type MonthlyBookResponse,
+  monthlyBookResponseSchema,
+  type MonthlyReadingDay,
+  segmentOn,
+} from '@bibleapp/shared';
+import type { TFunction } from 'i18next';
 import { MONTHLY_BOOK_PATH } from './offline-sync';
 import { useApiData } from './use-api-data';
 
@@ -18,14 +24,42 @@ export const localDay = (date: Date = new Date()): string => isoDay(date, false)
 export const planDate = (iso: string): Date => new Date(`${iso}T12:00:00`);
 
 /**
- * Whether a chapter can be opened: it belongs to the segment the server has
- * cached, and that segment is still in force (segments change on UTC days).
- * A copy saved on the device never opens a chapter of a segment that ended.
+ * Whether a day can be read: it has chapters, it is not in the future, and it
+ * belongs to the segment the server has cached, which is still in force
+ * (segments change on UTC days). A copy saved on the device never opens a day
+ * of a segment that ended.
  */
-export function canOpenChapter(book: MonthlyBookData, chapter: number, now = new Date()): boolean {
+export function canOpenDay(
+  book: MonthlyBookData,
+  day: MonthlyReadingDay,
+  now = new Date(),
+): boolean {
   const segment = segmentOn(book.segments, isoDay(now, true));
-  if (!segment || segment.segmentNumber !== book.currentSegment) return false;
-  return book.openChapters.some((item) => item.chapter === chapter);
+  return (
+    day.chapters.length > 0 &&
+    segment !== undefined &&
+    segment.segmentNumber === book.currentSegment &&
+    day.segmentNumber === segment.segmentNumber &&
+    day.date <= localDay(now)
+  );
+}
+
+/** "Juan 3, 4" or "1 Juan 5, 2 Juan 1" in reading order. */
+export function readingLabel(day: MonthlyReadingDay, t: TFunction): string {
+  const groups: { bookCode: string; chapters: number[] }[] = [];
+  for (const item of day.chapters) {
+    const last = groups.at(-1);
+    if (last?.bookCode === item.bookCode) last.chapters.push(item.chapter);
+    else groups.push({ bookCode: item.bookCode, chapters: [item.chapter] });
+  }
+  return groups
+    .map((group) => `${t(`books.${group.bookCode}`)} ${group.chapters.join(', ')}`)
+    .join(' · ');
+}
+
+/** Minutes as "≈ 6 min de lectura". */
+export function readingTime(minutes: number, t: TFunction): string {
+  return t('monthlyBook.readingTime', { minutes: Math.max(1, minutes) });
 }
 
 export function useMonthlyBook() {

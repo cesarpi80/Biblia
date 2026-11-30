@@ -48,7 +48,8 @@ pnpm --filter @bibleapp/api worker   # Tareas: renovación bíblica (03:00 UTC),
 
 ### Libro del mes y crisis
 
-- **Libro del mes:** el super administrador lo elige en el panel (`/dashboard/admin/monthly-book`) para el mes en curso o los siguientes. Los tramos se calculan con la tabla de `packages/shared/src/bible/verse-counts.ts`.
+- **Libro del mes:** el super administrador elige uno o varios libros por mes en el panel (`/dashboard/admin/monthly-book`). La vista previa muestra los días con lectura y los minutos al día antes de guardar. Las lecturas diarias y los tramos se calculan con la tabla de `packages/shared/src/bible/verse-counts.ts`.
+- **Resumen del mes:** se escribe en `/dashboard/admin/monthly-book/AAAA-MM/summary` con los bloques del editor de estudios. La app lo abre el último día de lectura o cuando la persona termina todas sus lecturas.
 - **Recursos de crisis:** se capturan en `/dashboard/admin/crisis`. Verifica cada número con una fuente oficial; la app no trae ninguno precargado.
 - **Sin conexión:** la app guarda en el dispositivo la serie activa y el tramo vigente cada 6 horas mientras se usa. Para probarlo, abre la app con conexión, activa el modo avión y vuelve a abrirla.
 

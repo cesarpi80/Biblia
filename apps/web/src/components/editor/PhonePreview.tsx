@@ -25,12 +25,17 @@ export function PhonePreview({
   daysCount,
   track,
   locale,
+  kicker,
+  showComplete = true,
 }: {
   day: EditorDay | undefined;
   dayNumber: number;
   daysCount: number;
   track: Track;
   locale: Locale;
+  /** Replaces "Day N of M", e.g. for the month summary. */
+  kicker?: string;
+  showComplete?: boolean;
 }) {
   const { t } = useTranslation();
   const [revealed, setRevealed] = useState<Set<number>>(new Set());
@@ -42,7 +47,7 @@ export function PhonePreview({
     <div className={styles.phone} data-track={track}>
       <div className={styles.phoneScreen}>
         <p className={styles.previewProgress}>
-          {tt('studies.dayOf', { day: dayNumber, total: daysCount })}
+          {kicker ?? tt('studies.dayOf', { day: dayNumber, total: daysCount })}
         </p>
         <h3 className={styles.previewTitle}>{day.title[locale] || '—'}</h3>
         <p className={styles.previewMuted}>{tt('common.minutes', { count: day.minutes })}</p>
@@ -151,7 +156,9 @@ export function PhonePreview({
               );
           }
         })}
-        <span className={styles.previewButton}>{tt('studies.completeDay')}</span>
+        {showComplete ? (
+          <span className={styles.previewButton}>{tt('studies.completeDay')}</span>
+        ) : null}
       </div>
     </div>
   );
