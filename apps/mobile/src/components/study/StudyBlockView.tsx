@@ -3,6 +3,7 @@ import {
   blockContentSchemas,
   type BlockType,
   type PassageReadItem,
+  referenceLabel,
   scripturePlainText,
   type StudyBlock,
 } from '@bibleapp/shared';
@@ -186,7 +187,7 @@ function Memory({
       {practice && words.length > 0 ? (
         <View style={styles.memoryCard}>
           <AppText variant="label" style={{ color: accent.main }}>
-            {reference}
+            {referenceLabel(reference, (code) => t(`books.${code}`))}
           </AppText>
           <AppText style={styles.memoryText}>
             {words

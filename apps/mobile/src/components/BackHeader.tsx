@@ -4,9 +4,12 @@ import { ChevronLeft } from 'lucide-react-native';
 import { Pressable, StyleSheet, View } from 'react-native';
 import { useTranslation } from 'react-i18next';
 import { AppText } from './AppText';
+import { useEmbedded } from './SplitView';
 
 export function BackHeader({ title, onBack }: { title?: string; onBack?: () => void }) {
   const { t } = useTranslation();
+  // A tablet detail pane has nowhere to go back to.
+  if (useEmbedded()) return null;
   return (
     <View style={styles.row}>
       <Pressable

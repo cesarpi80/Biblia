@@ -5,9 +5,10 @@ import {
   TRACKS,
   type UpdateMeInput,
 } from '@bibleapp/shared';
-import { spacing } from '@bibleapp/ui-tokens';
+import { colors, sizes, spacing } from '@bibleapp/ui-tokens';
+import { router } from 'expo-router';
 import { useState } from 'react';
-import { View } from 'react-native';
+import { Pressable, View } from 'react-native';
 import { useTranslation } from 'react-i18next';
 import { AppText } from '@/components/AppText';
 import { Button } from '@/components/Button';
@@ -19,6 +20,7 @@ import type { ClientError } from '@/lib/api';
 import { useAuth, useCurrentUser } from '@/lib/auth';
 import { scheduleDailyReminder } from '@/lib/reminders';
 import { trackColors } from '@/lib/theme';
+import { MY_STUDIES_PATH } from '@/lib/offline-sync';
 import { useApiData } from '@/lib/use-api-data';
 
 const REMINDER_TIMES = ['06:00', '07:00', '08:00', '12:00', '18:00', '20:00', '21:00'] as const;
@@ -27,7 +29,7 @@ export default function ProfileScreen() {
   const { t } = useTranslation();
   const { signOut, api, updateUser } = useAuth();
   const user = useCurrentUser();
-  const mine = useApiData('/me/studies', myStudiesResponseSchema);
+  const mine = useApiData(MY_STUDIES_PATH, myStudiesResponseSchema, { offline: true });
   const [signingOut, setSigningOut] = useState(false);
   const [error, setError] = useState<ClientError | null>(null);
   const [reminderDenied, setReminderDenied] = useState(false);
@@ -132,6 +134,15 @@ export default function ProfileScreen() {
         onPress={() => void handleSignOut()}
         loading={signingOut}
       />
+      <Pressable
+        accessibilityRole="button"
+        onPress={() => router.push('/delete-account')}
+        style={{ minHeight: sizes.minTouchTarget, justifyContent: 'center', alignSelf: 'center' }}
+      >
+        <AppText variant="label" style={{ color: colors.danger }}>
+          {t('profile.deleteAccount')}
+        </AppText>
+      </Pressable>
     </Screen>
   );
 }

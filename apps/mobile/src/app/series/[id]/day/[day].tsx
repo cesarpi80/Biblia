@@ -5,11 +5,12 @@ import {
 } from '@bibleapp/shared';
 import { spacing } from '@bibleapp/ui-tokens';
 import { router, useLocalSearchParams } from 'expo-router';
-import { useCallback, useState } from 'react';
+import { useCallback, useEffect, useState } from 'react';
 import { View } from 'react-native';
 import { useTranslation } from 'react-i18next';
 import { AppText } from '@/components/AppText';
 import { BackHeader } from '@/components/BackHeader';
+import { OfflineNotice } from '@/components/OfflineNotice';
 import { Button } from '@/components/Button';
 import { LoadState } from '@/components/LoadState';
 import { ProgressBar } from '@/components/ProgressBar';
@@ -17,7 +18,9 @@ import { Screen } from '@/components/Screen';
 import { BibleNotice } from '@/components/study/BibleNotice';
 import { StudyBlockView } from '@/components/study/StudyBlockView';
 import type { ClientError } from '@/lib/api';
-import { useAuth } from '@/lib/auth';
+import { useAuth, useCurrentUser } from '@/lib/auth';
+import { seriesPath } from '@/lib/offline-sync';
+import { pendingAnswer, queueAnswer } from '@/lib/pending';
 import { usePassages, VERSION_FOR_LOCALE } from '@/lib/scripture';
 import { trackColors } from '@/lib/theme';
 import { useApiData } from '@/lib/use-api-data';
@@ -25,18 +28,35 @@ import { useApiData } from '@/lib/use-api-data';
 export default function DayScreen() {
   const { t } = useTranslation();
   const { api } = useAuth();
+  const user = useCurrentUser();
   const params = useLocalSearchParams<{ id: string; day: string }>();
   const dayNumber = Number.parseInt(params.day, 10);
-  const detail = useApiData(
-    `/studies/series/${encodeURIComponent(params.id)}`,
-    seriesDetailResponseSchema,
-  );
+  const detail = useApiData(seriesPath(params.id), seriesDetailResponseSchema, { offline: true });
   const series = detail.data?.series;
   const day = series?.days.find((item) => item.dayNumber === dayNumber);
   const references = day?.blocks.flatMap((block) => block.passages) ?? [];
   const passages = usePassages(references, series?.language ?? 'es');
   const [completing, setCompleting] = useState(false);
   const [error, setError] = useState<ClientError | null>(null);
+  const [queued, setQueued] = useState(false);
+  // Answers written offline that have not reached the server yet.
+  const [waiting, setWaiting] = useState<ReadonlyMap<string, BlockAnswer>>(new Map());
+  const blockIds = day?.blocks.map((block) => block.id).join(',') ?? '';
+
+  useEffect(() => {
+    let cancelled = false;
+    void (async () => {
+      const found = new Map<string, BlockAnswer>();
+      for (const blockId of blockIds ? blockIds.split(',') : []) {
+        const answer = await pendingAnswer(user.id, blockId);
+        if (answer) found.set(blockId, answer);
+      }
+      if (!cancelled) setWaiting(found);
+    })();
+    return () => {
+      cancelled = true;
+    };
+  }, [blockIds, user.id]);
 
   const saveAnswer = useCallback(
     async (blockId: string, answer: BlockAnswer) => {
@@ -44,10 +64,16 @@ export default function DayScreen() {
         method: 'PUT',
         body: { answer },
       });
+      if (!result.ok && result.error.code === 'errors.network') {
+        // Kept in the device's secure storage and sent when the connection is back.
+        await queueAnswer(user.id, blockId, answer);
+        setQueued(true);
+        return true;
+      }
       if (!result.ok) setError(result.error);
       return result.ok;
     },
-    [api],
+    [api, user.id],
   );
 
   if (!series || !day) {
@@ -109,6 +135,7 @@ export default function DayScreen() {
         total={series.daysCount}
         color={accent.main}
       />
+      {detail.fromDevice || passages.fromDevice ? <OfflineNotice /> : null}
       <AppText variant="title">{day.title}</AppText>
       <AppText variant="secondary">{t('common.minutes', { count: day.minutes })}</AppText>
       {isAhead ? <AppText variant="secondary">{t('studies.nextDayTomorrow')}</AppText> : null}
@@ -116,8 +143,8 @@ export default function DayScreen() {
       <View style={{ gap: spacing(6) }}>
         {day.blocks.map((block) => (
           <StudyBlockView
-            key={block.id}
-            block={block}
+            key={waiting.has(block.id) ? `${block.id}:waiting` : block.id}
+            block={{ ...block, answer: waiting.get(block.id) ?? block.answer }}
             accent={accent}
             version={version}
             passages={passages.items}
@@ -126,6 +153,11 @@ export default function DayScreen() {
         ))}
       </View>
 
+      {queued ? (
+        <AppText variant="secondary" accessibilityLiveRegion="polite">
+          {t('offline.journalQueued')}
+        </AppText>
+      ) : null}
       {error ? (
         <AppText variant="error" accessibilityRole="alert">
           {t(error.code)}

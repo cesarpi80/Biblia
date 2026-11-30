@@ -1,4 +1,4 @@
-import { type PassageReadItem, scriptureParagraphs } from '@bibleapp/shared';
+import { type PassageReadItem, referenceLabel, scriptureParagraphs } from '@bibleapp/shared';
 import { colors, fontSizes, radii, spacing } from '@bibleapp/ui-tokens';
 import { StyleSheet, Text, View } from 'react-native';
 import { useTranslation } from 'react-i18next';
@@ -26,7 +26,8 @@ export function ScriptureCard({
   return (
     <View style={[styles.card, { borderLeftColor: accent }]}>
       <AppText variant="label" style={{ color: accent }}>
-        {reference} · {t('studies.version', { version })}
+        {referenceLabel(reference, (code) => t(`books.${code}`))} ·{' '}
+        {t('studies.version', { version })}
       </AppText>
       {paragraphs.length > 0 ? (
         paragraphs.map((paragraph, index) => (

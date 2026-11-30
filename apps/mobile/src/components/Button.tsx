@@ -7,20 +7,30 @@ interface ButtonProps {
   onPress: () => void;
   variant?: 'primary' | 'secondary';
   loading?: boolean;
+  disabled?: boolean;
 }
 
-export function Button({ label, onPress, variant = 'primary', loading = false }: ButtonProps) {
+export function Button({
+  label,
+  onPress,
+  variant = 'primary',
+  loading = false,
+  disabled = false,
+}: ButtonProps) {
   const primary = variant === 'primary';
   return (
     <Pressable
       accessibilityRole="button"
-      accessibilityState={{ disabled: loading, busy: loading }}
-      disabled={loading}
+      // The spinner replaces the text while loading; screen readers keep the label.
+      accessibilityLabel={label}
+      accessibilityState={{ disabled: loading || disabled, busy: loading }}
+      disabled={loading || disabled}
       onPress={onPress}
       style={({ pressed }) => [
         styles.base,
         primary ? styles.primary : styles.secondary,
         pressed && (primary ? styles.primaryPressed : styles.secondaryPressed),
+        disabled && styles.disabled,
       ]}
     >
       {loading ? (
@@ -50,6 +60,7 @@ const styles = StyleSheet.create({
     borderColor: colors.community.main,
   },
   secondaryPressed: { backgroundColor: colors.community.soft },
+  disabled: { opacity: 0.5 },
   label: { fontFamily: interFonts.semibold, fontSize: fontSizes.md },
   primaryLabel: { color: colors.onAccent },
   secondaryLabel: { color: colors.community.dark },

@@ -6,6 +6,7 @@ import { useEffect } from 'react';
 import { BookOpen, Church, Sun, User } from 'lucide-react-native';
 import { useTranslation } from 'react-i18next';
 import { useAuth, useCurrentUser } from '@/lib/auth';
+import { useOfflineSync } from '@/lib/offline-sync';
 import { registerForPush } from '@/lib/push';
 import { scheduleDailyReminder } from '@/lib/reminders';
 import { interFonts, useLayoutSize } from '@/lib/theme';
@@ -44,6 +45,7 @@ export default function TabsLayout() {
   const { t } = useTranslation();
   const isTablet = useLayoutSize() !== 'phone';
   useDeviceSync();
+  useOfflineSync();
 
   return (
     <Tabs

@@ -20,9 +20,23 @@ import { AnnouncementCard } from '@/components/church/AnnouncementCard';
 import { ListRow } from '@/components/church/ListRow';
 import { LoadState } from '@/components/LoadState';
 import { Screen } from '@/components/Screen';
+import { SplitView } from '@/components/SplitView';
 import { TextField } from '@/components/TextField';
 import { useChurchMembership, useMyChurch } from '@/lib/church';
+import { useLayoutSize } from '@/lib/theme';
 import { useApiData } from '@/lib/use-api-data';
+import AnnouncementsScreen from '../church/announcements';
+import EventsScreen from '../church/events';
+import PrayersScreen from '../church/prayers';
+import SermonsScreen from '../church/sermons';
+
+const SECTIONS = {
+  announcements: AnnouncementsScreen,
+  sermons: SermonsScreen,
+  prayers: PrayersScreen,
+  events: EventsScreen,
+} as const;
+type Section = keyof typeof SECTIONS;
 
 function JoinChurch({ onJoined }: { onJoined: () => void }) {
   const { t } = useTranslation();
@@ -64,8 +78,21 @@ function JoinChurch({ onJoined }: { onJoined: () => void }) {
   );
 }
 
-function ChurchHome({ church, onLeft }: { church: MyChurch; onLeft: () => void }) {
+function ChurchHome({
+  church,
+  onLeft,
+  selected,
+  onSelect,
+}: {
+  church: MyChurch;
+  onLeft: () => void;
+  /** Tablet: the section open in the detail pane; phones navigate instead. */
+  selected?: Section;
+  onSelect?: (section: Section) => void;
+}) {
   const { t } = useTranslation();
+  const open = (section: Section) =>
+    onSelect ? onSelect(section) : router.push(`/church/${section}`);
   const { leave, error } = useChurchMembership();
   const announcements = useApiData('/church/announcements', announcementsResponseSchema);
   const latest = announcements.data?.announcements[0];
@@ -102,7 +129,7 @@ function ChurchHome({ church, onLeft }: { church: MyChurch; onLeft: () => void }
         </View>
       </View>
 
-      {latest ? (
+      {latest && !onSelect ? (
         <View style={styles.section}>
           <AppText variant="label">{t('church.latestAnnouncement')}</AppText>
           <AnnouncementCard item={latest} compact />
@@ -113,22 +140,26 @@ function ChurchHome({ church, onLeft }: { church: MyChurch; onLeft: () => void }
         <ListRow
           icon={Megaphone}
           label={t('church.announcements')}
-          onPress={() => router.push('/church/announcements')}
+          selected={selected === undefined ? undefined : selected === 'announcements'}
+          onPress={() => open('announcements')}
         />
         <ListRow
           icon={Video}
           label={t('church.sermons')}
-          onPress={() => router.push('/church/sermons')}
+          selected={selected === undefined ? undefined : selected === 'sermons'}
+          onPress={() => open('sermons')}
         />
         <ListRow
           icon={HandHeart}
           label={t('church.prayers')}
-          onPress={() => router.push('/church/prayers')}
+          selected={selected === undefined ? undefined : selected === 'prayers'}
+          onPress={() => open('prayers')}
         />
         <ListRow
           icon={CalendarDays}
           label={t('church.events')}
-          onPress={() => router.push('/church/events')}
+          selected={selected === undefined ? undefined : selected === 'events'}
+          onPress={() => open('events')}
         />
         {church.givingUrl ? (
           <ListRow
@@ -164,6 +195,8 @@ export default function ChurchScreen() {
   const { t } = useTranslation();
   const mine = useMyChurch();
   const reload = () => void mine.reload();
+  const isTablet = useLayoutSize() !== 'phone';
+  const [section, setSection] = useState<Section>('announcements');
 
   if (!mine.data) {
     return (
@@ -175,6 +208,18 @@ export default function ChurchScreen() {
   }
 
   const { church, application } = mine.data;
+  // Tablets: the church's sections on the left, the chosen one on the right.
+  if (church && isTablet) {
+    const Detail = SECTIONS[section];
+    return (
+      <SplitView
+        list={
+          <ChurchHome church={church} onLeft={reload} selected={section} onSelect={setSection} />
+        }
+        detail={<Detail key={section} />}
+      />
+    );
+  }
   return (
     <Screen>
       {church ? (

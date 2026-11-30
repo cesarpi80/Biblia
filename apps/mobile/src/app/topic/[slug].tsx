@@ -1,11 +1,13 @@
-import { seriesListResponseSchema } from '@bibleapp/shared';
+import { crisisResponseSchema, seriesListResponseSchema } from '@bibleapp/shared';
 import { colors, spacing } from '@bibleapp/ui-tokens';
-import { useLocalSearchParams } from 'expo-router';
+import { getLocales } from 'expo-localization';
+import { router, useLocalSearchParams } from 'expo-router';
 import { LifeBuoy } from 'lucide-react-native';
-import { View } from 'react-native';
+import { Linking, View } from 'react-native';
 import { useTranslation } from 'react-i18next';
 import { AppText } from '@/components/AppText';
 import { BackHeader } from '@/components/BackHeader';
+import { Button } from '@/components/Button';
 import { Card } from '@/components/Card';
 import { LoadState } from '@/components/LoadState';
 import { Screen } from '@/components/Screen';
@@ -15,11 +17,17 @@ import { useApiData } from '@/lib/use-api-data';
 
 /**
  * Crisis topics never open with a study: they point to human help first
- * (CLAUDE.md section 7). Country help lines arrive with crisis_resources in Phase 4.
+ * (CLAUDE.md section 7): the emergency number, the country's help lines and
+ * the person's church.
  */
 function SensitiveTopic({ name }: { name: string }) {
   const { t } = useTranslation();
-  const user = useCurrentUser();
+  const country = getLocales()[0]?.regionCode ?? null;
+  const help = useApiData(
+    `/crisis${country ? `?country=${encodeURIComponent(country)}` : ''}`,
+    crisisResponseSchema,
+  );
+
   return (
     <Screen>
       <BackHeader title={name} />
@@ -28,29 +36,84 @@ function SensitiveTopic({ name }: { name: string }) {
       </View>
       <AppText variant="title">{t('studies.sensitiveTitle')}</AppText>
       <Card>
+        <AppText variant="label" accessibilityRole="alert">
+          {t('crisis.emergency')}
+        </AppText>
         <AppText>{t('studies.sensitiveBody')}</AppText>
-        {user.churchId ? <AppText>{t('studies.sensitiveChurch')}</AppText> : null}
       </Card>
+
+      {help.data?.church ? (
+        <Card>
+          <AppText variant="label">{t('crisis.yourChurch')}</AppText>
+          <AppText variant="heading">{help.data.church.name}</AppText>
+          <AppText>{t('studies.sensitiveChurch')}</AppText>
+          <Button
+            label={t('crisis.writeChurch', { church: help.data.church.name })}
+            variant="secondary"
+            onPress={() => void Linking.openURL(`mailto:${help.data?.church?.contactEmail ?? ''}`)}
+          />
+        </Card>
+      ) : null}
+
+      <AppText variant="heading">{t('crisis.helpLines')}</AppText>
+      {!help.data ? (
+        <LoadState loading={help.loading} error={help.error} onRetry={() => void help.reload()} />
+      ) : help.data.resources.length === 0 ? (
+        <AppText variant="secondary">{t('crisis.noLines')}</AppText>
+      ) : (
+        help.data.resources.map((resource) => (
+          <Card key={resource.id}>
+            <AppText variant="heading">{resource.name}</AppText>
+            {resource.phone ? (
+              <Button
+                label={t('crisis.call', { phone: resource.phone })}
+                onPress={() =>
+                  void Linking.openURL(`tel:${(resource.phone ?? '').replace(/[^\d+]/g, '')}`)
+                }
+              />
+            ) : null}
+            {resource.url ? (
+              <Button
+                label={t('crisis.openLink')}
+                variant="secondary"
+                onPress={() => void Linking.openURL(resource.url ?? '')}
+              />
+            ) : null}
+          </Card>
+        ))
+      )}
+
+      {help.data && !help.data.church ? (
+        <Button
+          label={t('crisis.findChurch')}
+          variant="secondary"
+          onPress={() => router.push('/church/search')}
+        />
+      ) : null}
     </Screen>
   );
 }
 
-export default function TopicScreen() {
+/** Series of a topic for the user's track, or human help for crisis topics. */
+export function TopicContent({
+  slug,
+  name,
+  sensitive,
+}: {
+  slug: string;
+  name: string;
+  sensitive: boolean;
+}) {
   const { t } = useTranslation();
   const user = useCurrentUser();
-  const { slug, name, sensitive } = useLocalSearchParams<{
-    slug: string;
-    name?: string;
-    sensitive?: string;
-  }>();
   const series = useApiData(
-    sensitive === '1'
+    sensitive
       ? null
       : `/studies/topics/${encodeURIComponent(slug)}/series?track=${user.track ?? 'exploring'}`,
     seriesListResponseSchema,
   );
 
-  if (sensitive === '1') return <SensitiveTopic name={name ?? ''} />;
+  if (sensitive) return <SensitiveTopic name={name} />;
 
   return (
     <Screen>
@@ -71,4 +134,13 @@ export default function TopicScreen() {
       )}
     </Screen>
   );
+}
+
+export default function TopicScreen() {
+  const { slug, name, sensitive } = useLocalSearchParams<{
+    slug: string;
+    name?: string;
+    sensitive?: string;
+  }>();
+  return <TopicContent slug={slug} name={name ?? ''} sensitive={sensitive === '1'} />;
 }

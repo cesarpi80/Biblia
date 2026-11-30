@@ -3,6 +3,7 @@ import {
   authResponseSchema,
   type LoginInput,
   type PublicUser,
+  publicUserSchema,
   type RegisterInput,
 } from '@bibleapp/shared';
 import * as SecureStore from 'expo-secure-store';
@@ -19,9 +20,28 @@ import {
 import type { z } from 'zod';
 import { type ClientResult, request, type RequestOptions } from './api';
 import { i18n } from './i18n';
+import { clearOffline, purgeExpiredOffline } from './offline';
+import { clearPendingAnswers, flushAnswers } from './pending';
 import { takeStoredPushToken } from './push';
 
 const REFRESH_TOKEN_KEY = 'bibleapp.refreshToken';
+/** Last known profile, so the app opens offline with what is saved on the device. */
+const LAST_USER_KEY = 'bibleapp.lastUser';
+
+async function readLastUser(): Promise<PublicUser | null> {
+  const raw = await SecureStore.getItemAsync(LAST_USER_KEY);
+  if (!raw) return null;
+  try {
+    const parsed = publicUserSchema.safeParse(JSON.parse(raw));
+    return parsed.success ? parsed.data : null;
+  } catch {
+    return null;
+  }
+}
+
+function rememberUser(user: PublicUser): Promise<void> {
+  return SecureStore.setItemAsync(LAST_USER_KEY, JSON.stringify(user));
+}
 
 export type AuthState =
   { status: 'loading' } | { status: 'signedOut' } | { status: 'signedIn'; user: PublicUser };
@@ -31,6 +51,8 @@ interface AuthContextValue {
   signIn: (input: LoginInput) => Promise<ClientResult<AuthResponse>>;
   signUp: (input: RegisterInput) => Promise<ClientResult<AuthResponse>>;
   signOut: () => Promise<void>;
+  /** Deletes the account on the server, then everything this device kept for it. */
+  deleteAccount: (password: string) => Promise<ClientResult<unknown>>;
   /** Authenticated request; renews the access token once on 401. */
   api: <S extends z.ZodType>(
     path: string,
@@ -54,20 +76,26 @@ export function AuthProvider({ children }: { children: ReactNode }) {
 
   const applySession = useCallback(async (session: AuthResponse) => {
     await SecureStore.setItemAsync(REFRESH_TOKEN_KEY, session.tokens.refreshToken);
+    await rememberUser(session.user);
     accessToken.current = session.tokens.accessToken;
     await i18n.changeLanguage(session.user.locale);
     setState({ status: 'signedIn', user: session.user });
   }, []);
 
+  // Nothing of the account stays on the device after it signs out.
   const clearSession = useCallback(async () => {
     accessToken.current = null;
     await SecureStore.deleteItemAsync(REFRESH_TOKEN_KEY);
+    await SecureStore.deleteItemAsync(LAST_USER_KEY);
+    await clearPendingAnswers();
+    clearOffline();
     setState({ status: 'signedOut' });
   }, []);
 
   useEffect(() => {
     let cancelled = false;
     async function restore() {
+      purgeExpiredOffline();
       const refreshToken = await SecureStore.getItemAsync(REFRESH_TOKEN_KEY);
       if (!refreshToken) {
         if (!cancelled) setState({ status: 'signedOut' });
@@ -84,8 +112,16 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       } else if (result.status === 401) {
         await clearSession();
       } else {
-        // Offline or server error: keep the stored token and ask to sign in again later.
-        setState({ status: 'signedOut' });
+        // Offline or server error: keep the stored token and open with what the device saved;
+        // the first request that reaches the server renews the session.
+        const lastUser = result.status === 0 ? await readLastUser() : null;
+        if (cancelled) return;
+        if (lastUser) {
+          await i18n.changeLanguage(lastUser.locale);
+          setState({ status: 'signedIn', user: lastUser });
+        } else {
+          setState({ status: 'signedOut' });
+        }
       }
     }
     void restore();
@@ -121,6 +157,17 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   );
 
   const signOut = useCallback(async () => {
+    // Answers written offline are sent first; whatever cannot be sent is removed with the session.
+    if (accessToken.current && state.status === 'signedIn') {
+      const token = accessToken.current;
+      await flushAnswers(state.user.id, (blockId, answer) =>
+        request(`/studies/blocks/${blockId}/answer`, {
+          method: 'PUT',
+          body: { answer },
+          accessToken: token,
+        }),
+      );
+    }
     // This device stops receiving the account's church notifications.
     const pushToken = await takeStoredPushToken();
     if (pushToken && accessToken.current) {
@@ -135,7 +182,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       await request('/auth/logout', { method: 'POST', body: { refreshToken } });
     }
     await clearSession();
-  }, [clearSession]);
+  }, [clearSession, state]);
 
   const renew = useCallback((): Promise<boolean> => {
     renewing.current ??= (async () => {
@@ -173,14 +220,27 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     [renew],
   );
 
+  const deleteAccount = useCallback(
+    async (password: string) => {
+      const result = await api('/me', { method: 'DELETE', body: { password } });
+      if (result.ok) {
+        await takeStoredPushToken();
+        await clearSession();
+      }
+      return result;
+    },
+    [api, clearSession],
+  );
+
   const updateUser = useCallback((user: PublicUser) => {
     void i18n.changeLanguage(user.locale);
+    void rememberUser(user);
     setState({ status: 'signedIn', user });
   }, []);
 
   const value = useMemo(
-    () => ({ state, signIn, signUp, signOut, api, updateUser }),
-    [state, signIn, signUp, signOut, api, updateUser],
+    () => ({ state, signIn, signUp, signOut, deleteAccount, api, updateUser }),
+    [state, signIn, signUp, signOut, deleteAccount, api, updateUser],
   );
   return <AuthContext.Provider value={value}>{children}</AuthContext.Provider>;
 }

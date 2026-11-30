@@ -14,16 +14,14 @@ import { ProgressBar } from '@/components/ProgressBar';
 import { Screen } from '@/components/Screen';
 import { useAuth } from '@/lib/auth';
 import { trackColors } from '@/lib/theme';
+import { seriesPath } from '@/lib/offline-sync';
 import { useApiData } from '@/lib/use-api-data';
 
 export default function SeriesScreen() {
   const { t } = useTranslation();
   const { api } = useAuth();
   const { id } = useLocalSearchParams<{ id: string }>();
-  const detail = useApiData(
-    `/studies/series/${encodeURIComponent(id)}`,
-    seriesDetailResponseSchema,
-  );
+  const detail = useApiData(seriesPath(id), seriesDetailResponseSchema, { offline: true });
   const [starting, setStarting] = useState(false);
 
   const series = detail.data?.series;

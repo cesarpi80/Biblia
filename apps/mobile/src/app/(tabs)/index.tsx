@@ -14,20 +14,24 @@ import { Card } from '@/components/Card';
 import { AnnouncementCard } from '@/components/church/AnnouncementCard';
 import { SermonCard } from '@/components/church/SermonCard';
 import { LoadState } from '@/components/LoadState';
+import { MonthlyBookCard } from '@/components/MonthlyBookCard';
+import { OfflineNotice } from '@/components/OfflineNotice';
 import { ProgressBar } from '@/components/ProgressBar';
 import { Screen } from '@/components/Screen';
 import { useCurrentUser } from '@/lib/auth';
+import { useMonthlyBook } from '@/lib/monthly-book';
 import { trackColors } from '@/lib/theme';
+import { MY_STUDIES_PATH } from '@/lib/offline-sync';
 import { useApiData } from '@/lib/use-api-data';
 
 /**
  * Today: the pending day of the active series and, for church members, the
- * latest announcement and sermon. The month's book joins in Phase 4.
+ * latest announcement and sermon, and the book of the month.
  */
 export default function TodayScreen() {
   const { t } = useTranslation();
   const user = useCurrentUser();
-  const mine = useApiData('/me/studies', myStudiesResponseSchema);
+  const mine = useApiData(MY_STUDIES_PATH, myStudiesResponseSchema, { offline: true });
   const today = mine.data?.today;
   const streak = mine.data?.streak.current ?? 0;
   const inChurch = user.churchId !== null;
@@ -36,11 +40,13 @@ export default function TodayScreen() {
     announcementsResponseSchema,
   );
   const sermons = useApiData(inChurch ? '/church/sermons' : null, sermonsResponseSchema);
+  const monthly = useMonthlyBook();
   const latestAnnouncement = inChurch ? announcements.data?.announcements[0] : undefined;
   const latestSermon = inChurch ? sermons.data?.sermons[0] : undefined;
 
   return (
     <Screen>
+      {mine.fromDevice ? <OfflineNotice /> : null}
       <AppText variant="title">{t('auth.welcome', { name: user.displayName })}</AppText>
       {streak > 0 ? (
         <View style={{ flexDirection: 'row', alignItems: 'center', gap: spacing(2) }}>
@@ -102,6 +108,7 @@ export default function TodayScreen() {
           />
         </Card>
       )}
+      {monthly.data?.book ? <MonthlyBookCard book={monthly.data.book} /> : null}
       {latestAnnouncement ? (
         <View style={{ gap: spacing(3) }}>
           <AppText variant="label">{t('church.latestAnnouncement')}</AppText>

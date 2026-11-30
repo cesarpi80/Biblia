@@ -53,6 +53,9 @@ function RootNavigator() {
         <Stack.Screen name="church/new-prayer" />
         <Stack.Screen name="church/events" />
         <Stack.Screen name="church/report" />
+        <Stack.Screen name="monthly-book/index" />
+        <Stack.Screen name="monthly-book/[chapter]" />
+        <Stack.Screen name="delete-account" />
       </Stack.Protected>
       <Stack.Protected guard={state.status === 'signedOut'}>
         <Stack.Screen name="(auth)" />

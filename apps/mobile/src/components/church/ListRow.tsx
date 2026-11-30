@@ -9,18 +9,22 @@ export function ListRow({
   label,
   hint,
   onPress,
+  selected,
 }: {
   icon: LucideIcon;
   label: string;
   hint?: string | undefined;
   onPress: () => void;
+  /** Tablet list: the row whose detail is open on the right. */
+  selected?: boolean;
 }) {
   return (
     <Pressable
       accessibilityRole="button"
       accessibilityLabel={hint ? `${label}. ${hint}` : label}
+      accessibilityState={selected === undefined ? undefined : { selected }}
       onPress={onPress}
-      style={({ pressed }) => [styles.row, pressed && styles.pressed]}
+      style={({ pressed }) => [styles.row, selected && styles.selected, pressed && styles.pressed]}
     >
       <View style={styles.icon}>
         <Icon color={colors.community.main} size={22} />
@@ -52,6 +56,7 @@ const styles = StyleSheet.create({
     backgroundColor: colors.surface,
   },
   pressed: { backgroundColor: colors.community.soft },
+  selected: { borderColor: colors.community.main, backgroundColor: colors.community.soft },
   icon: {
     width: 40,
     height: 40,

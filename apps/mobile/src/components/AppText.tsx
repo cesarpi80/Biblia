@@ -8,9 +8,19 @@ interface AppTextProps extends TextProps {
   variant?: Variant;
 }
 
-/** Text in Inter that follows the system font size (allowFontScaling stays on). */
+/**
+ * Text in Inter that follows the system font size (allowFontScaling stays on).
+ * Titles and headings are announced as headers so screen readers can jump between them.
+ */
 export function AppText({ variant = 'body', style, ...props }: AppTextProps) {
-  return <Text {...props} style={[styles.base, styles[variant], style]} />;
+  const header = variant === 'title' || variant === 'heading';
+  return (
+    <Text
+      {...(header ? { accessibilityRole: 'header' as const } : {})}
+      {...props}
+      style={[styles.base, styles[variant], style]}
+    />
+  );
 }
 
 const styles = StyleSheet.create({

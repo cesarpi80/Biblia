@@ -1,5 +1,5 @@
 import type { PassageReadItem } from '@bibleapp/shared';
-import { colors, spacing } from '@bibleapp/ui-tokens';
+import { colors, sizes, spacing } from '@bibleapp/ui-tokens';
 import { Linking, Pressable, StyleSheet, View } from 'react-native';
 import { useTranslation } from 'react-i18next';
 import { AppText } from '@/components/AppText';
@@ -26,7 +26,7 @@ export function BibleNotice({ items }: { items: readonly PassageReadItem[] }) {
       <Pressable
         accessibilityRole="link"
         onPress={() => void Linking.openURL(API_BIBLE_URL)}
-        hitSlop={8}
+        style={styles.linkTarget}
       >
         <AppText variant="label" style={styles.link}>
           {t('studies.attribution')} · api.bible
@@ -44,5 +44,6 @@ const styles = StyleSheet.create({
     borderTopColor: colors.border,
   },
   small: { fontSize: 12, lineHeight: 17 },
-  link: { color: colors.community.main, textDecorationLine: 'underline', minHeight: 24 },
+  linkTarget: { minHeight: sizes.minTouchTarget, justifyContent: 'center' },
+  link: { color: colors.community.main, textDecorationLine: 'underline' },
 });
