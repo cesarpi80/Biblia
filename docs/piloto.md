@@ -69,16 +69,13 @@ docker compose start api worker
 
 ## 3. Compilaciones de la app
 
-Se compila en la nube de Expo (EAS); iOS no necesita una Mac. En tu computadora:
+Se compila en la nube de Expo (EAS); iOS no necesita una Mac. La app ya está ligada al proyecto `@csaenz101/biblia` (`owner`, `slug` y `EAS_PROJECT_ID` en `apps/mobile/app.config.ts`). En tu computadora:
 
 ```sh
 npm install -g eas-cli
 cd apps/mobile
-eas login
-eas init        # crea el proyecto en Expo y muestra su id
+eas login       # con la cuenta csaenz101
 ```
-
-Copia el id en `EAS_PROJECT_ID` de `apps/mobile/app.config.ts` (o pásamelo y lo subo). Sin él no hay notificaciones push.
 
 Dirección del servidor para las compilaciones (la compilación falla si no es `https://`):
 

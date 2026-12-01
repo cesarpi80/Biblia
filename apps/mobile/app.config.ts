@@ -8,7 +8,7 @@ import type { ExpoConfig } from 'expo/config';
 
 // Paste the id printed by `eas init` (it is not a secret). Push notifications
 // stay off without it (src/lib/push.ts).
-const EAS_PROJECT_ID = '';
+const EAS_PROJECT_ID = 'ab25c7af-b5db-4fdd-b426-207bf9ddab41';
 
 // Provisional name until Cesar defines the final one (CLAUDE.md, top).
 const APP_NAME = 'Biblia Pinol';
@@ -30,7 +30,8 @@ if (buildProfile && !apiUrl?.startsWith('https://')) {
 
 const config: ExpoConfig = {
   name: APP_NAME,
-  slug: 'bibleapp',
+  owner: 'csaenz101',
+  slug: 'biblia',
   scheme: 'bibleapp',
   version: '0.1.0',
   orientation: 'default',
