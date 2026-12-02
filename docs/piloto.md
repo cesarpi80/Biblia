@@ -34,37 +34,52 @@ Caddy obtiene los certificados HTTPS solo, en cuanto los dominios apuntan al VPS
 
 ### Servidor compartido con otro sistema
 
-Si otro sistema del VPS ya tiene su propio proxy en los puertos 80 y 443, como pasa con `reloj.lmxt.app`, ese proxy atiende también a Biblia. El Caddy incluido se queda apagado, y el API y el panel solo escuchan dentro del VPS. Antes del `docker compose up`, agrega esto a `deploy/.env`:
+En el VPS de `reloj.lmxt.app`, el contenedor `reloj_caddy` ya ocupa los puertos 80 y 443, así que ese Caddy atiende también a Biblia. El Caddy de Biblia se queda apagado. El API y el panel se unen a la red de Docker de reloj (`reloj_default`) con los nombres `biblia-api` y `biblia-web`. No se toca el `docker-compose` de reloj, solo su Caddyfile.
 
-```sh
-COMPOSE_FILE=docker-compose.yml:docker-compose.shared.yml
-API_PORT=4100     # cámbialos si el otro sistema ya los usa
-PANEL_PORT=3100
-```
+1. En el DNS, `biblia.lmxt.app` y `api.biblia.lmxt.app` apuntan a la IP del VPS.
+2. En `deploy/.env` de Biblia, antes del `docker compose up`:
 
-Después agrega estos dos sitios al Caddyfile del otro sistema y recarga ese Caddy:
+   ```sh
+   COMPOSE_FILE=docker-compose.yml:docker-compose.shared.yml
+   PROXY_NETWORK=reloj_default
+   API_DOMAIN=api.biblia.lmxt.app
+   PANEL_DOMAIN=biblia.lmxt.app
+   ```
 
-```
-api.biblia.lmxt.app {
-	encode zstd gzip
-	reverse_proxy 127.0.0.1:4100
-}
+   El API usa `PANEL_DOMAIN` para los enlaces de los correos.
 
-biblia.lmxt.app {
-	encode zstd gzip
-	header Strict-Transport-Security "max-age=31536000"
-	reverse_proxy 127.0.0.1:3100
-}
-```
+3. Arranca Biblia (`docker compose up -d --build`) y confirma que `docker compose ps` muestra `api` y `web` en "running".
+4. Agrega al final de `/root/reloj/Caddyfile`:
 
-Si ese Caddy corre dentro de Docker, `127.0.0.1` es su propio contenedor y no llega a Biblia. En ese caso:
+   ```
+   api.biblia.lmxt.app {
+   	encode zstd gzip
+   	reverse_proxy biblia-api:4000
+   	tls {$TLS_EMAIL}
+   }
 
-1. En el `docker-compose.yml` del otro sistema, une su servicio de Caddy a la red `bibleapp_default`. Declárala como externa (`networks: bibleapp_default: external: true`).
-2. En el Caddyfile cambia las direcciones por `bibleapp-api-1:4000` y `bibleapp-web-1:3000`.
+   biblia.lmxt.app {
+   	encode zstd gzip
+   	header Strict-Transport-Security "max-age=31536000"
+   	reverse_proxy biblia-web:3000
+   	tls {$TLS_EMAIL}
+   }
+   ```
 
-Biblia tiene que arrancar primero para que esa red exista.
+5. Aplica el cambio **sin reiniciar** el contenedor:
 
-Pon `API_DOMAIN` y `PANEL_DOMAIN` en `deploy/.env` aunque el Caddy incluido esté apagado: el API usa `PANEL_DOMAIN` para los enlaces de los correos.
+   ```sh
+   docker exec reloj_caddy cat /etc/caddy/Caddyfile    # debe mostrar los bloques nuevos
+   docker exec -w /etc/caddy reloj_caddy caddy reload --config /etc/caddy/Caddyfile --adapter caddyfile
+   ```
+
+   `caddy reload` revisa el archivo antes de aplicarlo. Si tiene un error, lo dice y Caddy sigue con la configuración anterior: reloj no se cae. No uses `docker restart reloj_caddy` para esto. Con un error en el archivo, Caddy se reinicia una y otra vez y se caen todos los dominios.
+
+   Si `cat` muestra el archivo viejo, el editor reemplazó el archivo en lugar de modificarlo, y el contenedor sigue viendo la versión anterior. Ocurre con algunos editores; con `nano` no. En ese caso:
+   - revisa el archivo nuevo con un contenedor aparte: `cd /root/reloj && docker run --rm --env-file .env.prod -v ./Caddyfile:/etc/caddy/Caddyfile:ro caddy:2-alpine caddy validate --config /etc/caddy/Caddyfile`;
+   - solo si dice "Valid configuration", corre `docker compose --env-file .env.prod -f docker-compose.prod.yml up -d --force-recreate caddy`.
+
+Mientras Biblia esté corriendo, `docker compose down` en reloj no puede borrar la red `reloj_default` y muestra un aviso. Reloj se detiene igual, y `up` funciona como siempre. Si algún día se quita reloj, Biblia necesita otro proxy: quita las dos líneas de servidor compartido de `deploy/.env` y el Caddy de Biblia vuelve a encenderse.
 
 **Primer arranque:**
 
