@@ -129,8 +129,8 @@ eas login       # con la cuenta csaenz101
 Dirección del servidor para las compilaciones (la compilación falla si no es `https://`):
 
 ```sh
-eas env:create --environment production --name EXPO_PUBLIC_API_URL --value https://api.TUDOMINIO --visibility plaintext
-eas env:create --environment preview --name EXPO_PUBLIC_API_URL --value https://api.TUDOMINIO --visibility plaintext
+eas env:set --environment production --name EXPO_PUBLIC_API_URL --value https://api.biblia.lmxt.app --visibility plaintext
+eas env:set --environment preview --name EXPO_PUBLIC_API_URL --value https://api.biblia.lmxt.app --visibility plaintext
 ```
 
 | Perfil       | Uso                                                                                    |
@@ -170,7 +170,7 @@ Si tu cuenta de Play es **personal** y se creó después de noviembre de 2023, G
 
 1. Crea un proyecto en Firebase con el paquete `com.pinolsoftware.bibleapp` y descarga `google-services.json`.
 2. Súbelo a EAS como variable de archivo:
-   `eas env:create --environment production --name GOOGLE_SERVICES_JSON --type file --value ./google-services.json --visibility sensitive`.
+   `eas env:set --environment production --name GOOGLE_SERVICES_JSON --type file --value ./google-services.json --visibility sensitive`.
 3. En `eas credentials`, sube la llave de cuenta de servicio para FCM V1.
 
 En iOS, EAS configura la llave de push en el paso de `eas build`.

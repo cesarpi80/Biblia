@@ -24,7 +24,7 @@ const apiUrl = process.env.EXPO_PUBLIC_API_URL;
 if (buildProfile && !apiUrl?.startsWith('https://')) {
   throw new Error(
     `EXPO_PUBLIC_API_URL must be an https address for the "${buildProfile}" build. ` +
-      'Set it with `eas env:create` (README, "Piloto").',
+      'Set it with `eas env:set` (README, "Piloto").',
   );
 }
 
