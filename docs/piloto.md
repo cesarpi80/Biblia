@@ -32,6 +32,40 @@ docker compose ps              # todo en "running"; migrate en "exited (0)"
 
 Caddy obtiene los certificados HTTPS solo, en cuanto los dominios apuntan al VPS.
 
+### Servidor compartido con otro sistema
+
+Si otro sistema del VPS ya tiene su propio proxy en los puertos 80 y 443, como pasa con `reloj.lmxt.app`, ese proxy atiende también a Biblia. El Caddy incluido se queda apagado, y el API y el panel solo escuchan dentro del VPS. Antes del `docker compose up`, agrega esto a `deploy/.env`:
+
+```sh
+COMPOSE_FILE=docker-compose.yml:docker-compose.shared.yml
+API_PORT=4100     # cámbialos si el otro sistema ya los usa
+PANEL_PORT=3100
+```
+
+Después agrega estos dos sitios al Caddyfile del otro sistema y recarga ese Caddy:
+
+```
+api.biblia.lmxt.app {
+	encode zstd gzip
+	reverse_proxy 127.0.0.1:4100
+}
+
+biblia.lmxt.app {
+	encode zstd gzip
+	header Strict-Transport-Security "max-age=31536000"
+	reverse_proxy 127.0.0.1:3100
+}
+```
+
+Si ese Caddy corre dentro de Docker, `127.0.0.1` es su propio contenedor y no llega a Biblia. En ese caso:
+
+1. En el `docker-compose.yml` del otro sistema, une su servicio de Caddy a la red `bibleapp_default`. Declárala como externa (`networks: bibleapp_default: external: true`).
+2. En el Caddyfile cambia las direcciones por `bibleapp-api-1:4000` y `bibleapp-web-1:3000`.
+
+Biblia tiene que arrancar primero para que esa red exista.
+
+Pon `API_DOMAIN` y `PANEL_DOMAIN` en `deploy/.env` aunque el Caddy incluido esté apagado: el API usa `PANEL_DOMAIN` para los enlaces de los correos.
+
 **Primer arranque:**
 
 ```sh

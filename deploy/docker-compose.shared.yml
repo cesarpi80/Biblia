@@ -1,0 +1,13 @@
+# For a server where another proxy already owns ports 80 and 443 (docs/piloto.md,
+# "Servidor compartido"). The bundled Caddy stays off and the API and panel listen
+# only on the server itself, for that proxy to forward to. Enable it in deploy/.env:
+#   COMPOSE_FILE=docker-compose.yml:docker-compose.shared.yml
+services:
+  api:
+    ports:
+      - '127.0.0.1:${API_PORT:-4100}:4000'
+  web:
+    ports:
+      - '127.0.0.1:${PANEL_PORT:-3100}:3000'
+  caddy:
+    profiles: ['bundled-proxy']
