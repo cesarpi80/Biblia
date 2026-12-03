@@ -8,7 +8,7 @@ import { useTranslation } from 'react-i18next';
 import { useAuth, useCurrentUser } from '@/lib/auth';
 import { useOfflineSync } from '@/lib/offline-sync';
 import { registerForPush } from '@/lib/push';
-import { scheduleDailyReminder } from '@/lib/reminders';
+import { scheduleReminderAtLaunch } from '@/lib/reminders';
 import { interFonts, useLayoutSize } from '@/lib/theme';
 
 /**
@@ -31,7 +31,7 @@ function useDeviceSync() {
   }, [api, updateUser, user.timeZone]);
 
   useEffect(() => {
-    void scheduleDailyReminder(user.reminderTime, { askPermission: false });
+    void scheduleReminderAtLaunch(user.reminderTime);
   }, [user.reminderTime]);
 
   // Church members get push notifications; permission is asked when they join.

@@ -18,6 +18,7 @@ import {
   createChurch,
   createTestContext,
   member,
+  registerUser,
   resetDb,
   type TestContext,
 } from './helpers';
@@ -512,6 +513,11 @@ describe('studies for users', () => {
     expect((await answerTo(choice.id, { optionIndex: 0 })).statusCode).toBe(204);
     expect((await answerTo(choice.id, { optionIndex: 9 })).statusCode).toBe(400);
     expect((await answerTo(passage.id, { text: 'x' })).statusCode).toBe(400);
+  });
+
+  it('starts every new account with the 08:00 reading reminder', async () => {
+    const { user } = await registerUser(ctx.app);
+    expect(user.reminderTime).toBe('08:00');
   });
 
   it('updates the profile track, reminder time and time zone', async () => {

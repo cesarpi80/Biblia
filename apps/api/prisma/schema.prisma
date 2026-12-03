@@ -52,8 +52,9 @@ model User {
   track        Track?
   churchId     String?  @map("church_id") @db.Uuid
   role         Role     @default(visitor)
-  /// Daily study reminder, local time "HH:MM"; null when reminders are off.
-  reminderTime String?  @map("reminder_time")
+  /// Daily reading reminder, local time "HH:MM"; null when reminders are off.
+  /// Everyone starts at 08:00 (decided by Cesar, 2026-12-03).
+  reminderTime String?  @default("08:00") @map("reminder_time")
   /// IANA time zone reported by the device; used for calendar-day unlocks and streaks.
   timeZone     String   @default("UTC") @map("time_zone")
   createdAt    DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
