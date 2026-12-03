@@ -157,6 +157,14 @@ describe('BibleApiClient', () => {
     });
   });
 
+  it('accepts a single verse that API.Bible names without its range', async () => {
+    const fake = createFakeApiBible(() => passageResponse('b', '1PE.5.7'));
+    const { client } = makeClient(fake.fetch);
+
+    const passage = await client.getPassage('b', '1PE.5.7-1PE.5.7');
+    expect(passage.reference).toBe('1PE.5.7-1PE.5.7');
+  });
+
   it('returns a null FUMS token when the response has none', async () => {
     const fake = createFakeApiBible(() => passageResponse('b', 'JHN.3.16', false));
     const { client } = makeClient(fake.fetch);

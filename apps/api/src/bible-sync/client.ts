@@ -1,6 +1,25 @@
+import { parsePassageRef } from '@bibleapp/shared';
 import { z } from 'zod';
 import { API_MAX_RETRIES, API_RETRY_BASE_DELAY_MS } from './constants';
 import type { QuotaGuard } from './quota';
+
+/**
+ * Whether two passage ids cover the same verses. API.Bible answers
+ * `1PE.5.7-1PE.5.7` with the id `1PE.5.7`.
+ */
+function sameVerses(a: string, b: string): boolean {
+  const left = parsePassageRef(a);
+  const right = parsePassageRef(b);
+  return (
+    left !== null &&
+    right !== null &&
+    left.bookCode === right.bookCode &&
+    left.startChapter === right.startChapter &&
+    left.startVerse === right.startVerse &&
+    left.endChapter === right.endChapter &&
+    left.endVerse === right.endVerse
+  );
+}
 
 export type BibleApiErrorKind = 'quota_exhausted' | 'http' | 'network' | 'invalid_response';
 
@@ -100,7 +119,7 @@ export class BibleApiClient {
     const parsed = passageResponseSchema.safeParse(await this.request(path, PASSAGE_QUERY));
     if (!parsed.success) throw new BibleApiError('invalid_response');
     // API.Bible truncates long passages and reports the shortened range in `id`.
-    if (parsed.data.data.id !== reference) throw new BibleApiError('invalid_response');
+    if (!sameVerses(parsed.data.data.id, reference)) throw new BibleApiError('invalid_response');
     return {
       reference,
       content: parsed.data.data.content,
