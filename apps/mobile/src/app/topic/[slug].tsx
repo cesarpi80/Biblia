@@ -15,6 +15,11 @@ import { SeriesCard } from '@/components/study/SeriesCard';
 import { useCurrentUser } from '@/lib/auth';
 import { useApiData } from '@/lib/use-api-data';
 
+/** Keeps the star and hash of short codes such as *4141; the hash must be encoded. */
+function dialUrl(phone: string): string {
+  return `tel:${phone.replace(/[^\d+*#]/g, '').replace(/#/g, '%23')}`;
+}
+
 /**
  * Crisis topics never open with a study: they point to human help first
  * (CLAUDE.md section 7): the emergency number, the country's help lines and
@@ -67,9 +72,7 @@ function SensitiveTopic({ name }: { name: string }) {
             {resource.phone ? (
               <Button
                 label={t('crisis.call', { phone: resource.phone })}
-                onPress={() =>
-                  void Linking.openURL(`tel:${(resource.phone ?? '').replace(/[^\d+]/g, '')}`)
-                }
+                onPress={() => void Linking.openURL(dialUrl(resource.phone ?? ''))}
               />
             ) : null}
             {resource.url ? (
