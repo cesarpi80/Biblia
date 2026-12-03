@@ -29,7 +29,6 @@ interface Accent {
 export interface StudyBlockProps {
   block: StudyBlock;
   accent: Accent;
-  version: string;
   passages: Map<string, PassageReadItem>;
   onSaveAnswer: (blockId: string, answer: BlockAnswer) => Promise<boolean>;
 }
@@ -167,13 +166,11 @@ function Memory({
   item,
   intro,
   accent,
-  version,
 }: {
   reference: string;
   item: PassageReadItem | undefined;
   intro: string | undefined;
   accent: Accent;
-  version: string;
 }) {
   const { t } = useTranslation();
   const [practice, setPractice] = useState(false);
@@ -196,7 +193,7 @@ function Memory({
           </AppText>
         </View>
       ) : (
-        <ScriptureCard reference={reference} item={item} accent={accent.main} version={version} />
+        <ScriptureCard reference={reference} item={item} accent={accent.main} />
       )}
       {words.length > 0 ? (
         <Button
@@ -224,23 +221,12 @@ function Connect({ text, accent }: { text: string; accent: Accent }) {
   );
 }
 
-export function StudyBlockView({
-  block,
-  accent,
-  version,
-  passages,
-  onSaveAnswer,
-}: StudyBlockProps) {
+export function StudyBlockView({ block, accent, passages, onSaveAnswer }: StudyBlockProps) {
   const { t } = useTranslation();
   const card = (index: number) => {
     const reference = block.passages[index] ?? '';
     return (
-      <ScriptureCard
-        reference={reference}
-        item={passages.get(reference)}
-        accent={accent.main}
-        version={version}
-      />
+      <ScriptureCard reference={reference} item={passages.get(reference)} accent={accent.main} />
     );
   };
 
@@ -339,7 +325,6 @@ export function StudyBlockView({
           item={passages.get(reference)}
           intro={content?.intro}
           accent={accent}
-          version={version}
         />
       );
     }

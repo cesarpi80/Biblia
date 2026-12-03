@@ -4,8 +4,8 @@ import { BibleApiClient } from './client';
 import { QuotaGuard } from './quota';
 
 /**
- * Prints the Bibles available to this API key that look like RVR1960 or KJV,
- * so their ids can go into API_BIBLE_ID_RVR1960 / API_BIBLE_ID_KJV.
+ * Prints the Bibles available to this API key that look like Reina-Valera or
+ * KJV, so their ids can go into API_BIBLE_ID_RVR1960 / _RVR1909 / _KJV.
  * Costs one API.Bible call, counted in bible_api_calls.
  */
 const env = loadEnv();
@@ -28,7 +28,9 @@ try {
       (value) => value && wanted.test(value),
     ),
   );
-  console.warn(`${bibles.length} Bibles available; ${matches.length} look like RVR1960 or KJV:`);
+  console.warn(
+    `${bibles.length} Bibles available; ${matches.length} look like Reina-Valera or KJV:`,
+  );
   for (const bible of matches) {
     console.warn(
       [bible.id, bible.abbreviation, bible.name, bible.language?.id].filter(Boolean).join('  |  '),

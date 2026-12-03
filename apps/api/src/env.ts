@@ -24,6 +24,8 @@ const envSchema = z
       .transform((value) => value ?? 'https://rest.api.bible/v1')
       .pipe(z.url()),
     API_BIBLE_ID_RVR1960: optionalString,
+    // Serves Spanish only while API_BIBLE_ID_RVR1960 is empty (bible-sync/versions.ts).
+    API_BIBLE_ID_RVR1909: optionalString,
     API_BIBLE_ID_KJV: optionalString,
     /** Public URL of the web panel, used in emails. */
     WEB_URL: optionalString.transform((value) => value ?? 'http://localhost:3000').pipe(z.url()),

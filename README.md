@@ -62,7 +62,7 @@ La clave vive solo en el `.env` del servidor. Con `API_BIBLE_KEY` puesta, este c
 pnpm --filter @bibleapp/api bible:list-bibles
 ```
 
-Copia los IDs a `API_BIBLE_ID_RVR1960` y `API_BIBLE_ID_KJV`. Sin clave, la sincronización queda registrada como omitida y la app muestra solo las referencias.
+Copia los IDs a `API_BIBLE_ID_RVR1960` y `API_BIBLE_ID_KJV`. Si la cuenta aún no tiene la RVR1960, pon la Reina Valera 1909 en `API_BIBLE_ID_RVR1909`: el español la usa, con su nombre, hasta que `API_BIBLE_ID_RVR1960` tenga valor. Sin clave, la sincronización queda registrada como omitida y la app muestra solo las referencias.
 
 En un teléfono físico, `localhost` apunta al propio teléfono. Crea `apps/mobile/.env` con la IP de tu computadora en la red local:
 

@@ -1,5 +1,4 @@
 import {
-  type BibleVersionCode,
   type Locale,
   MAX_PASSAGES_PER_READ,
   type PassageReadItem,
@@ -19,9 +18,6 @@ const DEVICE_ID_KEY = 'bibleapp.deviceId';
 /** Views shown offline, reported to FUMS once the device is back online. */
 const PENDING_VIEWS_KEY = 'fums:pendingViews';
 const MAX_PENDING_VIEWS = 1000;
-
-/** Bible version per study language (CLAUDE.md section 2). */
-export const VERSION_FOR_LOCALE: Record<Locale, BibleVersionCode> = { es: 'RVR1960', en: 'KJV' };
 
 /** Regenerated on every app launch, as FUMS expects one session id per session. */
 const sessionId = randomUUID();
@@ -44,15 +40,19 @@ type Api = <S extends z.ZodType>(
   options?: Omit<RequestOptions<S>, 'accessToken'>,
 ) => Promise<ClientResult<z.infer<S>>>;
 
-const passageKey = (version: BibleVersionCode, reference: string) =>
-  `passage:${version}:${reference}`;
+/** Saved per language: each item names the version the server answered with. */
+const passageKey = (language: Locale, reference: string) => `passage:${language}:${reference}`;
 
 /** Saves each available passage until 30 days after the server fetched it. */
-async function savePassages(userId: string, items: readonly PassageReadItem[]): Promise<void> {
+async function savePassages(
+  userId: string,
+  language: Locale,
+  items: readonly PassageReadItem[],
+): Promise<void> {
   for (const item of items) {
     if (!item.available) continue;
     const expiresAt = Date.parse(item.fetchedAt) + OFFLINE_MAX_AGE_MS;
-    await saveOffline(userId, passageKey(item.version, item.reference), item, expiresAt);
+    await saveOffline(userId, passageKey(language, item.reference), item, expiresAt);
   }
 }
 
@@ -60,13 +60,13 @@ async function savePassages(userId: string, items: readonly PassageReadItem[]): 
 async function fetchPassages(
   api: Api,
   references: readonly string[],
-  version: BibleVersionCode,
+  language: Locale,
 ): Promise<ClientResult<PassageReadItem[]>> {
   const items: PassageReadItem[] = [];
   for (let i = 0; i < references.length; i += MAX_PASSAGES_PER_READ) {
     const batch = references.slice(i, i + MAX_PASSAGES_PER_READ).join(',');
     const result = await api(
-      `/bible/passages?refs=${encodeURIComponent(batch)}&version=${version}`,
+      `/bible/passages?refs=${encodeURIComponent(batch)}&language=${language}`,
       { schema: passageReadResponseSchema },
     );
     if (!result.ok) return result;
@@ -80,11 +80,11 @@ export async function prefetchPassages(
   api: Api,
   userId: string,
   references: readonly string[],
-  version: BibleVersionCode,
+  language: Locale,
 ): Promise<boolean> {
   if (references.length === 0) return true;
-  const result = await fetchPassages(api, [...new Set(references)], version);
-  if (result.ok) await savePassages(userId, result.data);
+  const result = await fetchPassages(api, [...new Set(references)], language);
+  if (result.ok) await savePassages(userId, language, result.data);
   return result.ok;
 }
 
@@ -154,21 +154,20 @@ export function usePassages(references: readonly string[], locale: Locale): Pass
     }
     let cancelled = false;
     void (async () => {
-      const version = VERSION_FOR_LOCALE[locale];
       const refs = key.split(',');
-      const result = await fetchPassages(api, refs, version);
+      const result = await fetchPassages(api, refs, locale);
       let items: PassageReadItem[] = [];
       let fromDevice = false;
       if (result.ok) {
         items = result.data;
-        void savePassages(userId, items);
+        void savePassages(userId, locale, items);
       } else if (result.error.code === 'errors.network') {
         fromDevice = true;
         for (const reference of refs) {
           const saved = passageReadItemSchema.safeParse(
-            await readOffline(userId, passageKey(version, reference)),
+            await readOffline(userId, passageKey(locale, reference)),
           );
-          items.push(saved.success ? saved.data : { reference, version, available: false });
+          items.push(saved.success ? saved.data : { reference, version: null, available: false });
         }
       }
       if (cancelled) return;

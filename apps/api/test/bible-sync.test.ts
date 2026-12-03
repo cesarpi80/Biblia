@@ -6,7 +6,7 @@ import { QuotaGuard } from '../src/bible-sync/quota';
 import { readPassages } from '../src/bible-sync/reader';
 import { allPassagesProvider } from '../src/bible-sync/required-passages';
 import { BibleSyncService } from '../src/bible-sync/sync';
-import { ensureBibleVersions } from '../src/bible-sync/versions';
+import { type BibleVersionIds, ensureBibleVersions } from '../src/bible-sync/versions';
 import { createDb, type Db } from '../src/db';
 import { createFakeApiBible, createPassage, type FakeApiBible, noSleep } from './fake-api-bible';
 import { resetDb } from './helpers';
@@ -28,7 +28,11 @@ beforeEach(async () => {
 
 function makeSync(
   fake: FakeApiBible | null,
-  { hardLimit = 4500, now = NOW }: { hardLimit?: number; now?: Date } = {},
+  {
+    hardLimit = 4500,
+    now = NOW,
+    versionIds = VERSION_IDS,
+  }: { hardLimit?: number; now?: Date; versionIds?: BibleVersionIds } = {},
 ) {
   const quota = new QuotaGuard(db, hardLimit);
   const store = new PassageCacheStore(db);
@@ -48,7 +52,7 @@ function makeSync(
     quota,
     store,
     requiredPassages: allPassagesProvider,
-    versionIds: VERSION_IDS,
+    versionIds,
     now: () => now,
   });
   return { sync, quota, store };
@@ -204,11 +208,11 @@ describe('BibleSyncService', () => {
 
     expect(result.status).toBe('completed_with_errors');
     expect(failing.calls).toHaveLength(8); // 2 versions × (1 attempt + 3 retries)
-    const atDay29 = await readPassages(db, ['JHN.3.16'], 'RVR1960', NOW);
+    const atDay29 = await readPassages(db, ['JHN.3.16'], 'es', NOW);
     expect(atDay29[0]?.available).toBe(true);
 
     const justPast30 = new Date(fetchedAt.getTime() + daysToMs(30) + 1);
-    const atDay30 = await readPassages(db, ['JHN.3.16'], 'RVR1960', justPast30);
+    const atDay30 = await readPassages(db, ['JHN.3.16'], 'es', justPast30);
     expect(atDay30[0]).toEqual({ reference: 'JHN.3.16', version: 'RVR1960', available: false });
   });
 
@@ -225,5 +229,48 @@ describe('BibleSyncService', () => {
     expect(fake.calls.every((url) => url.pathname.endsWith('ROM.8.28'))).toBe(true);
     expect(await db.passageCache.count({ where: { passageId: other.id } })).toBe(0);
     expect(await cacheCount()).toBe(4);
+  });
+});
+
+describe('Spanish stand-in version (RVR1909)', () => {
+  it('serves Spanish with RVR1909 only while RVR1960 has no id', async () => {
+    const only1909 = await ensureBibleVersions(db, { RVR1909: 'bible-rvr09', KJV: 'bible-kjv' });
+    expect(only1909.map((version) => version.code).sort()).toEqual(['KJV', 'RVR1909']);
+
+    const both = await ensureBibleVersions(db, {
+      RVR1960: 'bible-rvr',
+      RVR1909: 'bible-rvr09',
+      KJV: 'bible-kjv',
+    });
+    expect(both.map((version) => version.code).sort()).toEqual(['KJV', 'RVR1960']);
+  });
+
+  it('names the version it serves and drops RVR1909 once RVR1960 arrives', async () => {
+    await createPassage(db, 'JHN.3.16');
+    const standIn = { RVR1909: 'bible-rvr09', KJV: 'bible-kjv' };
+    const first = createFakeApiBible();
+    await makeSync(first, { versionIds: standIn }).sync.run();
+    expect(first.calls.map((url) => url.pathname.split('/')[3]).sort()).toEqual([
+      'bible-kjv',
+      'bible-rvr09',
+    ]);
+    const [spanish] = await readPassages(db, ['JHN.3.16'], 'es', NOW);
+    expect(spanish).toMatchObject({ version: 'RVR1909', available: true });
+
+    const second = createFakeApiBible();
+    await makeSync(second, { versionIds: { ...standIn, RVR1960: 'bible-rvr' } }).sync.run();
+    // KJV is still fresh: only RVR1960 is fetched, and the RVR1909 copy is gone.
+    expect(second.calls.map((url) => url.pathname.split('/')[3])).toEqual(['bible-rvr']);
+    const rows = await db.passageCache.findMany({ include: { bibleVersion: true } });
+    expect(rows.map((row) => row.bibleVersion.code).sort()).toEqual(['KJV', 'RVR1960']);
+    const [after] = await readPassages(db, ['JHN.3.16'], 'es', NOW);
+    expect(after).toMatchObject({ version: 'RVR1960', available: true });
+  });
+
+  it('answers with no version when nothing serves the language', async () => {
+    await ensureBibleVersions(db, { KJV: 'bible-kjv' });
+    expect(await readPassages(db, ['JHN.3.16'], 'es', NOW)).toEqual([
+      { reference: 'JHN.3.16', version: null, available: false },
+    ]);
   });
 });

@@ -31,7 +31,11 @@ export function createBibleEngine(
     quota,
     store,
     requiredPassages: publishedSeriesPassagesProvider,
-    versionIds: { RVR1960: env.API_BIBLE_ID_RVR1960, KJV: env.API_BIBLE_ID_KJV },
+    versionIds: {
+      RVR1960: env.API_BIBLE_ID_RVR1960,
+      RVR1909: env.API_BIBLE_ID_RVR1909,
+      KJV: env.API_BIBLE_ID_KJV,
+    },
     ...(logger ? { logger } : {}),
   });
   return { quota, store, client, sync };

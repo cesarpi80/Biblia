@@ -25,7 +25,7 @@ import {
   readingTime,
   useMonthlyBook,
 } from '@/lib/monthly-book';
-import { usePassages, VERSION_FOR_LOCALE } from '@/lib/scripture';
+import { usePassages } from '@/lib/scripture';
 
 /** One daily reading of whole chapters, from our cache (never from API.Bible). */
 export default function MonthlyDayScreen() {
@@ -107,7 +107,6 @@ export default function MonthlyDayScreen() {
             reference={item.reference}
             item={passages.items.get(item.reference)}
             accent={colors.community.main}
-            version={VERSION_FOR_LOCALE[user.locale]}
           />
         ))
       )}

@@ -9,7 +9,7 @@ import { AppState } from 'react-native';
 import { useAuth, useCurrentUser } from './auth';
 import { saveOffline } from './offline';
 import { flushAnswers } from './pending';
-import { flushPendingViews, prefetchPassages, VERSION_FOR_LOCALE } from './scripture';
+import { flushPendingViews, prefetchPassages } from './scripture';
 
 /** Saved copies are refreshed at most this often while the app is in use. */
 const PREFETCH_EVERY_MS = 6 * 60 * 60 * 1000;
@@ -53,7 +53,7 @@ export function useOfflineSync(): void {
             await saveOffline(user.id, seriesPath(activeId), detail.data);
             const { series } = detail.data;
             const refs = series.days.flatMap((day) => day.blocks.flatMap((b) => b.passages));
-            await prefetchPassages(api, user.id, refs, VERSION_FOR_LOCALE[series.language]);
+            await prefetchPassages(api, user.id, refs, series.language);
           }
         }
 
@@ -66,13 +66,13 @@ export function useOfflineSync(): void {
             book?.days
               .filter((day) => day.segmentNumber === book.currentSegment)
               .flatMap((day) => day.chapters.map((item) => item.reference)) ?? [];
-          await prefetchPassages(api, user.id, refs, VERSION_FOR_LOCALE[user.locale]);
+          await prefetchPassages(api, user.id, refs, user.locale);
           if (book?.summary.available) {
             const summary = await api(SUMMARY_PATH, { schema: monthlySummaryResponseSchema });
             if (summary.ok) {
               await saveOffline(user.id, SUMMARY_PATH, summary.data);
               const keys = summary.data.blocks.flatMap((block) => block.passages);
-              await prefetchPassages(api, user.id, keys, VERSION_FOR_LOCALE[user.locale]);
+              await prefetchPassages(api, user.id, keys, user.locale);
             }
           }
         }

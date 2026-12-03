@@ -43,7 +43,7 @@ export const bibleRoutes: FastifyPluginAsyncZod<BibleRoutesOptions> = (app, deps
       schema: { querystring: passageReadQuerySchema, response: { 200: passageReadResponseSchema } },
     },
     async (request) => ({
-      items: await readPassages(deps.db, request.query.refs, request.query.version, deps.now()),
+      items: await readPassages(deps.db, request.query.refs, request.query.language, deps.now()),
     }),
   );
 

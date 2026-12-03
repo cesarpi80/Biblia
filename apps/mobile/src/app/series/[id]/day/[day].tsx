@@ -21,7 +21,7 @@ import type { ClientError } from '@/lib/api';
 import { useAuth, useCurrentUser } from '@/lib/auth';
 import { seriesPath } from '@/lib/offline-sync';
 import { pendingAnswer, queueAnswer } from '@/lib/pending';
-import { usePassages, VERSION_FOR_LOCALE } from '@/lib/scripture';
+import { usePassages } from '@/lib/scripture';
 import { trackColors } from '@/lib/theme';
 import { useApiData } from '@/lib/use-api-data';
 
@@ -90,7 +90,6 @@ export default function DayScreen() {
   }
 
   const accent = trackColors(series.track);
-  const version = VERSION_FOR_LOCALE[series.language];
   // The next day opens one calendar day later, but users may choose to go ahead.
   const isAhead =
     !day.completed &&
@@ -146,7 +145,6 @@ export default function DayScreen() {
             key={waiting.has(block.id) ? `${block.id}:waiting` : block.id}
             block={{ ...block, answer: waiting.get(block.id) ?? block.answer }}
             accent={accent}
-            version={version}
             passages={passages.items}
             onSaveAnswer={saveAnswer}
           />

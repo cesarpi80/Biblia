@@ -16,6 +16,7 @@ export const testEnv: Env = {
   API_BIBLE_KEY: 'test-key',
   API_BIBLE_BASE_URL: 'https://api-bible.test/v1',
   API_BIBLE_ID_RVR1960: 'test-rvr1960',
+  API_BIBLE_ID_RVR1909: undefined,
   API_BIBLE_ID_KJV: 'test-kjv',
   WEB_URL: 'http://panel.test',
   SMTP_HOST: undefined,

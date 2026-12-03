@@ -157,6 +157,7 @@ model RefreshToken {
 enum BibleVersionCode {
   RVR1960
   KJV
+  RVR1909
 }
 
 enum Testament {

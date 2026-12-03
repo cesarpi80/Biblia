@@ -1,4 +1,4 @@
-import { BIBLE_VERSION_CODES, type BibleUsageResponse, segmentOn } from '@bibleapp/shared';
+import { type BibleUsageResponse, LOCALES, segmentOn } from '@bibleapp/shared';
 import type { Db } from '../db';
 import type { PassageCacheStore } from './cache-store';
 import { MonthlyBookService, publishedSummaryPassages } from './monthly-book';
@@ -60,7 +60,7 @@ export async function bibleUsage(
     }
   }
 
-  const versionCount = activeVersions.length || BIBLE_VERSION_CODES.length;
+  const versionCount = activeVersions.length || LOCALES.length;
   const monthly = new MonthlyBookService(db);
   const plan = await monthly.plan(monthKey(now));
   const monthlyBookWorstCase = plan ? monthly.calls(plan, versionCount) : 0;

@@ -1,13 +1,18 @@
 import { z } from 'zod';
 import { passageRefSchema } from '../bible/reference';
+import { localeSchema } from '../enums';
 
-export const BIBLE_VERSION_CODES = ['RVR1960', 'KJV'] as const;
+/** RVR1909 stands in for RVR1960 until the API.Bible account has it (see apps/api versions.ts). */
+export const BIBLE_VERSION_CODES = ['RVR1960', 'RVR1909', 'KJV'] as const;
 export const bibleVersionCodeSchema = z.enum(BIBLE_VERSION_CODES);
 export type BibleVersionCode = z.infer<typeof bibleVersionCodeSchema>;
 
 export const MAX_PASSAGES_PER_READ = 50;
 
-/** `?refs=MAT.6.25-MAT.6.34,PSA.23.1-PSA.23.6&version=RVR1960` */
+/**
+ * `?refs=MAT.6.25-MAT.6.34,PSA.23.1-PSA.23.6&language=es`. The server answers
+ * in the version that serves that language; each item names it.
+ */
 export const passageReadQuerySchema = z.object({
   refs: z
     .string()
@@ -18,7 +23,7 @@ export const passageReadQuerySchema = z.object({
         .filter(Boolean),
     )
     .pipe(z.array(passageRefSchema).min(1).max(MAX_PASSAGES_PER_READ)),
-  version: bibleVersionCodeSchema,
+  language: localeSchema,
 });
 
 export const passageReadItemSchema = z.discriminatedUnion('available', [
@@ -35,7 +40,8 @@ export const passageReadItemSchema = z.discriminatedUnion('available', [
   }),
   z.object({
     reference: z.string(),
-    version: bibleVersionCodeSchema,
+    /** Null when no version serves the language yet. */
+    version: bibleVersionCodeSchema.nullable(),
     /** Not cached or older than 30 days: show only the reference. */
     available: z.literal(false),
   }),

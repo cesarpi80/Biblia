@@ -223,6 +223,8 @@ Con renovación cada 28 días, un pasaje puede pedirse dos veces en un mismo mes
 
 **Decidido por Cesar el 2026-11-30 (fase 4b):** el libro del mes se lee en lecturas diarias de capítulos completos (sin partir capítulos); un mes puede tener varios libros seguidos; el tiempo de lectura usa 180 palabras por minuto; el progreso se guarda en el servidor y da insignias; Cesar escribe un resumen de unos 5 minutos al final de cada mes.
 
+**Decidido por Cesar el 2026-12-03:** la cuenta de API.Bible no tiene la RVR1960; mientras se pide, el español usa la Reina Valera 1909 (`API_BIBLE_ID_RVR1909`), mostrada con su propio nombre. En cuanto `API_BIBLE_ID_RVR1960` tenga valor, el servidor deja de usar la 1909 y borra su caché. La KJV es `de4e12af7f28f599-02`.
+
 **Decidido por Cesar el 2026-11-30 (fase 5):** el piloto corre en un VPS con Docker (`deploy/`); la app usa el nombre provisional "Biblia Pinol" y un icono provisional; durante el piloto no hay servicios externos de reportes de errores, solo los registros del servidor y el botón "Enviar comentarios".
 
 ## 10. Panel web
@@ -338,6 +340,7 @@ JWT_REFRESH_SECRET=
 API_BIBLE_KEY=
 API_BIBLE_BASE_URL=
 API_BIBLE_ID_RVR1960=
+API_BIBLE_ID_RVR1909=
 API_BIBLE_ID_KJV=
 BIBLE_API_MONTHLY_HARD_LIMIT=4500
 S3_ENDPOINT=

@@ -98,10 +98,18 @@ export class PassageCacheStore {
     });
   }
 
-  /** Removes cached passages that no published series uses any more. */
+  /**
+   * Removes cached passages that no published series uses any more, and every
+   * copy of a version that is no longer active.
+   */
   async deleteUnused(requiredPassageIds: readonly string[]): Promise<number> {
     const { count } = await this.db.passageCache.deleteMany({
-      where: { passageId: { notIn: [...requiredPassageIds] } },
+      where: {
+        OR: [
+          { passageId: { notIn: [...requiredPassageIds] } },
+          { bibleVersion: { active: false } },
+        ],
+      },
     });
     return count;
   }

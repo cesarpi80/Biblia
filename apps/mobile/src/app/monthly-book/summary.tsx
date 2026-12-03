@@ -11,7 +11,7 @@ import { StudyBlockView } from '@/components/study/StudyBlockView';
 import { useCurrentUser } from '@/lib/auth';
 import { readingTime } from '@/lib/monthly-book';
 import { SUMMARY_PATH } from '@/lib/offline-sync';
-import { usePassages, VERSION_FOR_LOCALE } from '@/lib/scripture';
+import { usePassages } from '@/lib/scripture';
 import { useApiData } from '@/lib/use-api-data';
 
 /** End-of-month summary: the key points of the month's books, about 5 minutes. */
@@ -52,7 +52,6 @@ export default function MonthlySummaryScreen() {
           key={block.id}
           block={{ ...block, answer: null }}
           accent={colors.community}
-          version={VERSION_FOR_LOCALE[user.locale]}
           passages={passages.items}
           // Summary blocks never ask for answers.
           onSaveAnswer={() => Promise.resolve(false)}

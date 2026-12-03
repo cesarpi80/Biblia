@@ -63,7 +63,7 @@ describe('GET /bible/passages', () => {
 
     const response = await ctx.app.inject({
       method: 'GET',
-      url: '/bible/passages?refs=JHN.3.16,ROM.8.28,PSA.23.1-PSA.23.6&version=RVR1960',
+      url: '/bible/passages?refs=JHN.3.16,ROM.8.28,PSA.23.1-PSA.23.6&language=es',
       headers: { authorization: `Bearer ${token}` },
     });
 
@@ -87,7 +87,7 @@ describe('GET /bible/passages', () => {
     const token = await userWithRole(ctx, 'member');
     const response = await ctx.app.inject({
       method: 'GET',
-      url: '/bible/passages?refs=MAT.6&version=RVR1960',
+      url: '/bible/passages?refs=MAT.6&language=es',
       headers: { authorization: `Bearer ${token}` },
     });
     expect(response.statusCode).toBe(400);
@@ -97,7 +97,7 @@ describe('GET /bible/passages', () => {
   it('requires a signed-in user', async () => {
     const response = await ctx.app.inject({
       method: 'GET',
-      url: '/bible/passages?refs=JHN.3.16&version=KJV',
+      url: '/bible/passages?refs=JHN.3.16&language=en',
     });
     expect(response.statusCode).toBe(401);
   });
@@ -106,7 +106,7 @@ describe('GET /bible/passages', () => {
     const token = await userWithRole(ctx, role);
     const response = await ctx.app.inject({
       method: 'GET',
-      url: '/bible/passages?refs=JHN.3.16&version=KJV',
+      url: '/bible/passages?refs=JHN.3.16&language=en',
       headers: { authorization: `Bearer ${token}` },
     });
     expect(response.statusCode).toBe(200);

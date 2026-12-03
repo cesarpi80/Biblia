@@ -114,7 +114,10 @@ describe('book of the month in the bible cache', () => {
     const run = await ctx.db.bibleSyncRun.findUniqueOrThrow({ where: { id: result.runId } });
 
     expect(result.status).toBe('completed_with_errors');
-    expect(JSON.stringify(run.details)).toContain('PRO.16.1-PRO.16.33');
+    // Which chapter is left out depends on the fetch order; one per version is.
+    const details = run.details as { blockLimitSkipped?: string[] } | null;
+    const skipped = details?.blockLimitSkipped ?? [];
+    expect(skipped.map((item) => item.split(' ')[0]).sort()).toEqual(['KJV', 'RVR1960']);
     for (const size of (await store.maxBlockByVersion()).values()) {
       expect(size).toBeLessThanOrEqual(500);
     }
@@ -127,7 +130,7 @@ describe('book of the month in the bible cache', () => {
     clock = new Date('2026-12-02T12:00:00Z');
     const response = await ctx.app.inject({
       method: 'GET',
-      url: '/bible/passages?refs=JUD.1.1-JUD.1.25&version=RVR1960',
+      url: '/bible/passages?refs=JUD.1.1-JUD.1.25&language=es',
       headers: { authorization: `Bearer ${reader.token}` },
     });
     expect(response.json<{ items: { available: boolean }[] }>().items[0]?.available).toBe(false);
