@@ -4,18 +4,18 @@ Pasos para poner el servidor en un VPS, compilar la app y llevarla a TestFlight 
 
 ## 1. Lo que necesitas antes
 
-| Qué                               | Para qué                                                                                      |
-| --------------------------------- | --------------------------------------------------------------------------------------------- |
-| VPS Linux (Ubuntu 24.04)          | API, panel, PostgreSQL y respaldos. Mínimo 2 vCPU y 4 GB de RAM: las imágenes se compilan ahí |
-| Dominio con dos registros A       | `api.TUDOMINIO` y `panel.TUDOMINIO`, ambos a la IP del VPS                                    |
-| Cuenta de Apple Developer         | TestFlight (99 USD al año)                                                                    |
-| Cuenta de Google Play Console     | Prueba interna (25 USD, un solo pago)                                                         |
-| Cuenta de Expo                    | Compilaciones en la nube (EAS) y notificaciones push                                          |
-| Clave de API.Bible                | Textos bíblicos (solo va en el servidor)                                                      |
-| Cuenta SMTP                       | Correos de aprobación de iglesias                                                             |
-| Política de privacidad y términos | Publicados en una dirección web; la app y el panel los enlazan                                |
-| Correo para comentarios           | Recibe los comentarios de los probadores                                                      |
-| Almacenamiento S3 (opcional)      | Logos e imágenes de avisos                                                                    |
+| Qué                               | Para qué                                                                                                             |
+| --------------------------------- | -------------------------------------------------------------------------------------------------------------------- |
+| VPS Linux (Ubuntu 24.04)          | API, panel, PostgreSQL y respaldos. Mínimo 2 vCPU y 4 GB de RAM: las imágenes se compilan ahí                        |
+| Dominio con dos registros A       | `api.TUDOMINIO` y `panel.TUDOMINIO`, ambos a la IP del VPS                                                           |
+| Cuenta de Apple Developer         | TestFlight (99 USD al año)                                                                                           |
+| Cuenta de Google Play Console     | Prueba interna (25 USD, un solo pago)                                                                                |
+| Cuenta de Expo                    | Compilaciones en la nube (EAS) y notificaciones push                                                                 |
+| Clave de API.Bible                | Textos bíblicos (solo va en el servidor)                                                                             |
+| Cuenta SMTP                       | Correos de aprobación de iglesias                                                                                    |
+| Política de privacidad y términos | El panel los publica en `/privacy` y `/terms` (textos en `packages/shared/i18n`); van en `PRIVACY_URL` y `TERMS_URL` |
+| Correo para comentarios           | Recibe los comentarios de los probadores                                                                             |
+| Almacenamiento S3 (opcional)      | Logos e imágenes de avisos                                                                                           |
 
 ## 2. Servidor
 

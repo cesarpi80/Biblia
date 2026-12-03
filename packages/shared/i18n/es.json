@@ -733,5 +733,93 @@
     "feedbackSubject": "Comentarios sobre {{app}}",
     "feedbackBody": "Escribe aquí tus comentarios:",
     "version": "Versión {{version}}"
+  },
+  "legalPages": {
+    "updated": "Última actualización: {{date}}",
+    "contact": "Si tienes preguntas sobre este documento o quieres ejercer tus derechos, escríbenos a {{email}}.",
+    "privacy": {
+      "title": "Política de privacidad",
+      "intro": "Biblia Pinol es una app gratuita de estudios bíblicos y comunidad de iglesias, hecha por Pinol Software. No tiene anuncios, no vende datos y no rastrea lo que haces fuera de la app. Aquí explicamos qué datos guardamos, para qué y con quién se comparten.",
+      "sections": {
+        "data": {
+          "heading": "Datos que guardamos",
+          "body": "- Tu cuenta: correo, nombre, idioma, el camino que elegiste (Explorando o Creciendo) y tu contraseña, que se guarda transformada de forma que nadie puede leerla.\n- Tu iglesia y tu papel en ella (miembro, líder o pastor), si te unes a una.\n- Lo que escribes: respuestas de diario, peticiones de oración, solicitudes de contacto a una iglesia y reportes de contenido.\n- Tu actividad en la app: series iniciadas y terminadas, días completados, lecturas del libro del mes, rachas, insignias y la hora de tu recordatorio.\n- Datos técnicos: el permiso de notificaciones de tu teléfono, un identificador al azar creado por la app y la dirección IP en los registros del servidor."
+        },
+        "notCollected": {
+          "heading": "Lo que no hacemos",
+          "body": "No recogemos tu ubicación: el país de las líneas de ayuda sale de tu iglesia o de la región de tu teléfono. No usamos publicidad, rastreadores ni servicios de análisis de terceros. Solo contamos totales, como cuántas series se terminaron, sin ligarlos a personas. No vendemos ni rentamos datos."
+        },
+        "use": {
+          "heading": "Para qué los usamos",
+          "body": "Solo para que la app funcione: iniciar sesión, mostrar tus estudios y tu avance, conectar con tu iglesia, enviarte los recordatorios y avisos que activaste, moderar el contenido y proteger las cuentas (por ejemplo, limitar los intentos de inicio de sesión)."
+        },
+        "church": {
+          "heading": "Qué ve tu iglesia",
+          "body": "Si te unes a una iglesia, su pastor y sus líderes ven tu nombre y tu papel. Las peticiones de oración que publiques para la iglesia las ven sus miembros; si la marcas como anónima, no aparece tu nombre. Las peticiones solo para el pastor las ve únicamente el pastor. Tus respuestas de diario son privadas: nadie más las ve, ni tu pastor ni nosotros desde la app."
+        },
+        "sharing": {
+          "heading": "Con quién se comparten",
+          "body": "Usamos estos proveedores, solo para lo que se indica:\n- API.Bible, que nos da los textos bíblicos: recibe un reporte de cada lectura, como exige su licencia, con un identificador que no revela quién eres, el identificador al azar del teléfono y la sesión.\n- Expo, que entrega las notificaciones: recibe el permiso de notificaciones de tu teléfono y el texto de cada aviso.\n- YouTube: cuando reproduces una prédica, el video se ve con el reproductor de YouTube y se rige por sus propias reglas.\n- El proveedor de correo, para los correos de la cuenta y de aprobación de iglesias, y el de almacenamiento, para logos e imágenes de avisos.\n- El proveedor de servidores donde corre la app.\nNo compartimos datos con nadie más, salvo que la ley lo exija."
+        },
+        "security": {
+          "heading": "Seguridad",
+          "body": "Todo viaja cifrado (HTTPS). Las respuestas de diario y las peticiones solo para el pastor se guardan cifradas en el servidor. Hacemos una copia de respaldo diaria de la base de datos."
+        },
+        "retention": {
+          "heading": "Cuánto tiempo los guardamos y cómo borrarlos",
+          "body": "Guardamos tus datos mientras tengas una cuenta. Puedes borrarla cuando quieras desde la app, en Perfil → Borrar mi cuenta: se borran tu cuenta, tus respuestas, tus peticiones y tu progreso. Las copias de respaldo se conservan 14 días, así que en ese plazo tus datos desaparecen también de ellas. También puedes pedirnos por correo una copia de tus datos, una corrección o el borrado."
+        },
+        "minors": {
+          "heading": "Edad mínima",
+          "body": "La app es para personas de 13 años o más. Si sabemos que una cuenta es de alguien menor, la borramos."
+        },
+        "permissions": {
+          "heading": "Permisos del teléfono",
+          "body": "Las notificaciones solo se activan si las permites. El calendario solo se usa cuando tú pides agregar un evento de tu iglesia; la app no lee tus otros eventos."
+        },
+        "changes": {
+          "heading": "Cambios",
+          "body": "Si cambiamos esta política, lo avisaremos en la app y actualizaremos la fecha de arriba."
+        }
+      }
+    },
+    "terms": {
+      "title": "Términos de uso",
+      "intro": "Estos términos aplican a la app Biblia Pinol y a su panel web, hechos por Pinol Software. Al crear una cuenta los aceptas.",
+      "sections": {
+        "service": {
+          "heading": "El servicio",
+          "body": "La app ofrece estudios bíblicos por situación de vida y un espacio para la comunidad de cada iglesia. Es gratuita y sin fines comerciales: no tiene anuncios, compras ni funciones de pago. Está en etapa de prueba, así que puede cambiar, tener fallas o dejar de estar disponible por un tiempo."
+        },
+        "account": {
+          "heading": "Tu cuenta",
+          "body": "Debes tener 13 años o más. Usa datos verdaderos y cuida tu contraseña: eres responsable de lo que se haga con tu cuenta. Puedes borrarla cuando quieras desde Perfil → Borrar mi cuenta."
+        },
+        "conduct": {
+          "heading": "Cómo usarla",
+          "body": "No publiques contenido ilegal, ofensivo, violento, sexual, de acoso o que exponga datos de otras personas, ni uses la app para vender o hacer publicidad. Cualquier persona puede reportar contenido. El pastor de cada iglesia y el equipo de la app pueden ocultar contenido y suspender cuentas o iglesias que no cumplan estos términos."
+        },
+        "churches": {
+          "heading": "Iglesias",
+          "body": "Cada iglesia se revisa antes de activarse. Sus pastores y líderes son responsables de los avisos, eventos, series y enlaces que publican. Si una iglesia tiene un enlace de ofrendas, este abre su propia página: la app no procesa ni registra pagos."
+        },
+        "content": {
+          "heading": "Textos bíblicos y contenido",
+          "body": "Los textos bíblicos llegan por API.Bible y pertenecen a sus dueños; cada pantalla con versículos muestra su aviso de derechos. El resto del contenido de la app es de Pinol Software o de las iglesias que lo escriben. Lo que tú escribes sigue siendo tuyo; solo nos permites guardarlo y mostrarlo según tus opciones."
+        },
+        "help": {
+          "heading": "No sustituye la ayuda profesional",
+          "body": "Los estudios son acompañamiento espiritual. No reemplazan la atención médica, psicológica ni legal. Si tú u otra persona están en peligro, llama al número de emergencias de tu país o a una línea de ayuda."
+        },
+        "liability": {
+          "heading": "Responsabilidad",
+          "body": "Ofrecemos la app tal como está, sin garantías. En la medida que la ley lo permita, Pinol Software no es responsable de daños por usarla o por no poder usarla, ni del contenido que publican las iglesias o los usuarios."
+        },
+        "changes": {
+          "heading": "Cambios",
+          "body": "Podemos actualizar estos términos. Si el cambio es importante, lo avisaremos en la app. Si sigues usándola después del aviso, aceptas la nueva versión."
+        }
+      }
+    }
   }
 }
