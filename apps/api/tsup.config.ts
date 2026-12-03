@@ -8,6 +8,7 @@ export default defineConfig({
     seed: 'src/seed/run.ts',
     'list-bibles': 'src/bible-sync/list-bibles.ts',
     'promote-admin': 'src/admin/promote-cli.ts',
+    'publish-drafts': 'src/admin/publish-cli.ts',
   },
   format: ['esm'],
   target: 'node22',
