@@ -176,6 +176,8 @@ Los temas marcados como sensibles (por ejemplo pensamientos de hacerse daño, vi
 
 Cesar y un pastor revisor proveen el contenido. Crea el esquema, el editor y **una serie de ejemplo de 5 días sobre ansiedad en ambos caminos** usando solo referencias (los textos llegan por la API). Marca la serie de ejemplo como `draft`.
 
+**Decidido por Cesar el 2026-12-03:** Claude escribe las series iniciales de todos los temas que no son de crisis (duelo, deudas, matrimonio, soledad, trabajo, crianza y perdón), en los dos caminos y los dos idiomas, con el mismo formato que la de ansiedad (`apps/api/prisma/seed-data/<tema>-series.json`). Entran como `draft`; el pastor revisor las aprueba antes de publicarlas. `pnpm --filter @bibleapp/api seed:check` comprueba las reglas de la sección 7.
+
 ## 8. Servicio de sincronización bíblica
 
 Proceso programado en `/apps/api/src/bible-sync`.

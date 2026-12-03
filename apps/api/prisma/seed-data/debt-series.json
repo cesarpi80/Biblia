@@ -1,0 +1,1211 @@
+{
+  "topicSlug": "debt",
+  "series": [
+    {
+      "track": "exploring",
+      "title": {
+        "es": "Cuando las deudas te quitan el sueño",
+        "en": "When Debt Keeps You Up at Night"
+      },
+      "summary": {
+        "es": "Cinco días para mirar tus deudas de frente, sin culpas y sin fórmulas mágicas. Leerás historias antiguas de personas que también debían más de lo que podían pagar, y encontrarás pasos sencillos para salir del silencio, entender cómo llegaste aquí y empezar a avanzar con otras personas a tu lado. No necesitas creer nada de antemano; solo trae tu situación tal como está.",
+        "en": "Five days to face your debt honestly, without guilt and without magic formulas. You'll read ancient stories about people who also owed more than they could pay, and you'll find simple steps to break the silence, understand how you got here and start moving forward with others beside you. You don't need to believe anything first. Just bring your situation as it is."
+      },
+      "days": [
+        {
+          "title": { "es": "Salir del silencio", "en": "Breaking the Silence" },
+          "minutes": 10,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "Hay sobres que no abres y llamadas que dejas sonar. Cuando alguien te pregunta cómo van las cosas, cambias de tema. Tal vez ni siquiera tu familia sabe cuánto debes en realidad. Las deudas pesan, pero el secreto pesa todavía más."
+                },
+                "en": {
+                  "text": "There are envelopes you don't open and calls you let ring. When someone asks how things are going, you change the subject. Maybe not even your family knows how much you really owe. Debt is heavy, but keeping it secret is even heavier."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Una mujer acaba de quedar viuda y un acreedor amenaza con llevarse a sus dos hijos como pago. Fíjate en lo primero que hace y en lo que tenía en casa."
+                },
+                "en": {
+                  "intro": "A woman has just lost her husband, and a creditor is threatening to take her two sons as payment. Notice the first thing she does, and what she had at home."
+                }
+              },
+              "passages": ["2KI.4.1-2KI.4.7"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "La vergüenza crece en la oscuridad",
+                  "body": "Esta mujer no se endeudó por capricho: perdió a su esposo y, con él, el sustento de su casa. Aun así, el miedo era real. Lo primero que hizo fue contar su situación en voz alta, sin maquillarla. La ayuda llegó a través de algo pequeño que ya tenía y de vecinos que le prestaron lo que les sobraba. La vergüenza nos pide esconder el problema; la salida casi siempre empieza cuando alguien más se entera. Y algo importante: si la presión de las deudas te lleva a pensar en hacerte daño, busca hoy mismo ayuda profesional o habla con alguien de tu confianza. Tu vida vale mucho más que cualquier cifra."
+                },
+                "en": {
+                  "title": "Shame grows in the dark",
+                  "body": "This woman didn't fall into debt on a whim: she lost her husband and, with him, her family's income. Even so, the fear was real. The first thing she did was describe her situation out loud, without dressing it up. Help came through something small she already had and through neighbors who lent her what they could spare. Shame tells us to hide the problem; the way out almost always begins when someone else finds out. And one important thing: if the pressure of debt is leading you to think about hurting yourself, please reach out today to a professional or to someone you trust. Your life is worth far more than any number."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "choice",
+              "content": {
+                "es": {
+                  "question": "¿Qué es lo que más te pesa de tus deudas?",
+                  "options": [
+                    "El miedo a no poder pagar",
+                    "La vergüenza de que otros se enteren",
+                    "La tensión que causan en mi casa",
+                    "No saber por dónde empezar",
+                    "La sensación de que nunca voy a salir"
+                  ]
+                },
+                "en": {
+                  "question": "What weighs on you most about your debt?",
+                  "options": [
+                    "The fear of not being able to pay",
+                    "The shame of other people finding out",
+                    "The tension it causes at home",
+                    "Not knowing where to start",
+                    "The feeling that I'll never get out"
+                  ]
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "El poeta pide ayuda desde su necesidad y encuentra alivio en lugar de vergüenza; la mujer de la segunda historia había gastado todo en médicos y, aunque temblaba, se atrevió a contar lo que le pasaba. ¿Qué podría cambiar si dejaras de esconder tu situación?"
+                },
+                "en": {
+                  "question": "The poet asks for help out of his need and finds relief instead of shame; the woman in the second story had spent everything on doctors and, though she was trembling, dared to tell what had happened to her. What might change if you stopped hiding your situation?"
+                }
+              },
+              "passages": ["PSA.34.4-PSA.34.6", "MRK.5.25-MRK.5.34"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "Escribe lo que nunca le has dicho a nadie sobre tus deudas: cuánto debes, cómo te sientes y qué temes que pase. Nadie más va a leerlo."
+                },
+                "en": {
+                  "prompt": "Write down what you've never told anyone about your debt: how much you owe, how you feel and what you're afraid will happen. No one else will read it."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Hoy elige a una persona de confianza y cuéntale, aunque sea en una frase, que estás pasando por un momento difícil con el dinero. No tienes que dar todos los detalles; solo deja de cargarlo en secreto."
+                },
+                "en": {
+                  "text": "Today, choose one person you trust and tell them, even in a single sentence, that you're going through a hard time with money. You don't have to give every detail. Just stop carrying it in secret."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "memory",
+              "content": {
+                "es": {
+                  "intro": "Una invitación breve de Jesús, pensada justo para días como este. Practícala hasta poder decirla sin mirar."
+                },
+                "en": {
+                  "intro": "A short invitation from Jesus, meant for days exactly like this one. Practice it until you can say it without looking."
+                }
+              },
+              "passages": ["MAT.11.28-MAT.11.28"]
+            }
+          ]
+        },
+        {
+          "title": { "es": "Cómo llegamos hasta aquí", "en": "How Did We Get Here?" },
+          "minutes": 10,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "Una emergencia médica, un trabajo que se perdió, una tarjeta para terminar el mes y otra para pagar la primera. Casi nadie decide endeudarse de golpe; se llega poco a poco. Mirar el camino con honestidad, sin castigarte, es parte de encontrar la salida."
+                },
+                "en": {
+                  "text": "A medical emergency, a lost job, one credit card to get to the end of the month and another to pay off the first. Almost no one decides to go into debt all at once; you get there little by little. Looking honestly at the road, without beating yourself up, is part of finding the way out."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Hace unos dos mil quinientos años, en Jerusalén, familias enteras levantan la voz para quejarse. Fíjate en las razones por las que se endeudaron."
+                },
+                "en": {
+                  "intro": "About twenty-five hundred years ago in Jerusalem, whole families raise their voices in protest. Notice the reasons they fell into debt."
+                }
+              },
+              "passages": ["NEH.5.1-NEH.5.5"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "No siempre es tu culpa, pero sí es tu historia",
+                  "body": "Estas familias se endeudaron por el hambre, por impuestos que no podían pagar y por prestamistas que se aprovechaban de ellas. Muchas deudas nacen así: de emergencias o de situaciones injustas. Otras veces nacen de nuestras propias decisiones: comprar para sentirnos mejor, compararnos con otros o no planear. Casi siempre es una mezcla de todo. Distinguirlo no sirve para culparte, sino para saber qué puedes cambiar y qué culpa puedes soltar."
+                },
+                "en": {
+                  "title": "It's not always your fault, but it is your story",
+                  "body": "These families fell into debt because of hunger, taxes they couldn't pay and lenders who took advantage of them. A lot of debt starts that way: with emergencies or with unfair situations. Other times it starts with our own choices: buying things to feel better, comparing ourselves with others or not planning ahead. Usually it's a mix of everything. Telling them apart isn't about blaming yourself. It's about knowing what you can change and what guilt you can let go of."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "reveal",
+              "content": {
+                "es": {
+                  "question": "¿De qué sirve saber cómo empezaron mis deudas, si ya no puedo cambiar el pasado?",
+                  "answer": "Te ayuda a no repetir el mismo camino. Si la deuda vino de una emergencia, quizá necesitas un pequeño ahorro para la próxima. Si vino de gastos para llenar un vacío, vale la pena preguntarte qué estás buscando en realidad. Y si vino de una injusticia, puedes soltar una culpa que no te corresponde. Entender el origen convierte la vergüenza en información útil."
+                },
+                "en": {
+                  "question": "What's the point of knowing how my debt started, if I can't change the past?",
+                  "answer": "It helps you avoid going down the same road again. If the debt came from an emergency, maybe you need a small cushion of savings for the next one. If it came from spending to fill an empty space, it's worth asking what you're really looking for. And if it came from an injustice, you can let go of guilt that isn't yours to carry. Understanding where it started turns shame into useful information."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "El sabio describe cómo tener más no trae la calma que promete; Jesús cuenta la historia de un hombre que solo pensaba en hacer más espacio para guardar. ¿Has sentido que lo que tienes nunca alcanza? ¿De dónde crees que viene esa sensación?"
+                },
+                "en": {
+                  "question": "The sage describes how having more doesn't bring the calm it promises; Jesus tells the story of a man who only thought about making more room to store things. Have you ever felt that what you have is never enough? Where do you think that feeling comes from?"
+                }
+              },
+              "passages": ["ECC.5.10-ECC.5.12", "LUK.12.13-LUK.12.21"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "Elige tus deudas principales y escribe cómo empezó cada una. Junto a cada una anota si nació de una emergencia, de una injusticia o de una decisión que hoy tomarías de otra manera."
+                },
+                "en": {
+                  "prompt": "Pick your main debts and write down how each one started. Next to each, note whether it came from an emergency, an injustice or a decision you'd make differently today."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Haz una lista completa de lo que debes: a quién, cuánto, la tasa de interés, el pago mínimo y la fecha de vencimiento. Puede dar miedo verlo todo junto, pero un número claro asusta menos que una sombra."
+                },
+                "en": {
+                  "text": "Make a complete list of what you owe: to whom, how much, the interest rate, the minimum payment and the due date. It can be scary to see it all together, but a clear number is less frightening than a shadow."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "memory",
+              "content": {
+                "es": {
+                  "intro": "Un consejo antiguo para gente de campo que también sirve para tus cuentas de hoy."
+                },
+                "en": {
+                  "intro": "An ancient piece of advice for farmers that works just as well for your finances today."
+                }
+              },
+              "passages": ["PRO.27.23-PRO.27.23"]
+            }
+          ]
+        },
+        {
+          "title": { "es": "¿Cuánto es suficiente?", "en": "How Much Is Enough?" },
+          "minutes": 10,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "Abres el teléfono y ves el viaje de un amigo, la casa nueva de una compañera, la ropa que todos parecen tener. Sin darte cuenta, lo que tienes empieza a parecer poco. Muchas deudas no empiezan con una necesidad, sino con una comparación."
+                },
+                "en": {
+                  "text": "You open your phone and see a friend's vacation, a coworker's new house, the clothes everyone seems to have. Without realizing it, what you have starts to look like too little. A lot of debt doesn't start with a need; it starts with a comparison."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Un sabio antiguo observa por qué la gente se esfuerza tanto. Su conclusión es incómoda y sorprendentemente actual."
+                },
+                "en": {
+                  "intro": "An ancient sage looks at why people work so hard. His conclusion is uncomfortable and surprisingly current."
+                }
+              },
+              "passages": ["ECC.4.4-ECC.4.6"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "La comparación no tiene meta",
+                  "body": "El sabio descubre que buena parte del esfuerzo humano nace de querer lo que tiene el vecino, y concluye que eso deja a la gente vacía. Luego propone una alternativa sencilla: vivir con menos, pero en paz. Hoy la publicidad y las redes sociales están diseñadas para que sientas que siempre te falta algo. Aprender a decir «esto es suficiente» no es resignarse; es recuperar tu libertad."
+                },
+                "en": {
+                  "title": "Comparison has no finish line",
+                  "body": "The sage realizes that a lot of human effort comes from wanting what the neighbors have, and he concludes that it leaves people empty. Then he suggests a simple alternative: living with less, but in peace. Today, advertising and social media are designed to make you feel you're always missing something. Learning to say “this is enough” isn't giving up; it's getting your freedom back."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "choice",
+              "content": {
+                "es": {
+                  "question": "¿Qué te empuja más a gastar lo que no tienes?",
+                  "options": [
+                    "Lo que veo en redes sociales o en otras personas",
+                    "Querer darle lo mejor a mi familia",
+                    "Comprar para sentirme mejor en un mal día",
+                    "Ofertas y facilidades de pago",
+                    "Casi no me pasa; mis deudas vienen de otro lado"
+                  ]
+                },
+                "en": {
+                  "question": "What pushes you most to spend money you don't have?",
+                  "options": [
+                    "What I see on social media or in other people",
+                    "Wanting to give my family the best",
+                    "Shopping to feel better on a bad day",
+                    "Sales and easy payment plans",
+                    "That's rarely it; my debt comes from somewhere else"
+                  ]
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "Un sabio le pide a Dios no tener ni demasiado ni demasiado poco; Pablo cuenta que aprendió a estar en paz tanto con mucho como con poco. ¿Qué crees que hace falta para aprender algo así?"
+                },
+                "en": {
+                  "question": "One sage asks God for neither too much nor too little; Paul says he learned to be at peace whether he had a lot or very little. What do you think it takes to learn something like that?"
+                }
+              },
+              "passages": ["PRO.30.7-PRO.30.9", "PHP.4.11-PHP.4.13"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "Describe cómo sería para ti una vida «suficiente»: qué necesitas de verdad, qué te gustaría tener y qué podrías dejar ir sin perder nada importante."
+                },
+                "en": {
+                  "prompt": "Describe what an “enough” life would look like for you: what you truly need, what you'd like to have and what you could let go of without losing anything important."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Durante los próximos siete días, antes de cualquier compra que no sea necesaria, espera 24 horas. Si al día siguiente todavía la necesitas y cabe en tu presupuesto, adelante. Si te ayuda, deja de seguir por una semana las cuentas que más te hacen compararte."
+                },
+                "en": {
+                  "text": "For the next seven days, wait 24 hours before any purchase that isn't necessary. If you still need it the next day and it fits your budget, go ahead. If it helps, mute for a week the accounts that make you compare yourself the most."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "memory",
+              "content": {
+                "es": {
+                  "intro": "Un consejo sobre el dinero que termina con una promesa de compañía."
+                },
+                "en": {
+                  "intro": "A piece of advice about money that ends with a promise of company."
+                }
+              },
+              "passages": ["HEB.13.5-HEB.13.5"]
+            }
+          ]
+        },
+        {
+          "title": { "es": "Dar la cara", "en": "Facing It Head-On" },
+          "minutes": 11,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "Sabes que tienes un pago atrasado. Cada día que pasa sin llamar al banco o a quien le debes, el miedo crece, y los intereses también. Lo más difícil no es hacer la llamada; es decidir que hoy dejas de esconderte."
+                },
+                "en": {
+                  "text": "You know you're behind on a payment. Every day that goes by without calling the bank or the person you owe, the fear grows, and so does the interest. The hardest part isn't making the call; it's deciding that today you stop hiding."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Un padre aconseja a su hijo, que se comprometió a responder por la deuda de otra persona. Observa la urgencia de sus palabras."
+                },
+                "en": {
+                  "intro": "A father gives advice to his son, who has promised to cover someone else's debt. Notice the urgency in his words."
+                }
+              },
+              "passages": ["PRO.6.1-PRO.6.5"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "Ir y hablar",
+                  "body": "El consejo es directo: no esperes, no te escondas, ve en persona con humildad e insiste hasta encontrar una salida. Evitar a quien le debes casi nunca mejora las cosas, y muchos acreedores prefieren un plan de pagos realista a no recibir nada. Ser honesto sobre lo que sí puedes pagar, y cumplirlo, abre puertas que el silencio cierra. Hablar no es humillarte; es tomar el control de lo que sí está en tus manos."
+                },
+                "en": {
+                  "title": "Go and talk",
+                  "body": "The advice is direct: don't wait, don't hide, go in person with humility and keep at it until you find a way out. Avoiding the people you owe almost never makes things better, and many creditors would rather have a realistic payment plan than nothing at all. Being honest about what you actually can pay, and then doing it, opens doors that silence keeps shut. Talking isn't humiliating yourself. It's taking charge of what really is in your hands."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "reveal",
+              "content": {
+                "es": {
+                  "question": "¿Y si llamo y no me dan ninguna opción?",
+                  "answer": "Puede pasar, y no es un fracaso tuyo. Pide hablar con otra área, pregunta por planes de pago o por reestructurar la deuda, y anota fechas, nombres y acuerdos. También puedes buscar orientación gratuita en un servicio de asesoría de deudas sin fines de lucro o con una persona de confianza que sepa del tema. Y desconfía de quien te ofrezca dinero rápido y sin preguntas: los préstamos fáciles con intereses altos suelen convertir un problema en dos."
+                },
+                "en": {
+                  "question": "What if I call and they don't give me any options?",
+                  "answer": "That can happen, and it isn't your failure. Ask to speak with another department, ask about payment plans or restructuring the debt, and write down dates, names and agreements. You can also look for free guidance from a nonprofit debt counseling service or from someone you trust who knows about these things. And be wary of anyone offering fast money with no questions asked: easy loans with high interest usually turn one problem into two."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "El proverbio habla de ver el peligro a tiempo y protegerse; Jesús, al explicar lo que cuesta seguirlo, usa el ejemplo cotidiano de alguien que calcula el costo antes de construir. ¿Qué decisión de dinero necesita hoy ese tipo de cálculo?"
+                },
+                "en": {
+                  "question": "The proverb talks about seeing danger in time and taking cover; Jesus, explaining what it costs to follow him, uses the everyday example of someone who works out the cost before building. What money decision of yours needs that kind of thinking today?"
+                }
+              },
+              "passages": ["PRO.22.3-PRO.22.3", "LUK.14.28-LUK.14.30"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "Imagina la conversación con uno de tus acreedores. Escribe lo que le dirías: tu situación, lo que sí puedes pagar cada mes y lo que vas a pedirle."
+                },
+                "en": {
+                  "prompt": "Picture the conversation with one of your creditors. Write down what you'd say: your situation, what you actually can pay each month and what you're going to ask for."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Elige la deuda que más te preocupa y llama o escribe hoy para preguntar qué opciones de pago existen. Antes de llamar, ten a mano tu lista de deudas y una cifra mensual realista. Si hoy no logras nada, ya diste el paso más difícil."
+                },
+                "en": {
+                  "text": "Choose the debt that worries you most, and call or write today to ask what payment options are available. Before you call, have your list of debts and a realistic monthly amount in front of you. Even if nothing comes of it today, you've already taken the hardest step."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "memory",
+              "content": {
+                "es": {
+                  "intro": "Un proverbio sobre la diferencia entre planear con calma y decidir con prisa."
+                },
+                "en": {
+                  "intro": "A proverb about the difference between planning carefully and deciding in a hurry."
+                }
+              },
+              "passages": ["PRO.21.5-PRO.21.5"]
+            }
+          ]
+        },
+        {
+          "title": { "es": "Nadie sale solo", "en": "No One Gets Out Alone" },
+          "minutes": 11,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "Cuando las deudas aprietan, es fácil pensar que pedir ayuda es admitir que fracasaste. Pero mucha gente ha salido adelante gracias a un consejo a tiempo, a una familia que se organizó unida o a amigos que dieron una mano. Salir de las deudas casi nunca es un camino solitario."
+                },
+                "en": {
+                  "text": "When debt is squeezing you, it's easy to think that asking for help means admitting you've failed. But plenty of people have made it through thanks to good advice at the right time, a family that got organized together or friends who lent a hand. Getting out of debt is almost never a solo journey."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Nehemías, el líder de la ciudad, escucha las quejas que leíste hace unos días. Mira cómo reacciona ante quienes se aprovechaban de la necesidad ajena."
+                },
+                "en": {
+                  "intro": "Nehemiah, the city's leader, hears the complaints you read about a few days ago. Watch how he responds to those who were taking advantage of other people's need."
+                }
+              },
+              "passages": ["NEH.5.6-NEH.5.12"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "La injusticia no tiene la última palabra",
+                  "body": "Nehemías se indigna porque algunos se estaban aprovechando de la desesperación de sus vecinos con intereses abusivos. No le dice a la gente que se las arregle sola: reúne a todos y busca una solución en comunidad. La Biblia toma en serio el sufrimiento de quienes deben y no tolera que se abuse de ellos. Si tu deuda nació de un abuso, no exageras al sentir que no es justo. Y si necesitas ayuda, buscarla es sensato, no vergonzoso."
+                },
+                "en": {
+                  "title": "Injustice doesn't get the last word",
+                  "body": "Nehemiah is outraged because some people were taking advantage of their neighbors' desperation with abusive interest. He doesn't tell people to fend for themselves: he gathers everyone and looks for a solution together. The Bible takes the suffering of people in debt seriously and won't tolerate their being exploited. If your debt grew out of someone taking advantage of you, you're not exaggerating when you feel it's unfair. And if you need help, looking for it is wise, not shameful."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "choice",
+              "content": {
+                "es": {
+                  "question": "¿Qué tipo de ayuda te vendría mejor ahora?",
+                  "options": [
+                    "Alguien que me ayude a hacer un presupuesto",
+                    "Hablar con mi familia y organizarnos juntos",
+                    "Orientación gratuita de alguien que sepa de deudas",
+                    "Alguien que simplemente me escuche",
+                    "Prefiero esperar un poco antes de pedir ayuda"
+                  ]
+                },
+                "en": {
+                  "question": "What kind of help would serve you best right now?",
+                  "options": [
+                    "Someone to help me make a budget",
+                    "Talking with my family and getting organized together",
+                    "Free guidance from someone who knows about debt",
+                    "Someone who will simply listen",
+                    "I'd rather wait a little before asking for help"
+                  ]
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "La ley antigua pedía ser generosos con el vecino que pasaba necesidad; los primeros seguidores de Jesús compartían sus bienes para que a nadie le faltara lo básico. ¿Qué cambiaría si dejaras que otros te ayudaran, como tú ayudarías a alguien que quieres?"
+                },
+                "en": {
+                  "question": "The ancient law asked people to be generous with a neighbor in need; the first followers of Jesus shared what they owned so that no one went without the basics. What would change if you let others help you, the way you'd help someone you love?"
+                }
+              },
+              "passages": ["DEU.15.7-DEU.15.8", "ACT.4.32-ACT.4.35"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "¿Quién en tu vida podría ayudarte con tus deudas, ya sea con un consejo, con compañía o con orden? Escribe sus nombres y qué te gustaría pedirle a cada uno."
+                },
+                "en": {
+                  "prompt": "Who in your life could help you with your debt, whether with advice, company or getting organized? Write down their names and what you'd like to ask each of them."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Esta semana, siéntate con tu familia o con alguien de confianza y muéstrale tu lista de deudas. Hagan juntos un presupuesto sencillo: lo que entra, lo que sale y cuánto puede ir a las deudas cada mes. Si hace falta, busca un servicio de asesoría de deudas sin fines de lucro."
+                },
+                "en": {
+                  "text": "This week, sit down with your family or someone you trust and show them your list of debts. Make a simple budget together: what comes in, what goes out and how much can go toward debt each month. If you need to, look for a nonprofit debt counseling service."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "memory",
+              "content": {
+                "es": {
+                  "intro": "Un proverbio sobre la clase de amistad que se nota en los tiempos difíciles."
+                },
+                "en": {
+                  "intro": "A proverb about the kind of friendship that shows up in hard times."
+                }
+              },
+              "passages": ["PRO.17.17-PRO.17.17"]
+            },
+            {
+              "type": "connect",
+              "content": {
+                "es": {
+                  "text": "Llegaste al final de esta serie. Si te gustaría conversar con alguien sobre lo que estás viviendo con tus deudas o sobre las preguntas que surgieron estos días, podemos ponerte en contacto con una persona de una iglesia cercana. Sin compromiso, sin juicios y a tu ritmo."
+                },
+                "en": {
+                  "text": "You've reached the end of this series. If you'd like to talk with someone about what you're going through with your debt, or about the questions that came up these past few days, we can connect you with someone from a church near you. No pressure, no judgment, at your own pace."
+                }
+              },
+              "passages": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "track": "growing",
+      "title": {
+        "es": "Deudas: fidelidad y libertad en Cristo",
+        "en": "Debt: Faithfulness and Freedom in Christ"
+      },
+      "summary": {
+        "es": "Una serie de cinco días para creyentes que cargan con deudas. Veremos cómo la Escritura nos invita a traer la deuda a la luz delante de Dios, a examinar qué lugar ocupa el dinero en el corazón, a ser fieles en las decisiones pequeñas, a dar y recibir ayuda dentro de la comunidad de fe, y a vivir en la libertad que Cristo ofrece. Cada día termina con una oración sugerida.",
+        "en": "A five-day series for believers carrying debt. We'll see how Scripture invites us to bring our debt into the light before God, examine the place money holds in our hearts, be faithful in small decisions, give and receive help within the community of faith, and live in the freedom Christ offers. Each day ends with a suggested prayer."
+      },
+      "days": [
+        {
+          "title": { "es": "Traer la deuda a la luz", "en": "Bringing Debt Into the Light" },
+          "minutes": 10,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "Cantas los domingos, sirves en tu iglesia y oras por otros, pero nadie sabe que las deudas te quitan el sueño. Te preguntas si Dios estará decepcionado, y esa vergüenza te aleja justo de quien podría ayudarte. Hoy empezamos por llevar esa carga a la luz."
+                },
+                "en": {
+                  "text": "You sing on Sundays, serve at your church and pray for others, but no one knows that debt is keeping you up at night. You wonder whether God is disappointed in you, and that shame pulls you away from the very One who could help. Today we start by bringing that burden into the light."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "La viuda de un profeta queda endeudada y a punto de perder a sus hijos. Fíjate a quién acude, qué pregunta le hacen y qué papel tienen sus vecinos."
+                },
+                "en": {
+                  "intro": "The widow of a prophet is left in debt and about to lose her sons. Notice who she turns to, the question she's asked and the role her neighbors play."
+                }
+              },
+              "passages": ["2KI.4.1-2KI.4.7"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "Dios no mira hacia otro lado",
+                  "body": "La Biblia no esconde que hasta la familia de un profeta fiel podía quedar ahogada por las deudas. Endeudarse no significa necesariamente que hayas pecado o que Dios te haya abandonado. Observa también cómo actúa Dios aquí: empieza con lo poco que ella tenía, involucra a los vecinos y le pide pasos concretos de obediencia. Este relato no es una fórmula para esperar milagros financieros, sino el retrato de un Dios que se ocupa de los vulnerables. Y si la presión de las deudas te lleva a pensar en hacerte daño, busca hoy mismo ayuda profesional y habla con tu pastor o con alguien de confianza."
+                },
+                "en": {
+                  "title": "God doesn't look away",
+                  "body": "The Bible doesn't hide the fact that even the family of a faithful prophet could be crushed by debt. Being in debt doesn't necessarily mean you've sinned or that God has abandoned you. Notice, too, how God works here: he starts with the little she had, involves the neighbors and asks her to take concrete steps of obedience. This story isn't a formula for expecting financial miracles; it's a portrait of a God who cares for the vulnerable. And if the pressure of debt is leading you to think about hurting yourself, seek professional help today and talk to your pastor or someone you trust."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "reveal",
+              "content": {
+                "es": {
+                  "question": "¿Endeudarse es pecado?",
+                  "answer": "La Biblia no presenta toda deuda como pecado: la ley de Israel regulaba los préstamos y protegía a quien debía. Pero sí advierte que la deuda limita nuestra libertad, y nos llama a pagar lo que debemos con honestidad. Lo que puede ser pecado es la raíz: la codicia, el engaño o el descuido. Por eso no se trata de cargar culpa, sino de dejar que Dios examine el corazón y nos guíe hacia pasos sabios."
+                },
+                "en": {
+                  "question": "Is going into debt a sin?",
+                  "answer": "The Bible doesn't treat all debt as sin: Israel's law regulated lending and protected people who owed. But it does warn that debt limits our freedom, and it calls us to repay what we owe honestly. What can be sinful is the root: greed, deception or carelessness. So this isn't about piling on guilt; it's about letting God search our hearts and lead us toward wise steps."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "David describe cómo Dios lo sacó de un lugar del que no podía salir solo; Hebreos nos invita a acercarnos sin miedo a un Sumo Sacerdote que entiende nuestra debilidad. ¿Qué te impide llevarle a Dios tu situación financiera tal como está?"
+                },
+                "en": {
+                  "question": "David describes how God lifted him out of a place he couldn't climb out of on his own; Hebrews invites us to come without fear to a High Priest who understands our weakness. What keeps you from bringing your financial situation to God just as it is?"
+                }
+              },
+              "passages": ["PSA.40.1-PSA.40.3", "HEB.4.14-HEB.4.16"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "Escribe una oración honesta sobre tus deudas: cuánto debes, cómo te sientes y qué temes. Luego anota qué sabes del carácter de Dios que todavía puedes afirmar hoy."
+                },
+                "en": {
+                  "prompt": "Write an honest prayer about your debt: how much you owe, how you feel and what you fear. Then note what you know about God's character that you can still affirm today."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Hoy reúne tus estados de cuenta y haz una lista: a quién le debes, cuánto, con qué interés y para cuándo. Antes de empezar, ora brevemente y pídele a Dios valentía para mirar la realidad sin esconderte."
+                },
+                "en": {
+                  "text": "Today, gather your statements and make a list: who you owe, how much, at what interest rate and by when. Before you start, pray briefly and ask God for courage to look at reality without hiding."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "memory",
+              "content": {
+                "es": {
+                  "intro": "Estas palabras se escribieron entre las ruinas de Jerusalén. Sirven para empezar cada día, también cuando las cuentas no cuadran."
+                },
+                "en": {
+                  "intro": "These words were written among the ruins of Jerusalem. They're a good way to start each day, even when the numbers don't add up."
+                }
+              },
+              "passages": ["LAM.3.22-LAM.3.23"]
+            },
+            {
+              "type": "prayer",
+              "content": {
+                "es": {
+                  "text": "Padre, te traigo mis deudas tal como están, con las cifras que me asustan y la vergüenza que he callado. Tú ya lo sabes todo, y aun así me invitas a acercarme. Perdóname si he confiado más en el dinero que en ti, y libérame de la culpa que no me corresponde. Dame valentía para mirar mi realidad y sabiduría para dar el siguiente paso. Gracias porque tu misericordia es más grande que cualquier deuda. En el nombre de Jesús, amén."
+                },
+                "en": {
+                  "text": "Father, I bring you my debts just as they are, with the numbers that scare me and the shame I've kept quiet. You already know everything, and still you invite me to come close. Forgive me if I've trusted money more than you, and free me from guilt that isn't mine to carry. Give me courage to face my reality and wisdom to take the next step. Thank you that your mercy is bigger than any debt. In Jesus' name, amen."
+                }
+              },
+              "passages": []
+            }
+          ]
+        },
+        {
+          "title": { "es": "¿A quién sirve tu dinero?", "en": "Who Does Your Money Serve?" },
+          "minutes": 11,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "Si alguien revisara tus estados de cuenta de los últimos meses, ¿qué diría sobre lo que más te importa? La forma en que usamos el dinero revela lo que amamos, lo que tememos y en qué confiamos. A veces las deudas no son solo un problema de números, sino también de corazón."
+                },
+                "en": {
+                  "text": "If someone looked through your bank statements from the last few months, what would they say matters most to you? The way we use money reveals what we love, what we fear and what we trust. Sometimes debt isn't only a numbers problem; it's a heart problem too."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "En el Sermón del Monte, Jesús habla del dinero con una seriedad sorprendente. Fíjate en la relación que establece entre el tesoro y el corazón."
+                },
+                "en": {
+                  "intro": "In the Sermon on the Mount, Jesus talks about money with surprising seriousness. Notice the connection he draws between treasure and the heart."
+                }
+              },
+              "passages": ["MAT.6.19-MAT.6.24"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "El dinero quiere ser señor",
+                  "body": "Jesús no trata el dinero como algo neutral: lo presenta como un rival que compite por nuestra lealtad. No dice que el dinero sea malo, sino que no puede ocupar el lugar de Dios. Muchas deudas nacen de buscar en las cosas la seguridad, la identidad o la alegría que solo Dios da. Otras nacen de emergencias reales, y no todo se explica por el corazón. Pero vale la pena preguntarse con honestidad: ¿quién está dirigiendo mis decisiones de dinero?"
+                },
+                "en": {
+                  "title": "Money wants to be master",
+                  "body": "Jesus doesn't treat money as something neutral: he presents it as a rival competing for our loyalty. He isn't saying money is evil, but that it can't take God's place. A lot of debt comes from looking to things for the security, identity or joy that only God gives. Some comes from real emergencies, and not everything can be traced back to the heart. Still, it's worth asking honestly: who is directing my money decisions?"
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "choice",
+              "content": {
+                "es": {
+                  "question": "Cuando gastas más de lo que tienes, ¿qué buscas con más frecuencia?",
+                  "options": [
+                    "Seguridad: sentir que todo estará bien",
+                    "Aceptación: no quedarme atrás frente a otros",
+                    "Consuelo: sentirme mejor en un mal momento",
+                    "Darle lo mejor a mi familia",
+                    "No lo sé; quiero descubrirlo"
+                  ]
+                },
+                "en": {
+                  "question": "When you spend more than you have, what are you usually looking for?",
+                  "options": [
+                    "Security: feeling that everything will be okay",
+                    "Acceptance: not falling behind other people",
+                    "Comfort: feeling better in a bad moment",
+                    "Giving my family the best",
+                    "I don't know; I want to find out"
+                  ]
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Alguien le pide a Jesús que intervenga en un pleito de herencia. Jesús responde con la historia de un hombre que lo tenía todo planeado."
+                },
+                "en": {
+                  "intro": "Someone asks Jesus to step into an inheritance dispute. Jesus answers with the story of a man who had everything planned out."
+                }
+              },
+              "passages": ["LUK.12.13-LUK.12.21"]
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "Proverbios advierte que las riquezas pueden desaparecer de un momento a otro; Pablo le muestra a Timoteo los peligros de la codicia y el valor del contentamiento. ¿Dónde está buscando tu corazón la seguridad que solo Dios puede dar?"
+                },
+                "en": {
+                  "question": "Proverbs warns that wealth can vanish in an instant; Paul shows Timothy the dangers of greed and the value of contentment. Where is your heart looking for the security only God can give?"
+                }
+              },
+              "passages": ["PRO.23.4-PRO.23.5", "1TI.6.6-1TI.6.10"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "Revisa en qué gastaste el último mes. ¿Qué dicen esos gastos sobre lo que buscas y en qué confías? Escribe lo que descubras y lo que quieres entregarle a Dios."
+                },
+                "en": {
+                  "prompt": "Look at what you spent money on last month. What do those expenses say about what you're looking for and what you trust? Write down what you discover and what you want to hand over to God."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Esta semana, antes de cada compra que no sea necesaria, haz una pausa breve y pregúntate: «¿Estoy buscando en esto algo que solo Dios puede darme?». Anota lo que descubras. Si te ayuda, cancela una suscripción o un gasto fijo que ya no necesitas."
+                },
+                "en": {
+                  "text": "This week, before every purchase that isn't necessary, pause briefly and ask yourself, “Am I looking to this for something only God can give me?” Write down what you notice. If it helps, cancel a subscription or a regular expense you no longer need."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "prayer",
+              "content": {
+                "es": {
+                  "text": "Señor, tú conoces mi corazón mejor que yo. Me doy cuenta de que muchas veces he buscado en las cosas la seguridad y la paz que solo tú das. Perdóname por las veces en que el dinero ha dirigido mis decisiones más que tú. Rompe cualquier atadura que tenga con lo material y enséñame a encontrar mi contentamiento en ti. Quiero que tú seas mi Señor, también en mi manera de gastar. Ayúdame a valorar lo que dura para siempre. En el nombre de Jesús, amén."
+                },
+                "en": {
+                  "text": "Lord, you know my heart better than I do. I realize that I've often looked to things for the security and peace only you can give. Forgive me for the times money has directed my decisions more than you have. Break any hold that material things have on me, and teach me to find my contentment in you. I want you to be my Lord, in the way I spend too. Help me value what lasts forever. In Jesus' name, amen."
+                }
+              },
+              "passages": []
+            }
+          ]
+        },
+        {
+          "title": { "es": "Fidelidad en lo pequeño", "en": "Faithful in Small Things" },
+          "minutes": 10,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "Quisieras que Dios resolviera tus deudas de un solo golpe. Mientras tanto, los pagos siguen llegando y tú sigues esperando una salida extraordinaria. Pero muchas veces Dios obra a través de decisiones pequeñas, constantes y fieles, tomadas un día a la vez."
+                },
+                "en": {
+                  "text": "You wish God would wipe out your debt in one stroke. Meanwhile, the bills keep coming and you keep waiting for an extraordinary way out. But God often works through small, steady, faithful decisions, made one day at a time."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Un sabio nos invita a observar a un insecto pequeño que no necesita que nadie lo supervise."
+                },
+                "en": {
+                  "intro": "A sage invites us to watch a tiny creature that doesn't need anyone to supervise it."
+                }
+              },
+              "passages": ["PRO.6.6-PRO.6.8"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "Planear también es un acto de fe",
+                  "body": "La hormiga se prepara con tiempo: aprovecha la temporada buena para no quedar desprotegida en la difícil. La Biblia no enfrenta la fe con la planificación. Hacer un presupuesto, apartar algo para emergencias y pagar con orden no es desconfiar de Dios, sino administrar con cuidado lo que Él nos confía. Esto no significa que toda deuda venga de la pereza; muchas veces nace del dolor o de la injusticia. Pero desde donde estés, la fidelidad diaria es un camino de salida."
+                },
+                "en": {
+                  "title": "Planning is an act of faith too",
+                  "body": "The ant prepares ahead of time: it makes the most of the good season so it isn't left unprotected in the hard one. The Bible doesn't set faith against planning. Making a budget, setting something aside for emergencies and paying in an orderly way isn't distrusting God; it's carefully managing what he has entrusted to us. That doesn't mean all debt comes from laziness; often it comes from pain or injustice. But wherever you are, daily faithfulness is a way forward."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "reveal",
+              "content": {
+                "es": {
+                  "question": "¿Hacer un presupuesto no es confiar más en mí que en Dios?",
+                  "answer": "Depende de dónde pongas tu esperanza. Jesús mismo habló de quien calcula el costo antes de construir. Planear en oración reconoce que todo lo que tenemos viene de Dios y que le daremos cuentas. La falta de fe sería pensar que el plan nos salva; la sabiduría es usar el plan como herramienta mientras confiamos en Dios para lo que no controlamos."
+                },
+                "en": {
+                  "question": "Isn't making a budget trusting myself more than God?",
+                  "answer": "It depends on where you put your hope. Jesus himself talked about the person who works out the cost before building. Planning prayerfully acknowledges that everything we have comes from God and that we'll give him an account. Lack of faith would be thinking the plan saves us; wisdom is using the plan as a tool while we trust God with what we can't control."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Jesús conecta la manera en que manejamos el dinero con la confianza que Dios puede depositar en nosotros."
+                },
+                "en": {
+                  "intro": "Jesus connects the way we handle money with how much God can entrust to us."
+                }
+              },
+              "passages": ["LUK.16.10-LUK.16.12"]
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "Proverbios llama a no hacer esperar a otro por lo que le corresponde cuando tenemos cómo dárselo; Pablo enseña a cumplir nuestras obligaciones con todos. ¿Cómo se vería la integridad en tu relación con quienes te han prestado?"
+                },
+                "en": {
+                  "question": "Proverbs calls us not to make others wait for what is theirs when we have the means to give it; Paul teaches us to meet our obligations to everyone. What would integrity look like in your dealings with the people who have lent to you?"
+                }
+              },
+              "passages": ["PRO.3.27-PRO.3.28", "ROM.13.7-ROM.13.7"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "Escribe tus ingresos y tus gastos de un mes normal. ¿Dónde puedes ser más fiel en lo pequeño? ¿Qué gasto podrías reducir para avanzar con tus deudas?"
+                },
+                "en": {
+                  "prompt": "Write down your income and expenses for a typical month. Where can you be more faithful in small things? What expense could you cut back to make progress on your debt?"
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Haz hoy un presupuesto sencillo: lo que entra, lo indispensable y cuánto puede ir a las deudas. Luego llama o escribe a un acreedor para pedir un plan de pagos que sí puedas cumplir. Evita los préstamos rápidos con intereses altos; suelen empeorar el problema."
+                },
+                "en": {
+                  "text": "Make a simple budget today: what comes in, what's essential and how much can go toward debt. Then call or write to one creditor to ask for a payment plan you can actually keep. Stay away from quick loans with high interest; they usually make the problem worse."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "prayer",
+              "content": {
+                "es": {
+                  "text": "Señor, confieso que a veces espero una solución rápida y desprecio los pasos pequeños. Enséñame a ser fiel en lo poco: en cada compra, en cada pago y en cada conversación difícil. Dame disciplina para seguir un plan y humildad para pedir ayuda cuando no sepa qué hacer. Que mi trato con quienes me han prestado refleje tu honestidad. Y cuando el camino sea largo, sostenme con tu paciencia. En el nombre de Jesús, amén."
+                },
+                "en": {
+                  "text": "Lord, I confess that sometimes I wait for a quick fix and look down on small steps. Teach me to be faithful in little things: in every purchase, every payment and every hard conversation. Give me discipline to follow a plan and humility to ask for help when I don't know what to do. May the way I treat the people who have lent to me reflect your honesty. And when the road is long, hold me up with your patience. In Jesus' name, amen."
+                }
+              },
+              "passages": []
+            }
+          ]
+        },
+        {
+          "title": { "es": "Una comunidad que levanta", "en": "A Community That Lifts Up" },
+          "minutes": 11,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "En la iglesia oramos por enfermos y por trabajos, pero casi nunca hablamos de deudas. Muchas personas luchan en silencio con el mismo problema, sentadas a pocas filas de distancia. Dios diseñó a su pueblo para que nadie cargue solo, tampoco con el dinero."
+                },
+                "en": {
+                  "text": "At church we pray for the sick and for people looking for work, but we almost never talk about debt. Many people are struggling silently with the same problem, sitting just a few rows away. God designed his people so that no one carries their load alone, and that includes money."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Familias del pueblo de Dios estaban perdiendo sus tierras, y hasta a sus hijos, por las deudas, mientras otros cobraban intereses. Mira cómo responde Nehemías."
+                },
+                "en": {
+                  "intro": "Families among God's people were losing their land, and even their children, to debt while others charged them interest. Watch how Nehemiah responds."
+                }
+              },
+              "passages": ["NEH.5.6-NEH.5.12"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "Justicia y misericordia en el pueblo de Dios",
+                  "body": "Nehemías no trata la crisis como un asunto privado de cada familia. Confronta a quienes se aprovechaban, les recuerda que viven delante de Dios y lleva al pueblo a un compromiso concreto. Para Dios, la manera en que su pueblo trata a quien debe es un asunto espiritual. Esto nos desafía en dos direcciones: a no aprovecharnos jamás de la necesidad de otros, y a no esconder la nuestra por orgullo. La iglesia es un lugar para dar ayuda y también para recibirla."
+                },
+                "en": {
+                  "title": "Justice and mercy among God's people",
+                  "body": "Nehemiah doesn't treat the crisis as each family's private business. He confronts those who were taking advantage, reminds them that they live before God and leads the people to a concrete commitment. To God, the way his people treat those in debt is a spiritual matter. That challenges us in two directions: never to take advantage of someone else's need, and never to hide our own out of pride. The church is a place to give help and also to receive it."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "reveal",
+              "content": {
+                "es": {
+                  "question": "¿Por qué nos cuesta tanto pedir ayuda con el dinero a otros creyentes?",
+                  "answer": "Porque el dinero toca nuestro orgullo y nuestra imagen. Tememos que nos juzguen o que piensen que fuimos irresponsables. Pero en el cuerpo de Cristo nadie es autosuficiente: hoy uno da y mañana recibe. Pedir ayuda no siempre significa pedir dinero; puede ser un consejo, compañía para revisar los números u oración constante. Recibir con humildad también es una forma de obediencia."
+                },
+                "en": {
+                  "question": "Why is it so hard to ask other believers for help with money?",
+                  "answer": "Because money touches our pride and our image. We're afraid people will judge us or think we've been irresponsible. But in the body of Christ no one is self-sufficient: today one person gives and tomorrow they receive. Asking for help doesn't always mean asking for money; it can mean advice, someone to sit with you and go over the numbers, or steady prayer. Receiving with humility is a form of obedience too."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "En el desierto, Dios repartió el maná de una manera que alcanzaba para cada familia; Pablo recuerda esa historia para animar a las iglesias a compartir según sus posibilidades. ¿Qué tienes hoy para dar y qué necesitas recibir?"
+                },
+                "en": {
+                  "question": "In the wilderness, God provided manna in a way that was enough for every family; Paul recalls that story to encourage the churches to share as they were able. What do you have to give today, and what do you need to receive?"
+                }
+              },
+              "passages": ["EXO.16.16-EXO.16.18", "2CO.8.13-2CO.8.15"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "Escribe con quién de tu iglesia podrías hablar de tu situación financiera. Luego piensa: ¿hay alguien a quien tú podrías ayudar con un consejo, con tiempo o con compañía?"
+                },
+                "en": {
+                  "prompt": "Write down who at your church you could talk to about your financial situation. Then think: is there someone you could help with advice, time or company?"
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Esta semana, habla con tu pastor o con un creyente maduro de confianza sobre tus deudas, y pídele que ore contigo y te acompañe en tu plan. También puedes enviar una petición de oración desde Mi iglesia. Si necesitas orientación más técnica, busca un servicio de asesoría de deudas sin fines de lucro."
+                },
+                "en": {
+                  "text": "This week, talk about your debt with your pastor or a mature believer you trust, and ask them to pray with you and walk alongside you in your plan. You can also send a prayer request from My Church. If you need more technical guidance, look for a nonprofit debt counseling service."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "memory",
+              "content": {
+                "es": {
+                  "intro": "Pablo resume en una frase cómo vive una comunidad que sigue a Cristo."
+                },
+                "en": {
+                  "intro": "Paul sums up in a single sentence how a community that follows Christ lives."
+                }
+              },
+              "passages": ["GAL.6.2-GAL.6.2"]
+            },
+            {
+              "type": "prayer",
+              "content": {
+                "es": {
+                  "text": "Padre, gracias porque me hiciste parte de una familia. Perdóname por el orgullo que me lleva a esconder mis luchas, y también por las veces que no he visto la necesidad de otros. Dame humildad para pedir ayuda y generosidad para darla. Levanta en mi iglesia personas que acompañen con sabiduría a quienes sufren por las deudas. Que nuestra comunidad sea un lugar donde nadie tenga que esconderse. En el nombre de Jesús, amén."
+                },
+                "en": {
+                  "text": "Father, thank you for making me part of a family. Forgive me for the pride that makes me hide my struggles, and for the times I haven't noticed the needs of others. Give me humility to ask for help and generosity to offer it. Raise up people in my church who will wisely walk alongside those who are suffering under debt. May our community be a place where no one has to hide. In Jesus' name, amen."
+                }
+              },
+              "passages": []
+            }
+          ]
+        },
+        {
+          "title": { "es": "Libres para amar", "en": "Free to Love" },
+          "minutes": 11,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "Tal vez ya imaginaste el día en que hagas el último pago: el alivio, la libertad, el espacio para respirar. Vale la pena trabajar por ese día. Pero hay una libertad más profunda que no depende de tener el saldo en cero, y está disponible desde hoy."
+                },
+                "en": {
+                  "text": "Maybe you've already pictured the day you make your last payment: the relief, the freedom, the room to breathe. That day is worth working toward. But there's a deeper freedom that doesn't depend on a zero balance, and it's available starting today."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Zaqueo era rico, pero su riqueza venía en parte de cobrarle de más a su propio pueblo. Fíjate en qué ocurre primero: el cambio de Zaqueo o la iniciativa de Jesús."
+                },
+                "en": {
+                  "intro": "Zacchaeus was rich, but some of his wealth came from overcharging his own people. Notice what comes first: Zacchaeus's change or Jesus' initiative."
+                }
+              },
+              "passages": ["LUK.19.1-LUK.19.10"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "La gracia cambia nuestra relación con el dinero",
+                  "body": "Jesús no le exige a Zaqueo que cambie para recibirlo; se invita a su casa cuando todos lo despreciaban. Y fue esa gracia la que le abrió las manos: de pronto quiso dar y reparar el daño que había hecho. La verdadera libertad no empieza cuando el dinero sobra, sino cuando deja de gobernarnos. Quien ha sido amado así puede administrar, pagar y compartir desde la gratitud y no desde el miedo."
+                },
+                "en": {
+                  "title": "Grace changes our relationship with money",
+                  "body": "Jesus doesn't demand that Zacchaeus change before he'll accept him; he invites himself to his house while everyone else despised him. And it was that grace that opened his hands: suddenly he wanted to give and to repair the harm he had done. Real freedom doesn't begin when there's money to spare; it begins when money stops ruling us. Someone who has been loved like that can manage, repay and share out of gratitude instead of fear."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "reveal",
+              "content": {
+                "es": {
+                  "question": "Si en Cristo mi deuda con Dios fue perdonada, ¿todavía debo pagar mis deudas de dinero?",
+                  "answer": "Sí. El perdón de Dios no anula los compromisos que hicimos con otras personas; más bien nos da un motivo nuevo para cumplirlos. Zaqueo no usó la gracia como excusa, sino como impulso para hacer lo correcto. A la vez, la gracia te libera de la vergüenza y de creer que tu valor depende de tu saldo. Pagas tus deudas como alguien amado, no como alguien condenado."
+                },
+                "en": {
+                  "question": "If my debt to God has been forgiven in Christ, do I still need to pay my financial debts?",
+                  "answer": "Yes. God's forgiveness doesn't cancel the commitments we've made to other people; instead it gives us a new reason to keep them. Zacchaeus didn't use grace as an excuse but as a push to do what was right. At the same time, grace frees you from shame and from believing your worth depends on your balance. You pay your debts as someone who is loved, not as someone who is condemned."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "La ley de Israel incluía un año de liberación de deudas; en la parábola, un rey perdona a su siervo una deuda imposible de pagar. ¿Qué te dicen estos textos sobre el corazón de Dios hacia quienes deben?"
+                },
+                "en": {
+                  "question": "Israel's law included a year when debts were released; in the parable, a king forgives his servant a debt that could never be repaid. What do these texts tell you about God's heart toward people in debt?"
+                }
+              },
+              "passages": ["DEU.15.1-DEU.15.2", "MAT.18.23-MAT.18.27"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "Describe cómo sería vivir libre del dominio del dinero, aunque todavía tengas deudas. ¿Qué cambiaría en tus decisiones, en tu ánimo y en tu manera de tratar a otros?"
+                },
+                "en": {
+                  "prompt": "Describe what it would look like to live free from money's control, even while you still have debt. What would change in your decisions, your mood and the way you treat others?"
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Repasa tu plan: tu lista de deudas, tu presupuesto y las conversaciones pendientes. Elige la deuda que vas a atacar primero y ponle una fecha meta. Luego busca una manera pequeña de servir a alguien esta semana con tu tiempo o tu atención, como recordatorio de que el dinero ya no es tu dueño."
+                },
+                "en": {
+                  "text": "Review your plan: your list of debts, your budget and the conversations you still need to have. Choose the debt you'll tackle first and give it a target date. Then find a small way to serve someone this week with your time or attention, as a reminder that money is no longer your master."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "memory",
+              "content": {
+                "es": {
+                  "intro": "Pablo habla de un tipo de deuda que nunca termina de pagarse y que vale la pena tener siempre. Guárdala al cerrar esta serie."
+                },
+                "en": {
+                  "intro": "Paul talks about one kind of debt that's never fully paid off and is always worth having. Hold on to it as you close this series."
+                }
+              },
+              "passages": ["ROM.13.8-ROM.13.8"]
+            },
+            {
+              "type": "prayer",
+              "content": {
+                "es": {
+                  "text": "Señor Jesús, gracias porque en la cruz pagaste la deuda que yo nunca habría podido saldar. Tu gracia me alcanzó antes de que yo cambiara, como alcanzó a Zaqueo. Libérame del dominio del dinero, del miedo y de la vergüenza. Dame constancia para cumplir mis compromisos y alegría para servir a otros mientras avanzo. Que mi vida sea una respuesta agradecida a tu amor, y que mucho antes de hacer el último pago, mi corazón ya sea libre en ti. Amén."
+                },
+                "en": {
+                  "text": "Lord Jesus, thank you that on the cross you paid the debt I could never have settled. Your grace reached me before I changed, just as it reached Zacchaeus. Free me from the grip of money, from fear and from shame. Give me perseverance to keep my commitments and joy in serving others as I move forward. May my life be a grateful response to your love, and long before I make my last payment, may my heart already be free in you. Amen."
+                }
+              },
+              "passages": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

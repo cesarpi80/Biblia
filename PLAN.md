@@ -141,6 +141,7 @@ Pedida por Cesar el 2026-11-30 para que la gente lea guiada día a día.
 | Español sin RVR1960     | La cuenta de API.Bible no tiene la RVR1960: el español usa la Reina Valera 1909 (`API_BIBLE_ID_RVR1909`) con su nombre real hasta que la aprueben; con `API_BIBLE_ID_RVR1960` puesto, la 1909 se apaga y su caché se borra | Confirmada por Cesar |
 | Servidor compartido     | El VPS de reloj: su Caddy en Docker atiende `biblia.lmxt.app` y `api.biblia.lmxt.app`; las imágenes se compilan fuera del VPS                                                                                              | Confirmada por Cesar |
 | Recordatorio diario     | Encendido a las 08:00 hora local para todos; se cambia o se apaga en Perfil. El permiso se pide una vez al abrir la app                                                                                                    | Confirmada por Cesar |
+| Series iniciales        | Claude escribe las de los 7 temas que no son de crisis, en borrador; el pastor revisor las aprueba antes de publicar                                                                                                       | Confirmada por Cesar |
 
 ## Puntos abiertos detectados en `CLAUDE.md`
 

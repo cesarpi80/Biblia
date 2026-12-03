@@ -1,0 +1,1289 @@
+{
+  "topicSlug": "work",
+  "series": [
+    {
+      "track": "exploring",
+      "title": {
+        "es": "Cuando el trabajo te pesa",
+        "en": "When Work Weighs You Down"
+      },
+      "summary": {
+        "es": "Cinco días para mirar con honestidad tu relación con el trabajo: el agotamiento, la falta de sentido, los jefes difíciles, el desempleo y la dificultad para detenerte. Leerás textos antiguos que hablan del trabajo con una franqueza sorprendente y encontrarás pasos concretos para cada día. No necesitas creer nada de antemano; solo trae tu cansancio y tus preguntas.",
+        "en": "Five days to take an honest look at your relationship with work: exhaustion, a lack of meaning, difficult bosses, unemployment and how hard it is to stop. You'll read ancient texts that talk about work with surprising frankness, and you'll find practical steps for each day. You don't need to believe anything first. Just bring your weariness and your questions."
+      },
+      "days": [
+        {
+          "title": { "es": "Cuando ya no puedes más", "en": "Running on Empty" },
+          "minutes": 10,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "Suena la alarma y lo primero que sientes es un peso en el pecho. Respondes correos en la cena, piensas en pendientes el fin de semana y el domingo por la tarde ya te invade la angustia del lunes. Descansas, pero no te recuperas. Si te suena conocido, no eres la única persona que lo vive."
+                },
+                "en": {
+                  "text": "The alarm goes off and the first thing you feel is a weight on your chest. You answer emails over dinner, think about your to-do list all weekend, and by Sunday afternoon the Monday dread has already set in. You rest, but you don't recover. If that sounds familiar, you're not the only one."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Quien escribió esto fue un hombre que lo tenía casi todo: riqueza, proyectos y fama. Aun así, fíjate en lo que dice sobre su trabajo y sus noches."
+                },
+                "en": {
+                  "intro": "The person who wrote this had almost everything: wealth, projects and fame. Even so, notice what he says about his work and his nights."
+                }
+              },
+              "passages": ["ECC.2.20-ECC.2.23"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "Un cansancio que el fin de semana no quita",
+                  "body": "Este autor antiguo describe algo que hoy llamaríamos desgaste profundo: trabajar mucho, pensar en el trabajo todo el tiempo y no encontrar descanso ni siquiera de noche. Lo sorprendente es que la Biblia no lo esconde ni lo maquilla. El agotamiento no es pereza ni falta de carácter; muchas veces es la señal de que llevas demasiado tiempo cargando más de lo que una persona puede sostener. Y algo importante: si el cansancio se convierte en desesperanza, si ya no le encuentras sentido a nada o tienes pensamientos de hacerte daño, busca hoy mismo ayuda médica o profesional y habla con alguien de tu confianza. Pedir ayuda no es rendirse."
+                },
+                "en": {
+                  "title": "A tiredness the weekend doesn't fix",
+                  "body": "This ancient writer describes something we'd call burnout today: working hard, thinking about work all the time, and not finding rest even at night. What's surprising is that the Bible doesn't hide this or dress it up. Exhaustion isn't laziness or a character flaw; it's often a sign that you've been carrying more than one person can hold for far too long. And one important thing: if your exhaustion turns into hopelessness, if nothing seems to matter anymore or you're having thoughts of hurting yourself, please reach out today to a doctor or a professional and talk to someone you trust. Asking for help isn't giving up."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "choice",
+              "content": {
+                "es": {
+                  "question": "¿Qué es lo que más te desgasta del trabajo en este momento?",
+                  "options": [
+                    "La cantidad: hay más tareas que horas",
+                    "Las personas: un jefe o compañeros difíciles",
+                    "La incertidumbre: no sé si mi empleo es estable",
+                    "El sentido: no sé para qué hago lo que hago",
+                    "No poder desconectarme nunca"
+                  ]
+                },
+                "en": {
+                  "question": "What wears you down most about work right now?",
+                  "options": [
+                    "The amount: more tasks than hours",
+                    "The people: a difficult boss or coworkers",
+                    "The uncertainty: I don't know if my job is secure",
+                    "The meaning: I don't know why I do what I do",
+                    "Never being able to switch off"
+                  ]
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Jesús le habla a gente común, muchas veces agotada por el trabajo del campo y por cargas que otros le ponían encima. Fíjate en la imagen del yugo, la pieza de madera con la que dos animales jalaban juntos."
+                },
+                "en": {
+                  "intro": "Jesus is speaking to ordinary people, often worn out by farm work and by burdens others piled on them. Notice the image of the yoke, the wooden beam that let two animals pull together."
+                }
+              },
+              "passages": ["MAT.11.28-MAT.11.30"]
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "El poema habla de madrugar y desvelarse sin lograr nada; en el otro texto, Jesús ve que sus amigos ni siquiera tienen tiempo para comer y se los lleva a un lugar tranquilo. ¿Qué significaría para ti apartarte un rato esta semana?"
+                },
+                "en": {
+                  "question": "The poem talks about getting up early and staying up late with nothing to show for it; in the other text, Jesus sees that his friends don't even have time to eat and takes them somewhere quiet. What would stepping away for a while look like for you this week?"
+                }
+              },
+              "passages": ["PSA.127.1-PSA.127.2", "MRK.6.30-MRK.6.32"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "¿Cuándo fue la última vez que te sentiste realmente descansado? ¿Qué ha cambiado desde entonces? Escríbelo con honestidad; nadie más va a leerlo."
+                },
+                "en": {
+                  "prompt": "When was the last time you felt truly rested? What has changed since then? Write it honestly. No one else will read it."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Toma hoy un descanso de verdad: quince minutos lejos de la pantalla y del teléfono. Sal a caminar, come sin trabajar al mismo tiempo o simplemente siéntate en silencio. No es tiempo perdido; es parte de cuidarte."
+                },
+                "en": {
+                  "text": "Take a real break today: fifteen minutes away from your screen and your phone. Go for a walk, eat without working at the same time, or just sit quietly. It isn't wasted time; it's part of taking care of yourself."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "memory",
+              "content": {
+                "es": {
+                  "intro": "Una promesa que Dios le hizo a Moisés, un líder agotado de guiar a un pueblo difícil. Habla de compañía y de descanso."
+                },
+                "en": {
+                  "intro": "A promise God made to Moses, a leader worn out from guiding a difficult people. It's about company and rest."
+                }
+              },
+              "passages": ["EXO.33.14-EXO.33.14"]
+            }
+          ]
+        },
+        {
+          "title": { "es": "¿Para qué trabajo?", "en": "What Is My Work For?" },
+          "minutes": 10,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "Llenas la misma hoja de cálculo, atiendes al mismo tipo de cliente, limpias lo que mañana volverá a ensuciarse. A veces te preguntas si lo que haces le importa a alguien. Trabajas para pagar las cuentas, y las cuentas llegan para que sigas trabajando."
+                },
+                "en": {
+                  "text": "You fill in the same spreadsheet, deal with the same kind of customer, clean what will be dirty again tomorrow. Sometimes you wonder whether what you do matters to anyone. You work to pay the bills, and the bills keep coming so that you keep working."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "En el primer relato de la Biblia, antes de que algo salga mal, el ser humano recibe una tarea. Observa dónde lo pone Dios y para qué."
+                },
+                "en": {
+                  "intro": "In the Bible's opening story, before anything goes wrong, the first human is given a job. Notice where God places him and what for."
+                }
+              },
+              "passages": ["GEN.2.8-GEN.2.15"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "El trabajo no nació como castigo",
+                  "body": "Mucha gente cree que, según la Biblia, el trabajo es una maldición. Pero en este relato el trabajo aparece en un mundo que todavía está bien: cuidar, cultivar, hacer que algo crezca. La idea es que trabajar es parte de lo que significa ser humano, no un mal necesario. Eso no borra lo difícil del trabajo real, pero cambia la pregunta: tal vez tu trabajo no es solo una manera de sobrevivir, sino una forma de cuidar algo o a alguien."
+                },
+                "en": {
+                  "title": "Work didn't start out as a punishment",
+                  "body": "A lot of people think that, according to the Bible, work is a curse. But in this story work shows up in a world that's still good: tending, cultivating, helping something grow. The idea is that working is part of what it means to be human, not a necessary evil. That doesn't erase how hard real work can be, but it changes the question: maybe your work isn't just a way to survive, but a way of caring for something or someone."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "reveal",
+              "content": {
+                "es": {
+                  "question": "Si el trabajo era parte de un buen diseño, ¿por qué tantas veces se siente como una carga?",
+                  "answer": "El mismo relato responde un poco más adelante. Cuando los seres humanos le dan la espalda a Dios, algo se rompe, y el trabajo cambia: aparecen la frustración, el sudor y la tierra que se resiste. Por eso el trabajo hoy es las dos cosas a la vez: algo bueno que nos da dignidad y algo difícil que nos desgasta. Reconocer ambas cosas te libra de dos errores: idolatrar el trabajo o despreciarlo."
+                },
+                "en": {
+                  "question": "If work was part of a good design, why does it so often feel like a burden?",
+                  "answer": "The same story answers that a little further on. When human beings turn their backs on God, something breaks, and work changes: frustration, sweat and stubborn ground enter the picture. That's why work today is both things at once: something good that gives us dignity, and something hard that wears us down. Recognizing both frees you from two mistakes: making work your god, or despising it."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "El sabio antiguo que se quejaba del trabajo llega aquí a una conclusión más serena. Fíjate en lo que considera un regalo."
+                },
+                "en": {
+                  "intro": "The ancient sage who complained about work reaches a calmer conclusion here. Notice what he calls a gift."
+                }
+              },
+              "passages": ["ECC.3.9-ECC.3.13"]
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "El primer texto cuenta cómo el trabajo se volvió duro; el segundo muestra que Jesús era conocido en su pueblo como un trabajador manual, un constructor. ¿Qué te dice que Dios, según la Biblia, haya pasado años haciendo un trabajo común?"
+                },
+                "en": {
+                  "question": "The first text tells how work became hard; the second shows that Jesus was known in his hometown as a manual worker, a builder. What does it tell you that God, according to the Bible, spent years doing ordinary work?"
+                }
+              },
+              "passages": ["GEN.3.17-GEN.3.19", "MRK.6.1-MRK.6.3"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "Piensa en tu trabajo, pagado o no. ¿A quién beneficia, aunque sea de forma indirecta? Escribe al menos tres personas o grupos que dependen, de alguna manera, de lo que tú haces."
+                },
+                "en": {
+                  "prompt": "Think about your work, paid or unpaid. Who does it benefit, even indirectly? Write down at least three people or groups who depend in some way on what you do."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Hoy elige una tarea que normalmente haces en automático y hazla con atención, pensando en la persona que se beneficia de ella. Al final del día, anota cómo te sentiste."
+                },
+                "en": {
+                  "text": "Today, pick one task you usually do on autopilot and do it with attention, thinking about the person who benefits from it. At the end of the day, write down how it felt."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "memory",
+              "content": {
+                "es": {
+                  "intro": "Pablo escribió esto a trabajadores que no tenían ningún poder sobre su situación. Les propone pensar en su trabajo con otro público en mente."
+                },
+                "en": {
+                  "intro": "Paul wrote this to workers who had no power over their situation. He invites them to think about their work with a different audience in mind."
+                }
+              },
+              "passages": ["COL.3.23-COL.3.23"]
+            }
+          ]
+        },
+        {
+          "title": {
+            "es": "Jefes difíciles, lugares injustos",
+            "en": "Difficult Bosses, Unfair Places"
+          },
+          "minutes": 11,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "Tu jefe se lleva el crédito de tu trabajo y te culpa de sus errores. Un compañero habla mal de ti cuando no estás. Haces bien tu parte y nadie lo nota, pero el día que algo falla, todos te miran a ti. Hay días en que la injusticia del trabajo pesa más que el trabajo mismo."
+                },
+                "en": {
+                  "text": "Your boss takes credit for your work and blames you for their mistakes. A coworker talks behind your back. You do your part well and no one notices, but the day something goes wrong, everyone looks at you. Some days the unfairness at work weighs more than the work itself."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "José fue vendido por sus propios hermanos y terminó como esclavo en un país extranjero. Observa cómo trabaja en una casa que no eligió."
+                },
+                "en": {
+                  "intro": "Joseph was sold by his own brothers and ended up as a slave in a foreign country. Watch how he works in a house he didn't choose."
+                }
+              },
+              "passages": ["GEN.39.1-GEN.39.6"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "Hacer bien tu trabajo no significa aceptarlo todo",
+                  "body": "José no eligió a su amo ni su situación, y aun así trabajó con excelencia y honestidad. El relato insiste en que Dios estaba con él, incluso como esclavo. Pero fíjate también en que José no aceptó cualquier cosa: cuando le pidieron algo indebido, se negó y huyó. Trabajar con integridad no significa soportar en silencio el abuso, el acoso o el peligro. Si estás en una situación así, busca apoyo, documenta lo que pasa y, si hace falta, denuncia o busca otro lugar. Tu dignidad también importa."
+                },
+                "en": {
+                  "title": "Doing good work doesn't mean putting up with everything",
+                  "body": "Joseph didn't choose his master or his situation, and still he worked with excellence and honesty. The story keeps pointing out that God was with him, even as a slave. But notice too that Joseph didn't go along with everything: when he was asked to do something wrong, he refused and ran. Working with integrity doesn't mean silently enduring abuse, harassment or danger. If you're in a situation like that, get support, document what's happening and, if needed, report it or look for another place. Your dignity matters too."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "choice",
+              "content": {
+                "es": {
+                  "question": "Cuando alguien en el trabajo te trata de forma injusta, ¿qué sueles hacer?",
+                  "options": [
+                    "Me lo guardo y me lo llevo a casa",
+                    "Respondo con enojo en el momento",
+                    "Me quejo con otros, pero no con esa persona",
+                    "Hago lo mínimo indispensable",
+                    "Intento hablarlo con calma"
+                  ]
+                },
+                "en": {
+                  "question": "When someone at work treats you unfairly, what do you usually do?",
+                  "options": [
+                    "I keep it inside and take it home with me",
+                    "I react in anger right then",
+                    "I complain to others, but not to that person",
+                    "I do the bare minimum",
+                    "I try to talk it through calmly"
+                  ]
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "José rechazó a la esposa de su amo, y ella lo acusó falsamente. Fíjate en lo que pasa con él en el peor lugar posible."
+                },
+                "en": {
+                  "intro": "Joseph turned down his master's wife, and she falsely accused him. Notice what happens to him in the worst place imaginable."
+                }
+              },
+              "passages": ["GEN.39.19-GEN.39.23"]
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "Un proverbio habla del poder de una respuesta tranquila; Pablo invita a no devolver mal por mal. ¿Qué relación difícil en tu trabajo podría cambiar si respondieras de otra manera?"
+                },
+                "en": {
+                  "question": "A proverb talks about the power of a calm answer; Paul urges us not to pay back wrong with wrong. Which difficult relationship at work might change if you responded differently?"
+                }
+              },
+              "passages": ["PRO.15.1-PRO.15.1", "ROM.12.17-ROM.12.21"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "Piensa en la persona que más te cuesta en el trabajo. ¿Qué podría estar cargando que tú no ves? ¿Qué límite sano o qué gesto amable podrías tener con ella?"
+                },
+                "en": {
+                  "prompt": "Think of the person at work you find hardest. What might they be carrying that you can't see? What healthy boundary or kind gesture could you offer them?"
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Hoy agradécele a un compañero algo concreto que hizo bien. Si hay un conflicto pendiente, escribe tres frases tranquilas que podrías decir en una conversación honesta, y elige un buen momento para tenerla."
+                },
+                "en": {
+                  "text": "Today, thank a coworker for something specific they did well. If there's an unresolved conflict, write down three calm sentences you could say in an honest conversation, and choose a good time to have it."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "memory",
+              "content": {
+                "es": {
+                  "intro": "Años después, José miró hacia atrás y resumió toda su historia ante los mismos hermanos que lo habían vendido."
+                },
+                "en": {
+                  "intro": "Years later, Joseph looked back and summed up his whole story to the same brothers who had sold him."
+                }
+              },
+              "passages": ["GEN.50.20-GEN.50.20"]
+            }
+          ]
+        },
+        {
+          "title": {
+            "es": "Sin trabajo, pero no sin valor",
+            "en": "Out of Work, Not Out of Worth"
+          },
+          "minutes": 11,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "Envías una solicitud más y recibes silencio, o un correo automático. En las reuniones alguien pregunta «¿y tú a qué te dedicas?» y no sabes qué responder. Las cuentas siguen llegando y, poco a poco, empiezas a sentir que tú vales menos."
+                },
+                "en": {
+                  "text": "You send one more application and get silence, or an automated email. At a gathering someone asks, “So what do you do?” and you don't know what to say. The bills keep coming, and little by little you start to feel that you're worth less."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Rut era una viuda extranjera, sin tierras ni ingresos, que cuidaba de su suegra. En aquella cultura, los pobres podían recoger el grano que quedaba en los campos después de la cosecha."
+                },
+                "en": {
+                  "intro": "Ruth was a widowed foreigner, with no land and no income, taking care of her mother-in-law. In that culture, poor people were allowed to gather the grain left in the fields after the harvest."
+                }
+              },
+              "passages": ["RUT.2.1-RUT.2.7"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "Tu valor no depende de tu puesto",
+                  "body": "Rut no tenía cargo, apellido ni contactos. Aun así tomó la iniciativa, trabajó desde temprano y no esperó a que todo se resolviera solo. Perder el trabajo duele en el bolsillo y también en la identidad, porque muchas veces confundimos lo que hacemos con lo que somos. Pero tu valor como persona no sube ni baja con tu empleo. No te prometemos que el próximo trabajo llegará pronto; sí te recordamos que no eres un currículum. Si la falta de trabajo te está llevando a la desesperanza, no lo cargues a solas: busca a alguien de confianza o ayuda profesional."
+                },
+                "en": {
+                  "title": "Your worth doesn't depend on your job title",
+                  "body": "Ruth had no position, no family name and no connections. Even so, she took the initiative, worked from early morning and didn't wait for things to sort themselves out. Losing a job hurts your wallet and also your sense of identity, because we often confuse what we do with who we are. But your worth as a person doesn't go up or down with your employment. We can't promise your next job will come soon; we can remind you that you're not a résumé. If being out of work is pushing you toward hopelessness, don't carry it alone: reach out to someone you trust or to a professional."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "reveal",
+              "content": {
+                "es": {
+                  "question": "¿Encontrar trabajo es solo cuestión de esforzarse más?",
+                  "answer": "El esfuerzo cuenta: Rut trabajó todo el día. Pero el relato también muestra cosas que no dependían de ella: una ley que protegía a los pobres, el campo al que llegó y la generosidad de alguien que la vio. Buscar trabajo es parecido: te toca hacer tu parte con constancia, pedir ayuda y aceptar la ayuda de otros, sin cargar el resultado como si todo dependiera solo de ti. Cuando no llega, no siempre es porque hiciste algo mal."
+                },
+                "en": {
+                  "question": "Is finding work just a matter of trying harder?",
+                  "answer": "Effort matters: Ruth worked all day. But the story also shows things that didn't depend on her: a law that protected the poor, the field she happened to arrive at, and the generosity of someone who noticed her. Looking for work is similar: your part is to keep at it, ask for help and accept help from others, without carrying the outcome as if it all depended on you. When the job doesn't come, it isn't always because you did something wrong."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Booz, el dueño del campo, se fija en Rut. Observa qué sabe de ella y cómo la trata."
+                },
+                "en": {
+                  "intro": "Boaz, the owner of the field, notices Ruth. Pay attention to what he knows about her and how he treats her."
+                }
+              },
+              "passages": ["RUT.2.8-RUT.2.12"]
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "La ley antigua dejaba parte de la cosecha para quienes no tenían nada; Jesús les dice a personas preocupadas que Dios conoce sus necesidades. ¿Qué necesidad te da más miedo que no se cubra?"
+                },
+                "en": {
+                  "question": "The ancient law left part of the harvest for those who had nothing; Jesus tells worried people that God knows what they need. Which need are you most afraid won't be met?"
+                }
+              },
+              "passages": ["DEU.24.19-DEU.24.22", "MAT.6.31-MAT.6.34"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "¿Qué te ha hecho creer sobre ti la falta de trabajo, o el miedo a perderlo? Ahora escribe qué le dirías a un amigo que estuviera en tu misma situación."
+                },
+                "en": {
+                  "prompt": "What has being out of work, or the fear of losing your job, made you believe about yourself? Now write what you would say to a friend in the same situation."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Da hoy un paso concreto: actualiza tu currículum, envía una solicitud o escríbele a una persona que podría saber de alguna oportunidad. Si tienes trabajo, piensa en alguien que lo esté buscando y pregúntale cómo puedes ayudarle."
+                },
+                "en": {
+                  "text": "Take one concrete step today: update your résumé, send one application, or message someone who might know of an opening. If you have a job, think of someone who's looking for one and ask how you can help."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "memory",
+              "content": {
+                "es": {
+                  "intro": "Los peregrinos cantaban este poema mientras caminaban hacia Jerusalén. Una pregunta y una respuesta para los días en que no sabes de dónde llegará la ayuda."
+                },
+                "en": {
+                  "intro": "Pilgrims sang this poem as they walked toward Jerusalem. A question and an answer for the days when you don't know where help will come from."
+                }
+              },
+              "passages": ["PSA.121.1-PSA.121.2"]
+            }
+          ]
+        },
+        {
+          "title": { "es": "Más que lo que produces", "en": "More Than What You Produce" },
+          "minutes": 10,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "Cuando no estás trabajando, te sientes culpable. En vacaciones revisas el correo «solo un momento». Si alguien te preguntara quién eres sin tu trabajo, quizá no sabrías qué decir. A veces parece que solo vales lo que produces."
+                },
+                "en": {
+                  "text": "When you're not working, you feel guilty. On vacation you check your email “just for a minute.” If someone asked who you are without your job, you might not know what to say. Sometimes it feels like you're only worth what you produce."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "De los diez mandamientos, el más largo no trata de algo que debes hacer, sino de detenerte. Fíjate en a quién incluye."
+                },
+                "en": {
+                  "intro": "Of the Ten Commandments, the longest isn't about something you have to do, but about stopping. Notice who it includes."
+                }
+              },
+              "passages": ["EXO.20.8-EXO.20.11"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "Un día a la semana para recordar que no eres una máquina",
+                  "body": "En el mundo antiguo, los esclavos y los trabajadores pobres no tenían días libres. Este mandamiento era revolucionario: un día de descanso para todos, también para los sirvientes, los extranjeros y hasta los animales. El mensaje de fondo es que tu valor no se mide por tu productividad. Descansar no es un premio que ganas cuando terminas todo; es un recordatorio de que eres una persona y no una herramienta."
+                },
+                "en": {
+                  "title": "One day a week to remember you're not a machine",
+                  "body": "In the ancient world, slaves and poor laborers didn't get days off. This commandment was revolutionary: a day of rest for everyone, including servants, foreigners and even animals. The underlying message is that your worth isn't measured by your productivity. Rest isn't a prize you earn once everything is done; it's a reminder that you're a person, not a tool."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "reveal",
+              "content": {
+                "es": {
+                  "question": "¿Por qué el descanso aparece como un mandato y no como una simple sugerencia?",
+                  "answer": "Porque, si dependiera solo de nosotros, casi nunca lo haríamos. Siempre hay algo más que terminar, alguien que espera una respuesta o el miedo a quedarse atrás. Un mandato protege a quienes tienen menos poder para pedir descanso, y también nos protege de nosotros mismos. Detenerse es una forma de reconocer que el mundo sigue funcionando aunque tú no estés trabajando."
+                },
+                "en": {
+                  "question": "Why is rest a command and not just a suggestion?",
+                  "answer": "Because if it were up to us, we'd hardly ever do it. There's always something more to finish, someone waiting for an answer, or the fear of falling behind. A command protects those with the least power to ask for rest, and it also protects us from ourselves. Stopping is a way of admitting that the world keeps turning even when you're not working."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Unos líderes religiosos critican a los amigos de Jesús por recoger espigas en el día de descanso. La respuesta de Jesús le da la vuelta a la regla."
+                },
+                "en": {
+                  "intro": "Some religious leaders criticize Jesus' friends for picking grain on the day of rest. Jesus' answer turns the rule around."
+                }
+              },
+              "passages": ["MRK.2.23-MRK.2.28"]
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "El sabio compara una vida sencilla y tranquila con una vida de esfuerzo sin fin; Jesús cuenta la historia de un hombre que acumuló y acumuló, y nunca llegó a disfrutarlo. ¿Cuánto es «suficiente» para ti?"
+                },
+                "en": {
+                  "question": "The sage compares a simple, calm life with a life of endless striving; Jesus tells the story of a man who kept piling things up and never got to enjoy them. How much is “enough” for you?"
+                }
+              },
+              "passages": ["ECC.4.4-ECC.4.6", "LUK.12.15-LUK.12.21"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "Termina esta frase de tres maneras distintas, sin mencionar tu trabajo: «Yo soy alguien que...». ¿Qué descubres?"
+                },
+                "en": {
+                  "prompt": "Finish this sentence three different ways without mentioning your job: “I am someone who...” What do you discover?"
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Ponle hoy una hora de cierre a tu jornada y respétala: a esa hora, cierra el correo y silencia las notificaciones del trabajo. Si puedes, elige un bloque de esta semana, aunque sea medio día, solo para descansar."
+                },
+                "en": {
+                  "text": "Set a stop time for your workday today and stick to it: at that hour, close your email and mute work notifications. If you can, choose a block of time this week, even half a day, just for rest."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "connect",
+              "content": {
+                "es": {
+                  "text": "Llegaste al final de esta serie. Si te gustaría conversar con alguien sobre tu trabajo, tu cansancio o las preguntas que surgieron estos días, podemos ponerte en contacto con una persona de una iglesia cercana. Sin compromiso y a tu ritmo."
+                },
+                "en": {
+                  "text": "You've reached the end of this series. If you'd like to talk with someone about your work, your weariness or the questions that came up these past few days, we can connect you with someone from a church near you. No pressure, at your own pace."
+                }
+              },
+              "passages": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "track": "growing",
+      "title": {
+        "es": "Trabajo: servir a Dios de lunes a sábado",
+        "en": "Work: Serving God Monday Through Saturday"
+      },
+      "summary": {
+        "es": "Una serie de cinco días para creyentes que quieren vivir su fe en el trabajo y no solo el domingo. Veremos el trabajo en el plan de Dios desde la creación, la fidelidad de José bajo jefes injustos, la integridad de Daniel bajo presión, el descanso como acto de confianza y la esperanza para quien busca empleo o siente que su esfuerzo no sirve. Cada día termina con una oración sugerida.",
+        "en": "A five-day series for believers who want to live out their faith at work, not just on Sunday. We'll look at work in God's plan from creation onward, Joseph's faithfulness under unjust masters, Daniel's integrity under pressure, rest as an act of trust, and hope for those looking for work or feeling their effort is in vain. Each day ends with a suggested prayer."
+      },
+      "days": [
+        {
+          "title": { "es": "Creados para trabajar", "en": "Made to Work" },
+          "minutes": 10,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "El domingo cantas, oras y escuchas la Palabra. El lunes entras a la oficina, al taller o a la cocina y, sin darte cuenta, Dios se queda en la puerta. Muchos creyentes viven así, con una fe para el templo y otra vida para el trabajo. Hoy vamos a ver que el trabajo estuvo en el corazón de Dios desde el principio."
+                },
+                "en": {
+                  "text": "On Sunday you sing, pray and listen to the Word. On Monday you walk into the office, the shop or the kitchen, and without realizing it you leave God at the door. Many believers live this way, with one faith for church and another life for work. Today we'll see that work has been on God's heart from the very beginning."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Antes de la caída, Dios planta un huerto y coloca allí al ser humano con una tarea. Observa que el trabajo forma parte de un mundo que Dios llamó bueno."
+                },
+                "en": {
+                  "intro": "Before the fall, God plants a garden and places the human there with a task. Notice that work is part of a world God called good."
+                }
+              },
+              "passages": ["GEN.2.8-GEN.2.15"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "El trabajo no es consecuencia del pecado",
+                  "body": "La Biblia presenta a Dios como alguien que trabaja: crea, ordena, forma y planta. Al hacer al ser humano a su imagen, le encarga continuar esa obra cuidando y cultivando la creación. El pecado no inventó el trabajo; lo dañó. Además, el Hijo de Dios pasó la mayor parte de su vida terrenal como constructor en un pueblo pequeño, y no consideró ese trabajo indigno de él. Tu trabajo, sea en una oficina, en el campo o en tu casa, puede ser una forma de servir a Dios y amar al prójimo."
+                },
+                "en": {
+                  "title": "Work isn't a result of sin",
+                  "body": "The Bible presents God as someone who works: he creates, orders, forms and plants. When he makes human beings in his image, he gives them the job of carrying that work forward by tending and cultivating creation. Sin didn't invent work; it damaged it. What's more, the Son of God spent most of his earthly life as a builder in a small town, and he didn't consider that work beneath him. Your work, whether in an office, a field or your own home, can be a way of serving God and loving your neighbor."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "reveal",
+              "content": {
+                "es": {
+                  "question": "Si el trabajo es bueno, ¿qué cambió exactamente con la caída?",
+                  "answer": "No cambió el llamado a trabajar, sino las condiciones. Desde entonces el trabajo trae fatiga, frustración y resultados que no duran; además, se volvió terreno fértil para el orgullo, la explotación y la idolatría. En Cristo, la redención alcanza también esta área: no elimina todavía las espinas, pero sí le devuelve propósito al trabajo y nos da la esperanza de una creación restaurada."
+                },
+                "en": {
+                  "question": "If work is good, what exactly changed with the fall?",
+                  "answer": "The call to work didn't change; the conditions did. Since then, work brings fatigue, frustration and results that don't last, and it has become fertile ground for pride, exploitation and idolatry. In Christ, redemption reaches this area too: it doesn't remove the thorns yet, but it does give work its purpose back and gives us hope of a restored creation."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Pablo escribe a los trabajadores con menos poder en su sociedad, los esclavos domésticos. Sin aprobar la esclavitud, les muestra para quién trabajan en realidad."
+                },
+                "en": {
+                  "intro": "Paul writes to the workers with the least power in their society, household slaves. Without endorsing slavery, he shows them who they are really working for."
+                }
+              },
+              "passages": ["COL.3.22-COL.3.25"]
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "Génesis describe cómo la tierra se volvió resistente después del pecado; Pablo dice que la creación entera espera ser liberada. ¿Cómo cambia tu manera de cargar la frustración del trabajo saber que no es la última palabra?"
+                },
+                "en": {
+                  "question": "Genesis describes how the ground became resistant after sin; Paul says all of creation is waiting to be set free. How does knowing that frustration isn't the last word change the way you carry it at work?"
+                }
+              },
+              "passages": ["GEN.3.17-GEN.3.19", "ROM.8.19-ROM.8.21"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "¿Qué parte de tu trabajo consideras «solo secular», sin relación con Dios? Escribe cómo podría convertirse en servicio a Él y a las personas a quienes afecta."
+                },
+                "en": {
+                  "prompt": "What part of your work do you think of as “just secular,” unrelated to God? Write how it could become service to him and to the people it affects."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Mañana, antes de empezar tu jornada, ofrece tu trabajo a Dios en una oración breve. Elige una tarea concreta y hazla con todo cuidado, pensando en Él como tu verdadero Señor."
+                },
+                "en": {
+                  "text": "Tomorrow, before you start your day, offer your work to God in a short prayer. Pick one specific task and do it with real care, thinking of him as your true Master."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "prayer",
+              "content": {
+                "es": {
+                  "text": "Dios creador, gracias porque me hiciste a tu imagen y me diste la dignidad de trabajar. Perdóname por las veces que te dejé fuera de mi jornada, como si solo te importara el domingo. Gracias porque Jesús conoció el cansancio de las manos y el valor del trabajo sencillo. Hoy te entrego [nombra tu trabajo o tu tarea principal]. Que lo que haga sirva a otros y te honre a ti, aun en medio de la frustración. Dame esperanza en el día en que todo será restaurado. En el nombre de Jesús, amén."
+                },
+                "en": {
+                  "text": "Creator God, thank you for making me in your image and giving me the dignity of work. Forgive me for the times I've left you out of my workday, as if you only cared about Sunday. Thank you that Jesus knew the weariness of working hands and the worth of simple labor. Today I give you [name your job or main task]. May what I do serve others and honor you, even in the middle of frustration. Give me hope for the day when everything will be made new. In Jesus' name, amen."
+                }
+              },
+              "passages": []
+            }
+          ]
+        },
+        {
+          "title": { "es": "Fieles donde Dios te puso", "en": "Faithful Where God Placed You" },
+          "minutes": 11,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "Tu jefe es injusto, tus compañeros no ayudan y sientes que mereces algo mejor. La tentación es hacer lo mínimo, quejarte con todos o vivir esperando el día de irte. Tal vez algún día cambie tu situación, pero hoy la pregunta es otra: ¿cómo ser fiel justo aquí?"
+                },
+                "en": {
+                  "text": "Your boss is unfair, your coworkers don't pull their weight, and you feel you deserve better. The temptation is to do the bare minimum, complain to everyone, or live counting the days until you can leave. Your situation may change someday, but today the question is a different one: how can you be faithful right here?"
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "José, vendido por sus hermanos, sirve como esclavo en la casa de Potifar. Fíjate cuántas veces el narrador menciona la presencia de Dios."
+                },
+                "en": {
+                  "intro": "Joseph, sold by his brothers, serves as a slave in Potiphar's house. Notice how many times the narrator mentions God's presence."
+                }
+              },
+              "passages": ["GEN.39.1-GEN.39.6"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "La presencia de Dios no siempre cambia el lugar",
+                  "body": "La presencia de Dios no sacó a José de la esclavitud ni, más tarde, de la cárcel. Lo que hizo fue sostenerlo y hacerlo fructífero justo allí. José trabajó con tanta excelencia que su amo le confió todo, y aun así mantuvo su integridad cuando eso le costó caro. La fidelidad en el trabajo no depende de que el jefe la merezca; nace de saber que Dios está presente. Esto no significa tolerar el abuso: José huyó de lo que era malo. Ser fiel no es ser pasivo."
+                },
+                "en": {
+                  "title": "God's presence doesn't always change the place",
+                  "body": "God's presence didn't get Joseph out of slavery or, later, out of prison. What it did was sustain him and make him fruitful right there. Joseph worked with such excellence that his master entrusted him with everything, and he still kept his integrity when it cost him dearly. Faithfulness at work doesn't depend on whether your boss deserves it; it grows out of knowing God is present. That doesn't mean tolerating abuse: Joseph ran from what was wrong. Being faithful isn't the same as being passive."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "choice",
+              "content": {
+                "es": {
+                  "question": "Cuando tienes un jefe o una situación injusta, ¿cuál es tu tentación más fuerte?",
+                  "options": [
+                    "Hacer solo lo indispensable",
+                    "Hablar mal de esa persona con otros",
+                    "Guardar resentimiento en silencio",
+                    "Dudar de que Dios vea lo que pasa",
+                    "Buscar la manera de vengarme"
+                  ]
+                },
+                "en": {
+                  "question": "When you're dealing with an unfair boss or situation, what's your strongest temptation?",
+                  "options": [
+                    "To do only what's strictly required",
+                    "To speak badly of that person to others",
+                    "To nurse resentment in silence",
+                    "To doubt that God sees what's happening",
+                    "To look for a way to get even"
+                  ]
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Acusado falsamente, José termina en la cárcel. Observa que la historia de su fidelidad no se detiene allí."
+                },
+                "en": {
+                  "intro": "Falsely accused, Joseph ends up in prison. Notice that the story of his faithfulness doesn't stop there."
+                }
+              },
+              "passages": ["GEN.39.19-GEN.39.23"]
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "José vio el propósito de Dios incluso en el mal que otros le hicieron; Pablo recuerda a trabajadores y amos por igual que ambos responden al mismo Señor. ¿Cómo cambia esto tu manera de ver a tu jefe o a quienes tienes a tu cargo?"
+                },
+                "en": {
+                  "question": "Joseph saw God's purpose even in the harm others did to him; Paul reminds workers and masters alike that both answer to the same Lord. How does this change the way you see your boss, or the people you supervise?"
+                }
+              },
+              "passages": ["GEN.50.20-GEN.50.20", "EPH.6.5-EPH.6.9"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "Escribe con honestidad qué sientes hacia la persona más difícil de tu trabajo. Luego pregúntale a Dios qué significaría para ti ser fiel en esa relación esta semana."
+                },
+                "en": {
+                  "prompt": "Write honestly about what you feel toward the most difficult person at work. Then ask God what being faithful in that relationship would look like for you this week."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Ora hoy por tu jefe o por ese compañero difícil, mencionándolo por nombre. Después, agradécele a un compañero algo concreto que hizo bien. Si tienes personas a tu cargo, pregúntate si las tratas como alguien que también rinde cuentas a Dios."
+                },
+                "en": {
+                  "text": "Pray today for your boss or that difficult coworker, by name. Then thank a coworker for something specific they did well. If you supervise others, ask yourself whether you treat them as someone who also answers to God."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "prayer",
+              "content": {
+                "es": {
+                  "text": "Señor, tú estuviste con José en la casa de un amo extranjero y en una celda injusta. Gracias porque también estás conmigo en mi trabajo, aunque no sea el lugar que yo elegiría. Te presento a [nombra a la persona difícil]. Líbrame del resentimiento y de la queja constante. Dame fuerza para trabajar con excelencia, valor para rechazar lo que es malo y sabiduría para poner límites sanos. Que mi trabajo hable de ti, aunque nadie más lo note. Amén."
+                },
+                "en": {
+                  "text": "Lord, you were with Joseph in a foreign master's house and in an unjust prison cell. Thank you that you're with me at work too, even if it isn't where I would choose to be. I bring you [name the difficult person]. Free me from resentment and constant complaining. Give me strength to work with excellence, courage to refuse what is wrong, and wisdom to set healthy boundaries. Let my work speak of you, even if no one else notices. Amen."
+                }
+              },
+              "passages": []
+            }
+          ]
+        },
+        {
+          "title": { "es": "Integridad bajo presión", "en": "Integrity Under Pressure" },
+          "minutes": 11,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "Te piden ajustar un poco los números, cambiar una fecha en un documento o decirle al cliente algo que no es del todo cierto. «Todos lo hacen», te dicen. Si te niegas, quizá pierdas una oportunidad o el favor de tu jefe. Si aceptas, nadie se enteraría... excepto tú y Dios."
+                },
+                "en": {
+                  "text": "You're asked to adjust the numbers a little, change a date on a document, or tell a client something that isn't quite true. “Everybody does it,” they tell you. If you refuse, you might lose an opportunity or your boss's favor. If you go along, no one would ever know... except you and God."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Daniel, un exiliado, llegó a ser uno de los funcionarios más altos del imperio persa. Sus rivales buscan algo de qué acusarlo. Fíjate en lo que encuentran."
+                },
+                "en": {
+                  "intro": "Daniel, an exile, rose to become one of the highest officials in the Persian empire. His rivals look for something to accuse him of. Notice what they find."
+                }
+              },
+              "passages": ["DAN.6.1-DAN.6.5"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "Una vida sin grietas",
+                  "body": "Los enemigos de Daniel revisaron su trabajo a fondo y no hallaron corrupción ni negligencia. Su única «falla» era su fidelidad a Dios. La integridad en el trabajo es uno de los testimonios más poderosos que un creyente puede dar, porque se ve en lo cotidiano: en los informes, en las horas trabajadas, en cómo se trata el dinero ajeno. Pero también puede costar. Daniel no fue protegido de la persecución; fue sostenido en medio de ella. Ser íntegro no garantiza el ascenso, pero sí una conciencia limpia delante de Dios."
+                },
+                "en": {
+                  "title": "A life without cracks",
+                  "body": "Daniel's enemies went through his work with a fine-tooth comb and found no corruption or negligence. His only “flaw” was his faithfulness to God. Integrity at work is one of the most powerful testimonies a believer can give, because it shows up in everyday things: reports, hours worked, how you handle other people's money. But it can also cost you. Daniel wasn't shielded from persecution; he was sustained in the middle of it. Integrity doesn't guarantee a promotion, but it does give you a clear conscience before God."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "reveal",
+              "content": {
+                "es": {
+                  "question": "¿De verdad importa tanto una mentira pequeña en el trabajo?",
+                  "answer": "Las grandes caídas casi nunca empiezan con decisiones grandes. Empiezan con pequeñas concesiones que se vuelven costumbre y que, poco a poco, adormecen la conciencia. Además, para Dios no hay mentiras «pequeñas»: cada una dice algo sobre en quién confiamos realmente. Si mentimos para proteger nuestro puesto, estamos diciendo que nuestra seguridad depende de esa mentira y no de Él."
+                },
+                "en": {
+                  "question": "Does a small lie at work really matter that much?",
+                  "answer": "Big moral failures almost never start with big decisions. They start with small compromises that become habits and slowly dull the conscience. Besides, to God there are no “small” lies: each one says something about who we really trust. If we lie to protect our position, we're saying our security depends on that lie and not on him."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Zaqueo era jefe de los cobradores de impuestos y se había enriquecido con trampas. Observa lo que hace después de encontrarse con Jesús."
+                },
+                "en": {
+                  "intro": "Zacchaeus was a chief tax collector who had gotten rich by cheating. Notice what he does after meeting Jesus."
+                }
+              },
+              "passages": ["LUK.19.1-LUK.19.10"]
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "El proverbio muestra que a Dios le importan las balanzas y las pesas, es decir, la honestidad en los negocios; Jesús relaciona cómo manejamos lo pequeño con lo que se nos confía después. ¿En qué área «pequeña» de tu trabajo se está probando tu integridad?"
+                },
+                "en": {
+                  "question": "The proverb shows that God cares about scales and weights, that is, about honesty in business; Jesus connects how we handle small things with what we're trusted with later. In what “small” area of your work is your integrity being tested?"
+                }
+              },
+              "passages": ["PRO.11.1-PRO.11.3", "LUK.16.10-LUK.16.12"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "¿Hay algo en tu trabajo, presente o pasado, que necesites corregir como lo hizo Zaqueo? Escribe qué es y cuál sería el primer paso para hacerlo bien."
+                },
+                "en": {
+                  "prompt": "Is there something in your work, present or past, that you need to make right as Zacchaeus did? Write down what it is and what the first step toward fixing it would be."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Decide hoy, antes de que llegue la presión, qué cosas no harás aunque te las pidan. Escríbelas. Si ya hay algo que corregir, da el primer paso esta semana, y busca el consejo de un creyente maduro o de tu pastor si la situación es delicada."
+                },
+                "en": {
+                  "text": "Decide today, before the pressure comes, what you won't do even if you're asked. Write it down. If there's already something to make right, take the first step this week, and seek advice from a mature believer or your pastor if the situation is delicate."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "prayer",
+              "content": {
+                "es": {
+                  "text": "Señor, tú ves lo que nadie más ve en mi trabajo. Confieso las veces que he cedido a la presión o he tomado atajos deshonestos, y te pido perdón. Gracias porque, como a Zaqueo, me recibes y me das la oportunidad de empezar de nuevo. Dame el valor de Daniel para ser fiel aunque me cueste. Guarda mi boca de la mentira y mis manos de la trampa. Que mi seguridad esté en ti y no en mi puesto. En el nombre de Jesús, amén."
+                },
+                "en": {
+                  "text": "Lord, you see what no one else sees in my work. I confess the times I've given in to pressure or taken dishonest shortcuts, and I ask your forgiveness. Thank you that, as with Zacchaeus, you welcome me and give me the chance to start over. Give me Daniel's courage to stay faithful even when it costs me. Keep my mouth from lying and my hands from cheating. Let my security rest in you and not in my position. In Jesus' name, amen."
+                }
+              },
+              "passages": []
+            }
+          ]
+        },
+        {
+          "title": { "es": "El descanso como acto de fe", "en": "Rest as an Act of Faith" },
+          "minutes": 11,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "Entre el trabajo, la familia y el servicio en la iglesia, tu agenda no tiene huecos. Te dices que es por una buena causa, pero estás agotado y tu vida espiritual se ha vuelto otra tarea más. Tal vez sin darte cuenta has atado tu valor a lo que logras."
+                },
+                "en": {
+                  "text": "Between work, family and serving at church, your schedule has no gaps. You tell yourself it's for a good cause, but you're exhausted, and your spiritual life has become one more task on the list. Maybe, without realizing it, you've tied your worth to what you accomplish."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "El mandamiento del día de reposo se basa en el ritmo de la creación. Fíjate en que incluye a todos los que trabajan en la casa."
+                },
+                "en": {
+                  "intro": "The Sabbath commandment is rooted in the rhythm of creation. Notice that it includes everyone who works in the household."
+                }
+              },
+              "passages": ["EXO.20.8-EXO.20.11"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "Detenerse es confiar",
+                  "body": "El día de reposo es mucho más que una regla. Al detenernos, declaramos que no somos nosotros quienes sostenemos el mundo, sino Dios. En Deuteronomio, el mismo mandamiento se relaciona con la salida de Egipto: un esclavo no puede descansar, pero el pueblo liberado sí. Trabajar sin parar puede ser una forma de vivir como si todavía fuéramos esclavos. Y una palabra pastoral: si el cansancio se ha convertido en agotamiento profundo, insomnio o desesperanza, no lo trates solo como un problema espiritual. Habla con tu pastor y busca también ayuda médica o profesional."
+                },
+                "en": {
+                  "title": "Stopping is trusting",
+                  "body": "The Sabbath is much more than a rule. When we stop, we declare that we aren't the ones holding the world together; God is. In Deuteronomy, the same commandment is tied to the exodus from Egypt: a slave can't rest, but a freed people can. Working nonstop can be a way of living as if we were still slaves. And a pastoral word: if your tiredness has turned into deep exhaustion, insomnia or hopelessness, don't treat it only as a spiritual problem. Talk to your pastor and also seek medical or professional help."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "choice",
+              "content": {
+                "es": {
+                  "question": "¿Qué te impide descansar de verdad?",
+                  "options": [
+                    "Siento culpa cuando no estoy produciendo",
+                    "Tengo miedo de quedarme atrás",
+                    "Mis finanzas no me lo permiten",
+                    "Mi servicio en la iglesia también me agota",
+                    "No sé descansar sin una pantalla"
+                  ]
+                },
+                "en": {
+                  "question": "What keeps you from truly resting?",
+                  "options": [
+                    "I feel guilty when I'm not being productive",
+                    "I'm afraid of falling behind",
+                    "My finances don't allow it",
+                    "My service at church wears me out too",
+                    "I don't know how to rest without a screen"
+                  ]
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Marta trabaja para atender a Jesús, y María se sienta a escucharlo. Observa qué valora Jesús en esta escena."
+                },
+                "en": {
+                  "intro": "Martha works hard to host Jesus, while Mary sits and listens to him. Notice what Jesus values in this scene."
+                }
+              },
+              "passages": ["LUK.10.38-LUK.10.42"]
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "Deuteronomio une el reposo con la libertad de quienes fueron esclavos; Jesús se presenta como Señor del día de reposo y corrige la manera en que sus críticos lo usaban. ¿Tu manera de descansar refleja libertad o sigue siendo una forma de esclavitud?"
+                },
+                "en": {
+                  "question": "Deuteronomy links rest with the freedom of people who had been slaves; Jesus presents himself as Lord of the Sabbath and corrects the way his critics were using it. Does the way you rest reflect freedom, or is it still a kind of slavery?"
+                }
+              },
+              "passages": ["DEU.5.12-DEU.5.15", "MRK.2.23-MRK.2.28"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "¿Qué crees que pasaría si dejaras de trabajar un día completo cada semana? Escribe tus miedos con honestidad y lo que dicen sobre dónde está tu confianza."
+                },
+                "en": {
+                  "prompt": "What do you think would happen if you stopped working for one full day each week? Write down your fears honestly and what they say about where your trust lies."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Ponle hoy una hora de cierre a tu jornada y respétala. Luego planea un tiempo de reposo esta semana: sin correos ni pendientes, con espacio para Dios, para tu familia y para disfrutar algo bueno. Anótalo en tu calendario como una cita que no se cancela."
+                },
+                "en": {
+                  "text": "Set a stop time for your workday today and keep it. Then plan a time of rest this week: no emails or to-do lists, with room for God, for your family and for enjoying something good. Put it on your calendar as an appointment you won't cancel."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "memory",
+              "content": {
+                "es": {
+                  "intro": "Una invitación de Jesús para quienes están cansados de cargar. Memorízala para los días en que sientas que no puedes parar."
+                },
+                "en": {
+                  "intro": "An invitation from Jesus to everyone who is tired of carrying heavy loads. Memorize it for the days when you feel you can't stop."
+                }
+              },
+              "passages": ["MAT.11.28-MAT.11.30"]
+            },
+            {
+              "type": "prayer",
+              "content": {
+                "es": {
+                  "text": "Señor del reposo, confieso que muchas veces vivo como si todo dependiera de mí. Me cuesta detenerme porque, en el fondo, no confío en que tú sostienes lo que yo suelto. Gracias porque me liberaste para descansar y no solo para producir. Enséñame a elegir, como María, lo que de verdad importa. Ayúdame a apartar un tiempo cada semana para ti y para los míos, sin culpa. Y si mi cansancio es más profundo de lo que creo, dame la humildad de pedir ayuda. En el nombre de Jesús, amén."
+                },
+                "en": {
+                  "text": "Lord of the Sabbath, I confess that I often live as if everything depended on me. It's hard for me to stop because, deep down, I don't trust that you'll hold what I let go of. Thank you for setting me free to rest and not only to produce. Teach me, like Mary, to choose what truly matters. Help me set apart time each week for you and for the people I love, without guilt. And if my weariness runs deeper than I realize, give me the humility to ask for help. In Jesus' name, amen."
+                }
+              },
+              "passages": []
+            }
+          ]
+        },
+        {
+          "title": { "es": "Trabajar con esperanza", "en": "Working in Hope" },
+          "minutes": 12,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "Tal vez llevas meses buscando empleo y empiezas a preguntarte si Dios te escucha. O tienes trabajo, pero sientes que tu esfuerzo no deja huella y que nadie lo valora. En ambos casos, la tentación es la misma: pensar que lo que haces, o lo que no consigues, no le importa a Dios."
+                },
+                "en": {
+                  "text": "Maybe you've been looking for work for months and you're starting to wonder whether God is listening. Or you have a job, but you feel your effort leaves no mark and no one values it. Either way, the temptation is the same: to think that what you do, or what you can't seem to get, doesn't matter to God."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Nehemías dirige la reconstrucción de los muros de Jerusalén entre burlas y amenazas. Fíjate en las dos cosas que hace el pueblo frente a la oposición."
+                },
+                "en": {
+                  "intro": "Nehemiah leads the rebuilding of Jerusalem's walls amid mockery and threats. Notice the two things the people do in the face of opposition."
+                }
+              },
+              "passages": ["NEH.4.6-NEH.4.9"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "Orar y hacer guardia",
+                  "body": "El pueblo de Nehemías no eligió entre orar y actuar: hizo las dos cosas. Oró a Dios y, al mismo tiempo, organizó vigilancia y siguió construyendo. Así es la fe en el trabajo y en la búsqueda de empleo: confiar en la provisión de Dios no nos vuelve pasivos, y trabajar con empeño no significa que todo dependa de nosotros. Dios no promete que obtendremos el puesto que queremos ni que tendremos éxito según la medida del mundo. Sí promete estar con nosotros y darle sentido eterno a lo que hacemos para Él."
+                },
+                "en": {
+                  "title": "Pray and keep watch",
+                  "body": "Nehemiah's people didn't choose between praying and acting: they did both. They prayed to God and at the same time posted guards and kept building. That's what faith looks like at work and in a job search: trusting God's provision doesn't make us passive, and working hard doesn't mean everything depends on us. God doesn't promise we'll land the job we want or succeed by the world's standards. He does promise to be with us and to give eternal meaning to what we do for him."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "reveal",
+              "content": {
+                "es": {
+                  "question": "Si Dios es quien provee, ¿por qué debo seguir enviando solicitudes y tocando puertas?",
+                  "answer": "Porque en la Biblia Dios suele proveer a través de medios ordinarios: el trabajo, la generosidad de otros, las oportunidades que aparecen al buscar. Rut salió a recoger espigas; Pablo fabricaba tiendas. Buscar con diligencia no es falta de fe, es obediencia. La fe se nota en otra cosa: en buscar sin desesperación, en aceptar la ayuda de la iglesia sin vergüenza y en recordar que tu identidad está en Cristo, no en tu empleo."
+                },
+                "en": {
+                  "question": "If God is the one who provides, why should I keep sending applications and knocking on doors?",
+                  "answer": "Because in the Bible God usually provides through ordinary means: work, other people's generosity, opportunities that show up as we search. Ruth went out to glean; Paul made tents. Searching diligently isn't a lack of faith; it's obedience. Faith shows up in something else: searching without despair, accepting help from your church without shame, and remembering that your identity is in Christ, not in your job."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "El apóstol Pablo, el gran misionero de la iglesia primitiva, se ganaba la vida fabricando tiendas junto a un matrimonio que conoció en Corinto."
+                },
+                "en": {
+                  "intro": "The apostle Paul, the great missionary of the early church, earned his living making tents alongside a married couple he met in Corinth."
+                }
+              },
+              "passages": ["ACT.18.1-ACT.18.4"]
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "La oración de Moisés termina pidiéndole a Dios que dé valor duradero a lo que hacemos; Pablo cierra su gran capítulo sobre la resurrección animando a seguir trabajando para Dios, porque ese esfuerzo tiene futuro. ¿Qué parte de tu trabajo, pagado o no, necesitas confiarle hoy a Dios?"
+                },
+                "en": {
+                  "question": "Moses' prayer ends by asking God to give lasting value to what we do; Paul closes his great chapter on the resurrection by urging us to keep working for God, because that effort has a future. What part of your work, paid or unpaid, do you need to entrust to God today?"
+                }
+              },
+              "passages": ["PSA.90.14-PSA.90.17", "1CO.15.58-1CO.15.58"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "Mira hacia atrás en esta serie. ¿Qué ha cambiado en tu manera de ver tu trabajo, tu descanso o tu búsqueda de empleo? Escribe un compromiso concreto para el próximo mes."
+                },
+                "en": {
+                  "prompt": "Look back over this series. What has changed in the way you see your work, your rest or your job search? Write down one concrete commitment for the next month."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Si buscas empleo, actualiza hoy tu currículum, envía una solicitud y cuéntale a alguien de tu iglesia que estás buscando. Si tienes trabajo, ora por alguien que esté desempleado y pregúntale cómo puedes ayudarle. También puedes enviar una petición de oración desde Mi iglesia."
+                },
+                "en": {
+                  "text": "If you're looking for work, update your résumé today, send one application and tell someone at your church that you're searching. If you have a job, pray for someone who is unemployed and ask how you can help. You can also send a prayer request from My Church."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "memory",
+              "content": {
+                "es": {
+                  "intro": "La frase de Pablo a los trabajadores de Colosas, para llevar contigo cada día al empezar tu jornada."
+                },
+                "en": {
+                  "intro": "Paul's words to the workers in Colossae, to carry with you each day as you begin your work."
+                }
+              },
+              "passages": ["COL.3.23-COL.3.23"]
+            },
+            {
+              "type": "prayer",
+              "content": {
+                "es": {
+                  "text": "Padre, gracias porque mi trabajo y mi falta de trabajo no te son indiferentes. Tú ves cada solicitud enviada, cada jornada larga y cada esfuerzo que nadie reconoce. Te pido por [nombra tu necesidad o la de alguien que conoces]. Dame diligencia para hacer mi parte y paz para dejar el resultado en tus manos. Líbrame de medir mi valor por mi puesto o mi sueldo. Que, como Pablo, pueda servirte en cualquier oficio, y que lo que haga para ti tenga valor eterno. En el nombre de Jesús, amén."
+                },
+                "en": {
+                  "text": "Father, thank you that neither my work nor my lack of work is a matter of indifference to you. You see every application sent, every long day and every effort no one recognizes. I pray for [name your need or that of someone you know]. Give me diligence to do my part and peace to leave the outcome in your hands. Keep me from measuring my worth by my position or my paycheck. Like Paul, may I serve you in any trade, and may what I do for you have eternal value. In Jesus' name, amen."
+                }
+              },
+              "passages": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

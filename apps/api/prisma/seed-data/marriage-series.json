@@ -1,0 +1,1367 @@
+{
+  "topicSlug": "marriage",
+  "series": [
+    {
+      "track": "exploring",
+      "title": {
+        "es": "Cuando el matrimonio se vuelve cuesta arriba",
+        "en": "When Marriage Feels Like an Uphill Climb"
+      },
+      "summary": {
+        "es": "Cinco días para mirar con honestidad tu matrimonio: la distancia, las conversaciones que terminan en discusión, el enojo, las heridas y el deseo de volver a empezar. Leerás textos antiguos que hablan con sorprendente realismo de la vida en pareja, y encontrarás pasos sencillos para acercarte a la persona con la que compartes la vida. No necesitas creer nada de antemano; solo trae tus preguntas.",
+        "en": "Five days to take an honest look at your marriage: the distance, the conversations that turn into arguments, the anger, the hurts and the longing to start over. You'll read ancient texts that speak with surprising realism about life as a couple, and you'll find simple steps toward the person you share your life with. You don't need to believe anything first. Just bring your questions."
+      },
+      "days": [
+        {
+          "title": { "es": "Juntos, pero lejos", "en": "Together, Yet Far Apart" },
+          "minutes": 10,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "Se levantan, cada quien revisa su teléfono, hablan de quién recoge a los niños o de lo que falta en la casa, y cada uno sigue con su día. En la noche solo quedan cansancio y pantallas. No hay pleitos graves, pero tampoco cercanía. A veces sientes que comparten la casa como dos compañeros de cuarto, y te preguntas en qué momento pasó."
+                },
+                "en": {
+                  "text": "You both wake up, check your phones, talk about who's picking up the kids or what you're out of at home, and go on with your day. At night all that's left is fatigue and screens. There are no big fights, but there's no closeness either. Sometimes it feels like you share a house as roommates, and you wonder when that happened."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Esta es una de las historias más antiguas sobre la primera pareja. Fíjate en lo único que, en todo el relato de la creación, Dios dice que no está bien, y en cómo reacciona el hombre al conocer a la mujer."
+                },
+                "en": {
+                  "intro": "This is one of the oldest stories about the first couple. Notice the one thing in the whole creation account that God says isn't right, and how the man reacts when he meets the woman."
+                }
+              },
+              "passages": ["GEN.2.18-GEN.2.25"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "Hechos para la compañía",
+                  "body": "Antes de que existiera cualquier problema, este relato muestra que el ser humano no fue hecho para vivir aislado. El matrimonio aparece como compañía: dos personas distintas que se miran, se reconocen y se unen sin vergüenza. Con los años, la rutina, el trabajo y los hijos pueden ir tapando esa cercanía sin que nadie lo decida. La distancia casi nunca llega de golpe; llega poco a poco. Y lo que se fue enfriando poco a poco también puede recuperarse poco a poco."
+                },
+                "en": {
+                  "title": "Made for companionship",
+                  "body": "Before any problem existed, this story shows that human beings weren't made to live isolated. Marriage shows up as companionship: two different people who see each other, recognize each other and come together without shame. Over the years, routine, work and kids can slowly cover up that closeness without anyone deciding it should. Distance almost never arrives all at once; it creeps in little by little. And what cooled off little by little can also be recovered little by little."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "Antes de seguir: tu seguridad es lo primero",
+                  "body": "Esta serie es para los desacuerdos, la distancia y el desgaste comunes de cualquier matrimonio. Si en tu relación hay golpes, empujones, amenazas, abuso sexual, insultos constantes, control del dinero o de tus movimientos, o si sientes miedo de tu pareja, eso no es un conflicto normal y no se resuelve con más paciencia. Lo primero es tu seguridad y la de tus hijos. Busca ayuda: en esta app, la sección «Violencia en el hogar» tiene líneas de ayuda, y también puedes hablar con alguien de tu confianza. Nada en estas páginas te pide quedarte en un lugar donde corres peligro."
+                },
+                "en": {
+                  "title": "Before you go on: your safety comes first",
+                  "body": "This series is for the ordinary disagreements, distance and wear and tear of any marriage. If your relationship involves hitting, shoving, threats, sexual abuse, constant insults, control over your money or where you go, or if you're afraid of your spouse, that isn't normal conflict, and more patience won't fix it. Your safety and your children's safety come first. Please reach out: the “Violence at home” section of this app has help lines, and you can also talk to someone you trust. Nothing in these pages asks you to stay somewhere you're in danger."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "choice",
+              "content": {
+                "es": {
+                  "question": "¿Cómo describirías tu matrimonio en esta etapa?",
+                  "options": [
+                    "Estamos bien, pero queremos estar mejor",
+                    "Vivimos en piloto automático",
+                    "Discutimos más de lo que conversamos",
+                    "Nos sentimos lejos y no sabemos cómo volver",
+                    "Prefiero no ponerle nombre todavía"
+                  ]
+                },
+                "en": {
+                  "question": "How would you describe your marriage right now?",
+                  "options": [
+                    "We're okay, but we want to be better",
+                    "We're living on autopilot",
+                    "We argue more than we talk",
+                    "We feel far apart and don't know how to get back",
+                    "I'd rather not put a name on it yet"
+                  ]
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Un sabio antiguo observa la vida y llega a una conclusión muy práctica sobre la ventaja de caminar con alguien al lado. Piensa en tu matrimonio mientras lees."
+                },
+                "en": {
+                  "intro": "An ancient sage watches how life works and reaches a very practical conclusion about the advantage of having someone beside you. Think about your marriage as you read."
+                }
+              },
+              "passages": ["ECC.4.9-ECC.4.11"]
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "En el poema, alguien invita a la persona que ama a salir juntos a disfrutar de una nueva estación; en Caná, la fiesta de bodas se queda sin vino y Jesús interviene. ¿Qué se ha ido acabando en tu matrimonio y qué te gustaría que volviera?"
+                },
+                "en": {
+                  "question": "In the poem, someone invites the person they love to go out together and enjoy a new season; at Cana, the wedding party runs out of wine and Jesus steps in. What has been running out in your marriage, and what would you like to see come back?"
+                }
+              },
+              "passages": ["SNG.2.10-SNG.2.13", "JHN.2.1-JHN.2.11"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "Piensa en una época en la que se sentían más cerca. ¿Qué hacían distinto entonces? ¿Qué de eso podrían recuperar hoy, aunque sea en pequeño?"
+                },
+                "en": {
+                  "prompt": "Think of a time when you felt closer to each other. What did you do differently back then? What part of that could you get back today, even in a small way?"
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Haz hoy algo pequeño que hacías al principio de la relación y que se perdió con la rutina: un mensaje a media tarde, un café juntos, una caminata corta, una pregunta sobre su día. No lo anuncies; solo hazlo y observa qué pasa."
+                },
+                "en": {
+                  "text": "Today, do one small thing you used to do early in your relationship that got lost in the routine: a midafternoon text, a coffee together, a short walk, a real question about their day. Don't announce it. Just do it and notice what happens."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "memory",
+              "content": {
+                "es": {
+                  "intro": "Una imagen sencilla del mismo sabio sobre lo que se vuelve más fuerte cuando no está solo. Practícala hasta poder decirla sin mirar."
+                },
+                "en": {
+                  "intro": "A simple image from the same sage about what grows stronger when it isn't on its own. Practice it until you can say it without looking."
+                }
+              },
+              "passages": ["ECC.4.12-ECC.4.12"]
+            }
+          ]
+        },
+        {
+          "title": { "es": "Escuchar antes de responder", "en": "Listening Before You Answer" },
+          "minutes": 10,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "Empiezas a contar algo que te preocupa y, antes de terminar, ya recibes una solución o una crítica. O tal vez quien lo hace eres tú: mientras tu pareja habla, ya estás preparando tu respuesta. Así, muchas conversaciones se convierten en discusiones, y muchas discusiones terminan en silencio."
+                },
+                "en": {
+                  "text": "You start sharing something that's worrying you, and before you've finished you're handed a solution or a criticism. Or maybe you're the one who does it: while your spouse is talking, you're already preparing your reply. That's how a lot of conversations turn into arguments, and a lot of arguments end in silence."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Santiago escribió una carta muy práctica. Aquí da tres consejos breves sobre cómo reaccionar cuando las emociones suben."
+                },
+                "en": {
+                  "intro": "James wrote a very practical letter. Here he gives three short pieces of advice about how to react when emotions run high."
+                }
+              },
+              "passages": ["JAS.1.19-JAS.1.20"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "Escuchar es una forma de amar",
+                  "body": "Casi todos creemos que sabemos escuchar, pero en una discusión solemos escuchar para defendernos, no para entender. Este texto propone un orden distinto al que seguimos por instinto: dar prioridad a entender antes que a responder, y no dejar que el enojo tome el control. Sentirse escuchado es una de las necesidades más profundas en una pareja. Muchas veces la otra persona no necesita que le des la razón ni que le resuelvas el problema, sino que comprendas lo que siente."
+                },
+                "en": {
+                  "title": "Listening is a way of loving",
+                  "body": "Most of us think we're good listeners, but in an argument we usually listen to defend ourselves, not to understand. This text suggests a different order from the one we follow by instinct: make understanding a priority over replying, and don't let anger take control. Feeling heard is one of the deepest needs in a couple. Often the other person doesn't need you to agree or to fix the problem. They need you to understand what they feel."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "reveal",
+              "content": {
+                "es": {
+                  "question": "¿Por qué nos cuesta más escuchar a nuestra pareja que a un amigo?",
+                  "answer": "Porque con la pareja hay historia. Cada frase llega cargada de discusiones pasadas, de heridas que no sanaron y del miedo a que nos culpen. Por eso reaccionamos al tono antes que al contenido, o respondemos a lo que creemos que va a decir. Escuchar de verdad implica poner todo eso en pausa un momento y preguntarte: ¿qué está tratando de decirme, más allá de cómo lo dice?"
+                },
+                "en": {
+                  "question": "Why is it harder to listen to our spouse than to a friend?",
+                  "answer": "Because with your spouse there's history. Every sentence arrives loaded with past arguments, hurts that never healed and the fear of being blamed. So we react to the tone before the content, or we answer what we think they're about to say. Really listening means putting all of that on pause for a moment and asking yourself: what are they trying to tell me, beyond the way they're saying it?"
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Unos proverbios antiguos sobre el poder de las palabras. Observa cómo describen el efecto que tiene el tono de una respuesta."
+                },
+                "en": {
+                  "intro": "A few ancient proverbs about the power of words. Notice how they describe the effect the tone of an answer can have."
+                }
+              },
+              "passages": ["PRO.15.1-PRO.15.4"]
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "El proverbio compara las palabras descuidadas con una herida y las sabias con una medicina; Pablo pide que lo que decimos ayude a construir. ¿Qué tipo de palabras usas más con tu pareja cuando hay cansancio?"
+                },
+                "en": {
+                  "question": "The proverb compares careless words to a wound and wise words to medicine; Paul asks that what we say help build others up. What kind of words do you use most with your spouse when you're worn out?"
+                }
+              },
+              "passages": ["PRO.12.18-PRO.12.18", "EPH.4.29-EPH.4.29"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "Recuerda la última conversación que terminó mal. Si pudieras volver a escuchar lo que tu pareja intentaba decir, ¿qué crees que realmente necesitaba de ti?"
+                },
+                "en": {
+                  "prompt": "Think back to the last conversation that went badly. If you could listen again to what your spouse was trying to say, what do you think they really needed from you?"
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Hoy propón diez minutos de conversación sin teléfonos. Que uno cuente cómo le fue en el día mientras el otro solo escucha; luego, quien escuchó repite con sus palabras lo que entendió. Después cambien de lugar. Sin corregir y sin dar consejos."
+                },
+                "en": {
+                  "text": "Today, suggest ten minutes of conversation without phones. One of you shares how the day went while the other just listens; then the listener repeats, in their own words, what they understood. Then switch. No correcting and no advice."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "memory",
+              "content": {
+                "es": {
+                  "intro": "Un proverbio breve y directo sobre lo que pasa cuando respondemos sin haber escuchado."
+                },
+                "en": {
+                  "intro": "A short, blunt proverb about what happens when we answer without having listened."
+                }
+              },
+              "passages": ["PRO.18.13-PRO.18.13"]
+            }
+          ]
+        },
+        {
+          "title": { "es": "Cuando discutimos", "en": "When We Fight" },
+          "minutes": 11,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "La discusión empezó por los platos sucios o por un comentario sin importancia, pero en diez minutos ya estaban hablando de algo de hace tres años. Suben las voces, alguien se va a otro cuarto y nadie gana. Al día siguiente el ambiente se siente pesado y nadie sabe bien cómo arreglarlo."
+                },
+                "en": {
+                  "text": "The argument started over dirty dishes or an offhand comment, but ten minutes later you were talking about something from three years ago. Voices rise, someone walks into another room, and nobody wins. The next day the air feels heavy and neither of you knows quite how to fix it."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "La misma primera pareja, ahora después de haber hecho algo que no debían. Fíjate en lo que hace cada uno cuando le preguntan qué pasó."
+                },
+                "en": {
+                  "intro": "The same first couple, now right after doing something they shouldn't have. Notice what each of them does when asked what happened."
+                }
+              },
+              "passages": ["GEN.3.8-GEN.3.13"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "El juego de la culpa",
+                  "body": "Esta historia antigua retrata algo que vemos en casi cualquier pelea: escondernos y señalar al otro. Él culpa a ella, y de paso a Dios; ella culpa a la serpiente. Nadie dice «fui yo». Cuando discutimos, solemos buscar al culpable en lugar de buscar la solución, y el problema se vuelve una competencia que nadie gana. Discutir no significa que su matrimonio esté fracasando; todas las parejas tienen conflictos. La diferencia está en cómo pelean. Una aclaración importante: si una discusión incluye golpes, amenazas o te deja con miedo, ya no es un conflicto de pareja; busca ayuda en la sección «Violencia en el hogar»."
+                },
+                "en": {
+                  "title": "The blame game",
+                  "body": "This ancient story captures something we see in almost every fight: hiding and pointing at the other person. He blames her, and God along the way; she blames the serpent. No one says, “It was me.” When we argue, we tend to look for someone to blame instead of a solution, and the problem turns into a competition nobody wins. Arguing doesn't mean your marriage is failing; every couple has conflict. The difference is how you fight. One important note: if an argument involves hitting, threats or leaves you afraid, it's no longer a couple's conflict. Please get help through the “Violence at home” section."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "choice",
+              "content": {
+                "es": {
+                  "question": "Cuando discuten, ¿qué sueles hacer tú?",
+                  "options": [
+                    "Subo la voz para que me escuchen",
+                    "Me callo y me alejo",
+                    "Saco temas del pasado",
+                    "Cedo rápido para que se acabe",
+                    "Quiero resolverlo todo en ese mismo momento"
+                  ]
+                },
+                "en": {
+                  "question": "When the two of you argue, what do you usually do?",
+                  "options": [
+                    "I raise my voice so I'll be heard",
+                    "I go quiet and pull away",
+                    "I bring up things from the past",
+                    "I give in quickly so it will end",
+                    "I want to settle everything right then and there"
+                  ]
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Jesús usa una imagen exagerada, casi cómica, sobre lo fácil que es ver los errores ajenos y no los propios."
+                },
+                "en": {
+                  "intro": "Jesus uses an exaggerated, almost comical image about how easy it is to see other people's faults and miss our own."
+                }
+              },
+              "passages": ["MAT.7.3-MAT.7.5"]
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "El proverbio compara el inicio de una pelea con agua que empieza a escaparse de una represa; Pablo admite que nos enojamos, pero pide no dejar que el enojo se instale. ¿Qué te ayuda a detenerte antes de que todo se desborde?"
+                },
+                "en": {
+                  "question": "The proverb compares the start of a quarrel to water beginning to leak from a dam; Paul admits we get angry, but asks us not to let anger settle in. What helps you stop before everything spills over?"
+                }
+              },
+              "passages": ["PRO.17.14-PRO.17.14", "EPH.4.26-EPH.4.27"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "Piensa en la discusión que más se repite entre ustedes. Debajo del enojo, ¿qué sientes realmente: miedo, cansancio, sentir que no te valoran u otra cosa? ¿Y qué crees que siente tu pareja?"
+                },
+                "en": {
+                  "prompt": "Think about the argument the two of you have most often. Underneath the anger, what do you really feel: fear, exhaustion, feeling unappreciated or something else? And what do you think your spouse feels?"
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Pónganse de acuerdo en una señal para hacer una pausa cuando una discusión se caliente, por ejemplo: «Necesito veinte minutos para calmarme y luego seguimos». Lo importante es volver a la conversación; una pausa no es una huida. Usa ese tiempo para respirar, no para preparar argumentos."
+                },
+                "en": {
+                  "text": "Agree together on a signal to take a break when an argument heats up, for example: “I need twenty minutes to calm down, and then let's keep talking.” What matters is coming back to the conversation; a break isn't running away. Use that time to breathe, not to prepare arguments."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "memory",
+              "content": {
+                "es": {
+                  "intro": "Un proverbio que le da la vuelta a la idea de quién es realmente fuerte."
+                },
+                "en": {
+                  "intro": "A proverb that turns upside down the idea of who is truly strong."
+                }
+              },
+              "passages": ["PRO.16.32-PRO.16.32"]
+            }
+          ]
+        },
+        {
+          "title": {
+            "es": "Pedir perdón y volver a empezar",
+            "en": "Apologizing and Starting Over"
+          },
+          "minutes": 11,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "Después de una pelea fuerte, al día siguiente los dos actúan como si nada hubiera pasado. Nadie pide perdón; simplemente se deja de hablar del tema. Pero la herida no se va. Se queda guardada en algún lugar y vuelve a salir en la siguiente discusión, más grande que antes."
+                },
+                "en": {
+                  "text": "After a big fight, the next day you both act as if nothing happened. No one apologizes; you just stop talking about it. But the hurt doesn't go away. It gets stored somewhere and comes back out in the next argument, bigger than before."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Años atrás, Jacob engañó a su hermano Esaú y huyó. Ahora tiene que volver a verlo, y tiene miedo. Observa lo que pasa cuando por fin se encuentran."
+                },
+                "en": {
+                  "intro": "Years earlier, Jacob cheated his brother Esau and ran away. Now he has to face him again, and he's afraid. Watch what happens when they finally meet."
+                }
+              },
+              "passages": ["GEN.33.1-GEN.33.4"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "Reparar no es fingir que no pasó",
+                  "body": "Perdonar no significa decir que lo que pasó no importa, ni olvidarlo de un día para otro. Tampoco significa aceptar que el daño se repita. Reparar una relación suele tener dos partes: quien hirió reconoce lo que hizo sin excusas, y quien fue herido decide no cobrar la deuda para siempre. La confianza se reconstruye con tiempo y con cambios concretos. Si una herida es muy profunda, como una infidelidad, vale la pena buscar juntos la ayuda de un consejero de parejas."
+                },
+                "en": {
+                  "title": "Repair isn't pretending it didn't happen",
+                  "body": "Forgiving doesn't mean saying that what happened doesn't matter, or forgetting it overnight. It doesn't mean accepting that the harm will keep happening, either. Repairing a relationship usually has two parts: the one who hurt the other owns what they did without excuses, and the one who was hurt chooses not to keep collecting on the debt forever. Trust is rebuilt with time and concrete changes. If a wound runs very deep, like infidelity, it's worth seeking help together from a couples counselor."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "reveal",
+              "content": {
+                "es": {
+                  "question": "¿Qué diferencia hay entre «perdón si te sentiste mal» y una disculpa de verdad?",
+                  "answer": "La primera frase pone el problema en lo que siente la otra persona; la segunda lo pone en lo que yo hice. Una disculpa sincera nombra la acción concreta («te hablé con desprecio delante de tu familia»), reconoce el daño, no agrega un «pero» lleno de excusas y dice qué se va a hacer distinto. Es más difícil, pero abre la puerta a la reconciliación de una manera que las disculpas a medias no logran."
+                },
+                "en": {
+                  "question": "What's the difference between “I'm sorry if you felt bad” and a real apology?",
+                  "answer": "The first sentence puts the problem in what the other person feels; the second puts it in what I did. A sincere apology names the specific action (“I spoke to you with contempt in front of your family”), acknowledges the harm, doesn't add a “but” full of excuses, and says what will be done differently. It's harder, but it opens the door to reconciliation in a way half-apologies never do."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Jesús cuenta la historia de un hijo que se fue de casa e hizo mucho daño. Fíjate en lo que hace su padre cuando lo ve volver a lo lejos."
+                },
+                "en": {
+                  "intro": "Jesus tells the story of a son who left home and caused a lot of pain. Notice what his father does when he sees him coming back in the distance."
+                }
+              },
+              "passages": ["LUK.15.20-LUK.15.24"]
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "El salmo describe a un Dios que aleja nuestras faltas en lugar de guardarlas; Jesús le responde a Pedro que el perdón no se mide con calculadora. ¿Qué ofensa sigues guardando en tu lista?"
+                },
+                "en": {
+                  "question": "The psalm describes a God who removes our wrongs instead of storing them up; Jesus tells Peter that forgiveness isn't measured with a calculator. What offense are you still keeping on your list?"
+                }
+              },
+              "passages": ["PSA.103.8-PSA.103.12", "MAT.18.21-MAT.18.22"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "¿Hay algo por lo que necesitas pedirle perdón a tu pareja? ¿Hay algo que necesitas perdonar? Escríbelo con calma y sin justificarte."
+                },
+                "en": {
+                  "prompt": "Is there something you need to apologize to your spouse for? Is there something you need to forgive? Write it down calmly, without justifying yourself."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Elige un momento tranquilo y usa una frase de reparación: «Me equivoqué cuando ___. Entiendo que te dolió porque ___. Quiero cambiar esto: ___. ¿Me perdonas?». No exijas una respuesta inmediata; dale a tu pareja el tiempo que necesite."
+                },
+                "en": {
+                  "text": "Choose a calm moment and use a repair phrase: “I was wrong when I ___. I understand it hurt you because ___. Here's what I want to change: ___. Will you forgive me?” Don't demand an immediate answer; give your spouse the time they need."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "memory",
+              "content": {
+                "es": {
+                  "intro": "Una frase de una carta antigua sobre tenerse paciencia y perdonarse, y sobre de dónde viene ese perdón."
+                },
+                "en": {
+                  "intro": "A line from an ancient letter about being patient with each other and forgiving, and about where that forgiveness comes from."
+                }
+              },
+              "passages": ["COL.3.13-COL.3.13"]
+            }
+          ]
+        },
+        {
+          "title": { "es": "El amor que se elige", "en": "The Love You Choose" },
+          "minutes": 11,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "Al principio todo era fácil: querías pasar tiempo juntos, se reían de todo y no hacía falta esforzarse. Hoy amar se parece más a una decisión que a un sentimiento, y a veces te preguntas si el amor se acabó. Quizá no se acabó; quizá solo está cambiando de forma."
+                },
+                "en": {
+                  "text": "In the beginning everything was easy: you wanted to spend time together, you laughed at everything and it took no effort. These days love feels more like a decision than a feeling, and sometimes you wonder whether the love is gone. Maybe it isn't gone. Maybe it's just changing shape."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Este texto se lee en muchas bodas, aunque no fue escrito para una boda. Fíjate en que casi todo lo que describe son acciones, no emociones."
+                },
+                "en": {
+                  "intro": "This text is read at a lot of weddings, even though it wasn't written for one. Notice that almost everything it describes is an action, not an emotion."
+                }
+              },
+              "passages": ["1CO.13.4-1CO.13.7"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "El amor también es algo que haces",
+                  "body": "Los sentimientos importan, pero suben y bajan con el cansancio, el estrés y las etapas de la vida. Este texto describe el amor como una serie de decisiones: tener paciencia, ser amable, no insistir en salirte con la tuya, no llevar la cuenta. Cuando el sentimiento está bajo, las decisiones pueden sostener la relación hasta que el sentimiento regrese, y muchas veces regresa. Eso sí: este amor no te pide tolerar el maltrato. Sobrellevar las dificultades normales no es lo mismo que aguantar la violencia."
+                },
+                "en": {
+                  "title": "Love is also something you do",
+                  "body": "Feelings matter, but they rise and fall with fatigue, stress and the seasons of life. This text describes love as a series of decisions: being patient, being kind, not insisting on getting your way, not keeping score. When the feeling is low, those decisions can hold the relationship up until the feeling returns, and it often does. One thing, though: this kind of love doesn't ask you to tolerate mistreatment. Bearing with ordinary difficulties is not the same as putting up with violence."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "choice",
+              "content": {
+                "es": {
+                  "question": "¿Qué parte del amor te cuesta más en esta etapa?",
+                  "options": [
+                    "Tener paciencia",
+                    "Ser amable cuando hay cansancio",
+                    "No insistir en que todo se haga a mi manera",
+                    "Dejar de llevar la cuenta de lo que me han hecho",
+                    "Seguir teniendo esperanza"
+                  ]
+                },
+                "en": {
+                  "question": "What part of love is hardest for you right now?",
+                  "options": [
+                    "Being patient",
+                    "Being kind when I'm worn out",
+                    "Not insisting that everything be done my way",
+                    "Letting go of the score I keep of what's been done to me",
+                    "Holding on to hope"
+                  ]
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Rut, una joven viuda, podía regresar a su tierra y empezar de nuevo. En lugar de eso, decide quedarse con su suegra Noemí. Fíjate en el tamaño de su compromiso."
+                },
+                "en": {
+                  "intro": "Ruth, a young widow, could have gone back to her homeland and started over. Instead, she decides to stay with her mother-in-law, Naomi. Notice how big her commitment is."
+                }
+              },
+              "passages": ["RUT.1.16-RUT.1.17"]
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "Jacob trabajó siete años por la persona que amaba; Jesús habla de un amor capaz de darlo todo por los demás. ¿Qué podrías darle hoy a tu matrimonio que te cueste algo de verdad?"
+                },
+                "en": {
+                  "question": "Jacob worked seven years for the person he loved; Jesus speaks of a love that can give everything for others. What could you give your marriage today that would really cost you something?"
+                }
+              },
+              "passages": ["GEN.29.20-GEN.29.20", "JHN.15.12-JHN.15.13"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "¿Cuándo elegiste amar a tu pareja aunque no lo sentías? ¿Qué necesita tu pareja de ti esta semana, aunque te cueste?"
+                },
+                "en": {
+                  "prompt": "When did you choose to love your spouse even though you didn't feel it? What does your spouse need from you this week, even if it's hard?"
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Hazle hoy esta pregunta a tu pareja: «¿Cómo puedo amarte mejor esta semana?». Escucha sin defenderte y elige una cosa concreta para hacerla. Además, dale las gracias por algo específico. Si sienten que están atorados, consideren buscar un consejero de parejas: pedir ayuda a tiempo también es amar."
+                },
+                "en": {
+                  "text": "Ask your spouse this question today: “How can I love you better this week?” Listen without getting defensive and pick one concrete thing to do. Also, thank them for something specific. If you feel stuck, consider seeing a couples counselor together: asking for help in time is a way of loving too."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "memory",
+              "content": {
+                "es": {
+                  "intro": "Una frase breve de una carta antigua que propone de dónde nace nuestra capacidad de amar."
+                },
+                "en": {
+                  "intro": "A short line from an ancient letter that suggests where our ability to love comes from."
+                }
+              },
+              "passages": ["1JN.4.19-1JN.4.19"]
+            },
+            {
+              "type": "connect",
+              "content": {
+                "es": {
+                  "text": "Llegaste al final de esta serie. Si te gustaría conversar con alguien sobre tu matrimonio o sobre las preguntas que surgieron estos días, podemos ponerte en contacto con una persona de una iglesia cercana, que también puede orientarles si buscan apoyo como pareja. Sin compromiso y a tu ritmo."
+                },
+                "en": {
+                  "text": "You've reached the end of this series. If you'd like to talk with someone about your marriage or about the questions that came up these past few days, we can connect you with someone from a church near you, who can also point you both toward support as a couple. No pressure, at your own pace."
+                }
+              },
+              "passages": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "track": "growing",
+      "title": {
+        "es": "Matrimonio: amar como Cristo nos amó",
+        "en": "Marriage: Loving as Christ Loved Us"
+      },
+      "summary": {
+        "es": "Una serie de cinco días para creyentes que quieren cuidar su matrimonio. Veremos el diseño de Dios para la pareja, el poder de las palabras, cómo enfrentar el conflicto sin herir, el perdón que nace del Evangelio y el amor que sirve y permanece a imagen de Cristo. Cada día termina con una oración sugerida.",
+        "en": "A five-day series for believers who want to care for their marriage. We'll look at God's design for marriage, the power of words, how to face conflict without wounding, the forgiveness that flows from the gospel, and the love that serves and stays, modeled on Christ. Each day ends with a suggested prayer."
+      },
+      "days": [
+        {
+          "title": { "es": "Un diseño que viene de Dios", "en": "A Design That Comes from God" },
+          "minutes": 11,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "Los domingos se sientan juntos en la iglesia, pero durante la semana funcionan como un equipo que administra horarios, cuentas y pendientes. Oran por muchas cosas, pero casi nunca juntos. Sin darse cuenta, el matrimonio se volvió un asunto práctico más, y no el regalo que Dios pensó desde el principio."
+                },
+                "en": {
+                  "text": "On Sundays you sit together at church, but during the week you run like a team managing schedules, bills and to-do lists. You pray about many things, but almost never together. Without noticing, your marriage has become one more practical arrangement instead of the gift God had in mind from the beginning."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Antes de que el pecado entrara al mundo, Dios mismo identifica una carencia en su creación. Observa lo que hace para resolverla y cómo describe el texto la unión de la primera pareja."
+                },
+                "en": {
+                  "intro": "Before sin entered the world, God himself identifies something missing in his creation. Notice what he does about it and how the text describes the union of the first couple."
+                }
+              },
+              "passages": ["GEN.2.18-GEN.2.25"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "El matrimonio fue idea de Dios",
+                  "body": "El matrimonio no es un invento cultural ni un contrato que nosotros diseñamos: nace del corazón de Dios. La palabra hebrea que el relato usa para describir a la mujer como compañera es ezer, la misma que el Antiguo Testamento usa para Dios cuando socorre a su pueblo; no habla de inferioridad, sino de una compañía que corresponde al otro. El diseño incluye formar un hogar nuevo, una unión profunda y una intimidad sin vergüenza. Cuando el matrimonio se reduce a logística, olvidamos que es un pacto delante de Dios y una de las imágenes que Él usa para mostrar su amor fiel."
+                },
+                "en": {
+                  "title": "Marriage was God's idea",
+                  "body": "Marriage isn't a cultural invention or a contract we designed: it comes from the heart of God. The Hebrew word the story uses to describe the woman as a companion is ezer, the same word the Old Testament uses for God when he comes to his people's aid; it doesn't imply inferiority, but a partner who truly corresponds to the other. The design includes forming a new household, a deep union and an intimacy without shame. When marriage shrinks down to logistics, we forget that it's a covenant before God and one of the pictures he uses to show his faithful love."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "Una palabra importante sobre tu seguridad",
+                  "body": "Esta serie es para los conflictos, la distancia y el desgaste comunes del matrimonio. El diseño de Dios nunca incluye la violencia. Si en tu hogar hay golpes, amenazas, abuso sexual, humillaciones constantes, control del dinero o de tus movimientos, o si sientes miedo de tu cónyuge, la prioridad es tu seguridad y la de tus hijos. La Biblia no te pide quedarte bajo el abuso ni someterte a él. Busca ayuda: la sección «Violencia en el hogar» de esta app tiene líneas de ayuda, y puedes hablar con tu pastor o con alguien de tu confianza. Pedir ayuda no es falta de fe ni una traición a tu matrimonio."
+                },
+                "en": {
+                  "title": "An important word about your safety",
+                  "body": "This series is for the ordinary conflicts, distance and wear and tear of marriage. God's design never includes violence. If your home involves hitting, threats, sexual abuse, constant humiliation, control over your money or where you go, or if you're afraid of your spouse, your safety and your children's safety come first. The Bible doesn't ask you to stay under abuse or submit to it. Please reach out: the “Violence at home” section of this app has help lines, and you can talk to your pastor or someone you trust. Asking for help isn't a lack of faith or a betrayal of your marriage."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "reveal",
+              "content": {
+                "es": {
+                  "question": "Si el matrimonio fue idea de Dios, ¿por qué cuesta tanto?",
+                  "answer": "Porque el diseño original fue herido por el pecado. Poco después de este relato, la primera pareja pasa de la cercanía a la culpa y al conflicto. Todos traemos al matrimonio nuestro egoísmo, nuestras heridas y nuestros miedos. Por eso el matrimonio cristiano no depende solo de la buena voluntad: necesita la gracia de Dios cada día. La buena noticia es que el mismo Dios que diseñó el matrimonio en el principio está dispuesto a restaurarlo hoy."
+                },
+                "en": {
+                  "question": "If marriage was God's idea, why is it so hard?",
+                  "answer": "Because the original design was wounded by sin. Shortly after this story, the first couple goes from closeness to blame and conflict. All of us bring our selfishness, our wounds and our fears into marriage. That's why Christian marriage doesn't run on good intentions alone: it needs God's grace every day. The good news is that the same God who designed marriage in the beginning is willing to restore it today."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Cuando le hacen a Jesús una pregunta difícil sobre el matrimonio, Él no empieza por las costumbres de su época, sino por el principio. Observa a qué relato regresa."
+                },
+                "en": {
+                  "intro": "When Jesus is asked a difficult question about marriage, he doesn't start with the customs of his day, but with the beginning. Notice which story he goes back to."
+                }
+              },
+              "passages": ["MAT.19.4-MAT.19.6"]
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "El sabio usa la imagen de un cordón trenzado que no se rompe fácilmente; Pablo llama a cuidar con esfuerzo la unidad que da el Espíritu. ¿Qué significa, en lo práctico, que Dios esté en el centro de su unión?"
+                },
+                "en": {
+                  "question": "The sage uses the image of a braided cord that doesn't break easily; Paul calls us to work hard at keeping the unity the Spirit gives. In practical terms, what does it mean for God to be at the center of your marriage?"
+                }
+              },
+              "passages": ["ECC.4.9-ECC.4.12", "EPH.4.2-EPH.4.3"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "¿Qué lugar tiene Dios hoy en tu matrimonio: el centro, un rincón o casi ninguno? Escribe una forma concreta en que podrían invitarlo a estar más presente."
+                },
+                "en": {
+                  "prompt": "What place does God have in your marriage today: the center, a corner or hardly any at all? Write down one concrete way you could invite him to be more present."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Esta semana, propón orar juntos cinco minutos antes de dormir, aunque sea con frases sencillas. Si a tu cónyuge todavía no le resulta cómodo, empieza tú orando cada día por su matrimonio, sin presionar."
+                },
+                "en": {
+                  "text": "This week, suggest praying together for five minutes before bed, even with simple words. If your spouse isn't comfortable with that yet, start by praying for your marriage on your own every day, without pressure."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "memory",
+              "content": {
+                "es": {
+                  "intro": "Un salmo breve sobre quién sostiene de verdad lo que construimos, incluido un hogar."
+                },
+                "en": {
+                  "intro": "A short psalm about who truly holds up what we build, a home included."
+                }
+              },
+              "passages": ["PSA.127.1-PSA.127.1"]
+            },
+            {
+              "type": "prayer",
+              "content": {
+                "es": {
+                  "text": "Padre, gracias porque el matrimonio fue idea tuya y no nuestra. Perdóname por las veces que lo he tratado como un trámite más y le he dado a mi cónyuge solo lo que me sobra de tiempo y de atención. Ayúdame a recibir a [nombre de tu cónyuge] como un regalo tuyo. Sé el centro de nuestro hogar y danos la gracia que no tenemos por nuestra cuenta. Si hay heridas o peligros que no he querido ver, dame valor para buscar ayuda. Renueva en nosotros la cercanía que pensaste desde el principio. En el nombre de Jesús, amén."
+                },
+                "en": {
+                  "text": "Father, thank you that marriage was your idea and not ours. Forgive me for the times I've treated it as one more task and given my spouse only my leftover time and attention. Help me receive [your spouse's name] as a gift from you. Be the center of our home and give us the grace we don't have on our own. If there are wounds or dangers I haven't wanted to see, give me courage to seek help. Renew in us the closeness you intended from the beginning. In Jesus' name, amen."
+                }
+              },
+              "passages": []
+            }
+          ]
+        },
+        {
+          "title": { "es": "Palabras que edifican", "en": "Words That Build Up" },
+          "minutes": 10,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "Con tus compañeros de trabajo o con los hermanos de la iglesia eliges tus palabras con cuidado. En casa, en cambio, se escapan el sarcasmo, el tono cortante o el silencio que castiga. A veces las personas que más amamos reciben la peor versión de nuestra manera de hablar."
+                },
+                "en": {
+                  "text": "With your coworkers or your brothers and sisters at church, you choose your words carefully. At home, though, the sarcasm, the sharp tone or the punishing silence slips out. Sometimes the people we love most get the worst version of the way we talk."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Pablo describe cómo se ve la vida nueva en Cristo en lo más cotidiano. Fíjate cuántas de estas instrucciones tienen que ver con la manera de hablar."
+                },
+                "en": {
+                  "intro": "Paul describes what new life in Christ looks like in the most everyday moments. Notice how many of these instructions have to do with the way we speak."
+                }
+              },
+              "passages": ["EPH.4.25-EPH.4.32"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "El hogar, primer lugar de la santidad",
+                  "body": "Pablo no separa la vida espiritual de la conversación diaria. Decir la verdad, manejar el enojo, elegir palabras que hagan bien y tratarse con bondad son frutos del Evangelio, no simples técnicas de comunicación. Incluso conecta nuestra forma de hablar con la obra del Espíritu Santo en nosotros. El matrimonio es uno de los lugares donde más se pone a prueba la fe, porque ahí no hay público: solo tú, tu cónyuge y Dios."
+                },
+                "en": {
+                  "title": "Home, the first place of holiness",
+                  "body": "Paul doesn't separate spiritual life from everyday conversation. Telling the truth, handling anger, choosing words that do good and treating each other with kindness are fruits of the gospel, not just communication techniques. He even connects the way we speak with the Holy Spirit's work in us. Marriage is one of the places where our faith is tested most, because there's no audience there: just you, your spouse and God."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "reveal",
+              "content": {
+                "es": {
+                  "question": "¿Es mejor quedarse en silencio para evitar pleitos?",
+                  "answer": "Depende del motivo. Callar para no herir en un momento de enojo puede ser sabiduría. Pero el silencio que castiga, el que se usa para controlar o para evitar siempre los temas difíciles, no es paz: es distancia. Pablo llama a hablar con verdad, y la verdad dicha con amor y en el momento oportuno construye. La meta no es callar ni explotar, sino hablar como alguien que ha recibido gracia."
+                },
+                "en": {
+                  "question": "Is it better to stay quiet to avoid fights?",
+                  "answer": "It depends on why. Holding your tongue so you won't wound someone in a moment of anger can be wisdom. But silence that punishes, that's used to control or to always avoid hard subjects, isn't peace: it's distance. Paul calls us to speak truthfully, and truth spoken with love at the right moment builds up. The goal isn't to clam up or to explode, but to speak like someone who has received grace."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Santiago usa imágenes muy fuertes para mostrar cuánto daño puede hacer algo tan pequeño como la lengua."
+                },
+                "en": {
+                  "intro": "James uses vivid images to show how much damage something as small as the tongue can do."
+                }
+              },
+              "passages": ["JAS.3.5-JAS.3.10"]
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "El proverbio muestra que las palabras pueden herir o sanar; Santiago pide dar prioridad a escuchar y no dejar que el enojo dirija la conversación. ¿Qué cambiaría en tu casa si practicaras esto durante una semana?"
+                },
+                "en": {
+                  "question": "The proverb shows that words can wound or heal; James asks us to make listening a priority and not let anger steer the conversation. What would change in your home if you practiced this for one week?"
+                }
+              },
+              "passages": ["PRO.12.18-PRO.12.18", "JAS.1.19-JAS.1.20"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "Piensa en la última semana. ¿Qué frases o tonos usaste con tu cónyuge que no usarías con nadie más? ¿Qué palabras de ánimo pudiste decir y no dijiste?"
+                },
+                "en": {
+                  "prompt": "Think about this past week. What phrases or tones did you use with your spouse that you wouldn't use with anyone else? What words of encouragement could you have said but didn't?"
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Durante siete días, separen diez minutos sin teléfonos para conversar. Cada uno responde: «¿Qué fue lo mejor y lo más difícil de tu día?». Quien escucha no corrige ni aconseja; solo pregunta y agradece. Además, dile hoy a tu cónyuge una palabra de ánimo concreta."
+                },
+                "en": {
+                  "text": "For seven days, set aside ten phone-free minutes to talk. Each of you answers, “What was the best and the hardest part of your day?” The listener doesn't correct or give advice; they just ask questions and say thanks. Also, give your spouse one specific word of encouragement today."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "memory",
+              "content": {
+                "es": {
+                  "intro": "Una oración breve de David pidiendo ayuda para cuidar lo que dice. Puedes hacerla tuya antes de cada conversación difícil."
+                },
+                "en": {
+                  "intro": "A short prayer of David asking for help to guard what he says. You can make it your own before every difficult conversation."
+                }
+              },
+              "passages": ["PSA.141.3-PSA.141.3"]
+            },
+            {
+              "type": "prayer",
+              "content": {
+                "es": {
+                  "text": "Señor, confieso que muchas veces hablo en casa de una manera que no refleja tu gracia. Perdóname por el sarcasmo, por las palabras duras y por los silencios que castigan. Ayúdame a cuidar mi lengua y a escuchar con paciencia. Que mis palabras le hagan bien a [nombre de tu cónyuge] y le den ánimo. Llena nuestras conversaciones de verdad y de ternura, y que nuestro hogar sea un lugar donde los dos se sientan escuchados. En el nombre de Jesús, amén."
+                },
+                "en": {
+                  "text": "Lord, I confess that I often speak at home in a way that doesn't reflect your grace. Forgive me for the sarcasm, the harsh words and the punishing silences. Help me watch my tongue and listen patiently. May my words do good to [your spouse's name] and give them courage. Fill our conversations with truth and tenderness, and make our home a place where we both feel heard. In Jesus' name, amen."
+                }
+              },
+              "passages": []
+            }
+          ]
+        },
+        {
+          "title": { "es": "Pelear sin herir", "en": "Conflict Without Wounds" },
+          "minutes": 11,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "La discusión empezó por algo pequeño y terminó con palabras que ninguno quería decir. Horas después llegan a la reunión de la iglesia sonriendo como si nada. Por dentro sabes que algo no está bien, pero no sabes cómo dar el primer paso."
+                },
+                "en": {
+                  "text": "The argument started over something small and ended with words neither of you meant to say. A few hours later you walk into church smiling as if nothing happened. Inside you know something isn't right, but you don't know how to take the first step."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Justo después de la primera desobediencia, la primera pareja se esconde. Observa cómo responde cada uno cuando Dios hace preguntas."
+                },
+                "en": {
+                  "intro": "Right after the first act of disobedience, the first couple hides. Notice how each of them responds when God asks questions."
+                }
+              },
+              "passages": ["GEN.3.8-GEN.3.13"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "Desde el Edén, nos escondemos y culpamos",
+                  "body": "El pecado no solo rompió la relación con Dios; también rompió la relación entre el hombre y la mujer. Pasaron de la intimidad sin vergüenza al miedo, a cubrirse y a culpar al otro. Ese mismo reflejo aparece en nuestros pleitos: nos defendemos, señalamos y justificamos. El Evangelio ofrece otro camino: como en Cristo ya fuimos perdonados, podemos dejar de defendernos y reconocer nuestra parte. Una aclaración: si en tus conflictos hay violencia, amenazas o miedo, eso no se resuelve con más humildad; busca ayuda y protección."
+                },
+                "en": {
+                  "title": "Since Eden, we hide and blame",
+                  "body": "Sin didn't only break our relationship with God; it also broke the relationship between the man and the woman. They went from intimacy without shame to fear, covering up and blaming each other. That same reflex shows up in our fights: we defend ourselves, point fingers and justify. The gospel offers another way: because we've already been forgiven in Christ, we can stop defending ourselves and own our part. One clarification: if your conflicts involve violence, threats or fear, more humility won't solve that. Seek help and protection."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "choice",
+              "content": {
+                "es": {
+                  "question": "¿Cuál es tu tendencia cuando hay conflicto en tu matrimonio?",
+                  "options": [
+                    "Atacar: subo el tono y busco ganar",
+                    "Huir: me callo, me encierro o me voy",
+                    "Acusar: saco la lista de errores pasados",
+                    "Ceder por miedo, aunque por dentro no tenga paz",
+                    "Espiritualizar: uso la Biblia para ganar la discusión"
+                  ]
+                },
+                "en": {
+                  "question": "What's your tendency when there's conflict in your marriage?",
+                  "options": [
+                    "Attack: I raise my voice and play to win",
+                    "Flee: I go quiet, shut down or leave",
+                    "Accuse: I pull out the list of past mistakes",
+                    "Give in out of fear, even though I'm not at peace inside",
+                    "Spiritualize: I use the Bible to win the argument"
+                  ]
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Santiago hace una pregunta directa sobre el origen de los pleitos y da una respuesta incómoda."
+                },
+                "en": {
+                  "intro": "James asks a blunt question about where quarrels come from and gives an uncomfortable answer."
+                }
+              },
+              "passages": ["JAS.4.1-JAS.4.3"]
+            },
+            {
+              "type": "reveal",
+              "content": {
+                "es": {
+                  "question": "¿Es pecado enojarse con mi cónyuge?",
+                  "answer": "No necesariamente. La Escritura distingue entre sentir enojo y pecar en el enojo. Hay enojos justos, por ejemplo ante una injusticia. El problema aparece cuando el enojo se convierte en desprecio, en venganza, en silencio que castiga o en palabras que destruyen. La pregunta no es si te enojas, sino qué haces con ese enojo y si lo llevas delante de Dios antes de descargarlo sobre tu cónyuge."
+                },
+                "en": {
+                  "question": "Is it a sin to get angry with my spouse?",
+                  "answer": "Not necessarily. Scripture distinguishes between feeling anger and sinning in anger. Some anger is right, for example in the face of injustice. The problem comes when anger turns into contempt, revenge, punishing silence or destructive words. The question isn't whether you get angry, but what you do with that anger, and whether you bring it before God before you unload it on your spouse."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "El proverbio aconseja detener una pelea antes de que crezca; Jesús pone la reconciliación incluso antes que la ofrenda. ¿Hay un conflicto sin resolver que estás llevando contigo cuando te acercas a Dios?"
+                },
+                "en": {
+                  "question": "The proverb advises stopping a quarrel before it grows; Jesus puts reconciliation even ahead of bringing an offering. Is there an unresolved conflict you're carrying with you when you come to God?"
+                }
+              },
+              "passages": ["PRO.17.14-PRO.17.14", "MAT.5.23-MAT.5.24"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "Santiago señala que los pleitos nacen de lo que deseamos. En tu último conflicto, ¿qué querías tanto que te llevó a herir: tener razón, respeto, descanso, control? Escríbelo con honestidad."
+                },
+                "en": {
+                  "prompt": "James points out that quarrels grow out of what we want. In your last conflict, what did you want so badly that it led you to wound: being right, respect, rest, control? Write it down honestly."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Hoy, antes de explicar en qué se equivocó tu cónyuge, reconoce en voz alta tu parte en el último conflicto: «En esto me equivoqué yo». Sin «pero». Si los pleitos se repiten y no logran salir del mismo círculo, busquen juntos a su pastor o a un consejero cristiano de parejas."
+                },
+                "en": {
+                  "text": "Today, before explaining where your spouse went wrong, say out loud what your part was in the last conflict: “This is where I was wrong.” No “but.” If the same fights keep coming back and you can't break the cycle, go together to your pastor or a Christian couples counselor."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "prayer",
+              "content": {
+                "es": {
+                  "text": "Padre, reconozco que en los conflictos tiendo a esconderme y a culpar, igual que la primera pareja. Muéstrame mi parte antes de señalar la de mi cónyuge. Saca a la luz los deseos que me llevan a pelear y ponlos bajo tu señorío. Dame humildad para reconocer mis errores, valor para buscar la reconciliación y sabiduría para pedir ayuda cuando no podamos con esto. Que tu Espíritu produzca en mí dominio propio. Haz de nuestro hogar un lugar de paz. En el nombre de Jesús, amén."
+                },
+                "en": {
+                  "text": "Father, I admit that in conflict I tend to hide and blame, just like the first couple. Show me my part before I point out my spouse's. Bring to light the desires that drive me to fight, and place them under your lordship. Give me humility to admit my mistakes, courage to seek reconciliation and wisdom to ask for help when this is more than we can handle. May your Spirit grow self-control in me. Make our home a place of peace. In Jesus' name, amen."
+                }
+              },
+              "passages": []
+            }
+          ]
+        },
+        {
+          "title": {
+            "es": "Perdonar como fuimos perdonados",
+            "en": "Forgiving as We've Been Forgiven"
+          },
+          "minutes": 11,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "Dijiste que habías perdonado, pero cada vez que discuten, la misma ofensa vuelve a salir. La tienes archivada y lista para usarla. Tal vez no lo notas, pero esa lista se ha convertido en una pared entre ustedes."
+                },
+                "en": {
+                  "text": "You said you'd forgiven, but every time you argue, the same offense comes back up. You have it filed away and ready to use. Maybe you don't notice it, but that list has become a wall between you."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Pablo describe el carácter con el que se visten quienes pertenecen a Cristo. Fíjate en la razón que da para perdonar y en lo que pone por encima de todo."
+                },
+                "en": {
+                  "intro": "Paul describes the character that those who belong to Christ put on like clothing. Notice the reason he gives for forgiving and what he places above everything else."
+                }
+              },
+              "passages": ["COL.3.12-COL.3.15"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "El perdón nace de haber sido perdonados",
+                  "body": "Pablo no basa el perdón en que el otro lo merezca, sino en que nosotros fuimos perdonados primero por el Señor. Perdonar es soltar el derecho a cobrar la deuda: renunciar a la venganza, al castigo y a usar la ofensa como arma. Pero perdonar no es lo mismo que reconciliarse ni que volver a confiar de inmediato. La confianza se reconstruye con arrepentimiento verdadero y con tiempo. Y el perdón nunca exige quedarse en una situación de peligro: puedes perdonar y, al mismo tiempo, protegerte."
+                },
+                "en": {
+                  "title": "Forgiveness flows from being forgiven",
+                  "body": "Paul doesn't base forgiveness on whether the other person deserves it, but on the fact that the Lord forgave us first. Forgiving means giving up the right to collect the debt: letting go of revenge, of punishment and of using the offense as a weapon. But forgiving isn't the same as reconciling or trusting again right away. Trust is rebuilt through genuine repentance and over time. And forgiveness never requires you to stay in a dangerous situation: you can forgive and protect yourself at the same time."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "reveal",
+              "content": {
+                "es": {
+                  "question": "Si perdono, ¿tengo que olvidar?",
+                  "answer": "No en el sentido de borrar la memoria. Cuando la Biblia habla de que Dios deja atrás nuestros pecados, quiere decir que decide no tomarlos en cuenta contra nosotros. Perdonar a tu cónyuge es algo parecido: tal vez recuerdes lo que pasó, pero decides no usarlo como arma ni volver a cobrarlo. A veces hay que renovar esa decisión muchas veces, sobre todo cuando el recuerdo duele."
+                },
+                "en": {
+                  "question": "If I forgive, do I have to forget?",
+                  "answer": "Not in the sense of erasing your memory. When the Bible talks about God putting our sins behind him, it means he chooses not to hold them against us. Forgiving your spouse is similar: you may still remember what happened, but you choose not to use it as a weapon or collect on it again. Sometimes you have to renew that decision many times, especially when the memory hurts."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Jesús cuenta una historia sobre dos deudas muy distintas. Fíjate en la diferencia entre lo que le perdonaron al siervo y lo que él se niega a perdonar."
+                },
+                "en": {
+                  "intro": "Jesus tells a story about two very different debts. Notice the gap between what the servant was forgiven and what he refuses to forgive."
+                }
+              },
+              "passages": ["MAT.18.23-MAT.18.33"]
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "El salmo describe cuánto aleja Dios nuestras faltas; Pablo pone el perdón de Dios en Cristo como medida del nuestro. ¿Qué ofensa de tu cónyuge necesitas mirar a la luz de todo lo que Dios te ha perdonado?"
+                },
+                "en": {
+                  "question": "The psalm describes how far God removes our wrongs; Paul makes God's forgiveness in Christ the measure of ours. Which offense of your spouse do you need to look at in light of everything God has forgiven you?"
+                }
+              },
+              "passages": ["PSA.103.8-PSA.103.12", "EPH.4.32-EPH.4.32"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "Escribe la ofensa que más te cuesta soltar. Luego escribe algo que Dios te ha perdonado a ti. ¿Qué cambia al ponerlas una junto a la otra?"
+                },
+                "en": {
+                  "prompt": "Write down the offense that's hardest for you to let go of. Then write something God has forgiven you. What changes when you put them side by side?"
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Busca un momento tranquilo para una conversación de reparación. Si te toca pedir perdón, nombra lo que hiciste sin excusas: «Me equivoqué cuando ___ y entiendo que te dolió». Si te toca perdonar, dilo con palabras. Si la herida es profunda, como una infidelidad, busquen la ayuda de su pastor o de un consejero cristiano."
+                },
+                "en": {
+                  "text": "Find a calm moment for a repair conversation. If you need to apologize, name what you did without excuses: “I was wrong when I ___, and I understand it hurt you.” If you need to forgive, say it out loud. If the wound is deep, like infidelity, seek help from your pastor or a Christian counselor."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "prayer",
+              "content": {
+                "es": {
+                  "text": "Señor Jesús, tú cargaste con toda mi deuda y me perdonaste por completo. Perdóname por guardar listas de ofensas mientras vivo de tu gracia. Hoy decido soltar [nombra la ofensa] y dejar de cobrarla. Sana lo que está herido en mí y en nuestro matrimonio. Si me toca pedir perdón, dame humildad para hacerlo sin excusas. Enséñanos a reconstruir la confianza con paciencia y verdad, y danos sabiduría para buscar ayuda donde haga falta. Que tu paz gobierne nuestro hogar. Amén."
+                },
+                "en": {
+                  "text": "Lord Jesus, you carried my whole debt and forgave me completely. Forgive me for keeping lists of offenses while I live by your grace. Today I choose to let go of [name the offense] and stop collecting on it. Heal what is wounded in me and in our marriage. If I need to ask forgiveness, give me humility to do it without excuses. Teach us to rebuild trust with patience and truth, and give us wisdom to seek help where we need it. May your peace rule our home. Amen."
+                }
+              },
+              "passages": []
+            }
+          ]
+        },
+        {
+          "title": { "es": "Servir y permanecer", "en": "Serving and Staying" },
+          "minutes": 11,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "Al casarte, tal vez pensabas mucho en lo que ibas a recibir: compañía, apoyo, comprensión. Con los años descubres que el matrimonio también pide dar cuando no hay ganas y servir cuando nadie lo nota. A veces te cansas de ser quien cede, y te preguntas si vale la pena."
+                },
+                "en": {
+                  "text": "When you got married, you may have thought a lot about what you would receive: companionship, support, understanding. Over the years you discover that marriage also asks you to give when you don't feel like it and to serve when no one notices. Sometimes you get tired of being the one who gives in, and you wonder if it's worth it."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "La noche antes de la cruz, Jesús hace la tarea de un sirviente. Observa la reacción de Pedro y lo que Jesús les pide al final."
+                },
+                "en": {
+                  "intro": "The night before the cross, Jesus does a servant's job. Notice Peter's reaction and what Jesus asks of them at the end."
+                }
+              },
+              "passages": ["JHN.13.4-JHN.13.15"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "Servir desde la seguridad del amor de Dios",
+                  "body": "Jesús no lavó los pies de sus discípulos por inseguridad ni para ganarse su aprecio: lo hizo con plena conciencia de quién era. El servicio en el matrimonio nace del mismo lugar: de saber que Dios nos ama, y no de la necesidad de que el otro nos pague. Este llamado es para los dos por igual; en un matrimonio cristiano, ambos se sirven mutuamente. Y servir no es permitir el abuso ni hacerse cómplice del pecado del otro: el amor de Cristo es humilde, pero no es ingenuo."
+                },
+                "en": {
+                  "title": "Serving from the security of God's love",
+                  "body": "Jesus didn't wash his disciples' feet out of insecurity or to win their approval: he did it fully aware of who he was. Service in marriage flows from the same place: from knowing that God loves us, not from needing the other person to pay us back. This call is for both spouses equally; in a Christian marriage, each serves the other. And serving doesn't mean allowing abuse or becoming an accomplice to the other's sin: Christ's love is humble, but it isn't naive."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "choice",
+              "content": {
+                "es": {
+                  "question": "¿Qué forma de servicio significaría más para tu cónyuge en esta etapa?",
+                  "options": [
+                    "Palabras de aprecio y reconocimiento",
+                    "Ayuda concreta con las tareas de la casa",
+                    "Tiempo juntos sin distracciones",
+                    "Detalles pequeños e inesperados",
+                    "No lo sé; necesito preguntarle"
+                  ]
+                },
+                "en": {
+                  "question": "What kind of service would mean the most to your spouse in this season?",
+                  "options": [
+                    "Words of appreciation and recognition",
+                    "Practical help with household tasks",
+                    "Time together without distractions",
+                    "Small, unexpected gestures",
+                    "I don't know; I need to ask"
+                  ]
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Rut tenía razones para irse, pero decide unir su futuro al de Noemí y al Dios de Israel. El libro usa una palabra hebrea para este tipo de lealtad: hesed, un amor fiel que permanece."
+                },
+                "en": {
+                  "intro": "Ruth had reasons to leave, but she chooses to bind her future to Naomi and to the God of Israel. The book uses a Hebrew word for this kind of loyalty: hesed, a faithful love that stays."
+                }
+              },
+              "passages": ["RUT.1.16-RUT.1.17"]
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "El poema celebra la fuerza del amor comprometido con imágenes de fuego y de agua; Pablo describe a Cristo, que se hizo siervo por amor. ¿Cómo se unen la pasión y la humildad en un matrimonio que permanece?"
+                },
+                "en": {
+                  "question": "The poem celebrates the strength of committed love with images of fire and water; Paul describes Christ, who became a servant out of love. How do passion and humility come together in a marriage that lasts?"
+                }
+              },
+              "passages": ["SNG.8.6-SNG.8.7", "PHP.2.3-PHP.2.8"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "¿En qué área de tu matrimonio te has cansado de servir? Escribe cómo cambiaría tu actitud si sirvieras pensando en Cristo y no en lo que recibes a cambio."
+                },
+                "en": {
+                  "prompt": "In what area of your marriage have you grown tired of serving? Write how your attitude would change if you served with Christ in mind rather than what you get in return."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Pregúntale hoy a tu cónyuge: «¿Cómo puedo amarte mejor esta semana?». Escucha sin defenderte y elige una acción concreta. Además, dale las gracias por algo específico que hace y que casi nunca le reconoces."
+                },
+                "en": {
+                  "text": "Ask your spouse today, “How can I love you better this week?” Listen without getting defensive and choose one concrete action. Also, thank them for something specific they do that you almost never acknowledge."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "memory",
+              "content": {
+                "es": {
+                  "intro": "Juan resume en una frase de dónde nace todo amor verdadero. Guárdala en tu corazón al cerrar esta serie."
+                },
+                "en": {
+                  "intro": "John sums up in one line where all true love comes from. Hold on to it as you close this series."
+                }
+              },
+              "passages": ["1JN.4.19-1JN.4.19"]
+            },
+            {
+              "type": "prayer",
+              "content": {
+                "es": {
+                  "text": "Señor Jesús, tú te inclinaste a lavar los pies de tus discípulos y diste tu vida por amor. Dame un corazón dispuesto a servir a mi cónyuge sin llevar la cuenta, no para ganarme su cariño, sino porque tu amor ya me sostiene. Cuando me canse, recuérdame tu ejemplo. Danos a los dos un amor fiel que permanezca en las buenas y en las difíciles, y que crezca con los años. Que nuestro matrimonio muestre a otros algo de tu amor. Gracias por acompañarnos en estos días. En tu nombre, amén."
+                },
+                "en": {
+                  "text": "Lord Jesus, you bent down to wash your disciples' feet and gave your life out of love. Give me a heart that's ready to serve my spouse without keeping score, not to earn their affection, but because your love already holds me up. When I'm tired, remind me of your example. Give us both a faithful love that stays through the good times and the hard ones, and that grows over the years. May our marriage show others something of your love. Thank you for walking with us these days. In your name, amen."
+                }
+              },
+              "passages": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 import { existsSync } from 'node:fs';
-import { readFile } from 'node:fs/promises';
+import { readdir, readFile } from 'node:fs/promises';
 import { seriesDocumentSchema } from '@bibleapp/shared';
 import { z } from 'zod';
 import type { Db } from '../db';
@@ -56,13 +56,22 @@ const seedFileSchema = z.object({
   series: z.array(seriesDocumentSchema.omit({ topicId: true })),
 });
 
-// apps/api/prisma/seed-data, seen from src/seed (tsx) or from dist (production image).
-const SEED_FILE = 'prisma/seed-data/anxiety-series.json';
-const fromSource = new URL(`../../${SEED_FILE}`, import.meta.url);
-const fromBuild = new URL(`../${SEED_FILE}`, import.meta.url);
-export const ANXIETY_SERIES_FILE = existsSync(fromSource) ? fromSource : fromBuild;
+export type SeedFile = z.infer<typeof seedFileSchema>;
 
-export async function readSeedFile(file: URL = ANXIETY_SERIES_FILE) {
+// apps/api/prisma/seed-data, seen from src/seed (tsx) or from dist (production image).
+const SEED_DIR = 'prisma/seed-data/';
+const fromSource = new URL(`../../${SEED_DIR}`, import.meta.url);
+const fromBuild = new URL(`../${SEED_DIR}`, import.meta.url);
+export const SEED_DATA_DIR = existsSync(fromSource) ? fromSource : fromBuild;
+export const ANXIETY_SERIES_FILE = new URL('anxiety-series.json', SEED_DATA_DIR);
+
+/** Every series file of the initial catalogue, one per topic. */
+export async function seedFiles(): Promise<URL[]> {
+  const names = (await readdir(SEED_DATA_DIR)).filter((name) => name.endsWith('-series.json'));
+  return names.sort().map((name) => new URL(name, SEED_DATA_DIR));
+}
+
+export async function readSeedFile(file: URL = ANXIETY_SERIES_FILE): Promise<SeedFile> {
   return seedFileSchema.parse(JSON.parse(await readFile(file, 'utf8')));
 }
 
@@ -73,18 +82,19 @@ export interface SeedResult {
 }
 
 /**
- * Idempotent: topics are upserted by slug; a sample series is created as a
- * global draft only if no global series with the same Spanish title exists.
+ * Idempotent: topics are upserted by slug; a series is created as a global
+ * draft only if no global series with the same Spanish title exists.
  * Only references are stored; the verses arrive from API.Bible after publishing.
  */
-export async function seedStudies(db: Db, file: URL = ANXIETY_SERIES_FILE): Promise<SeedResult> {
+export async function seedStudies(
+  db: Db,
+  files: readonly URL[] = [ANXIETY_SERIES_FILE],
+): Promise<SeedResult> {
   for (const topic of SEED_TOPICS) {
     const data = { isSensitive: false, ...topic };
     await db.topic.upsert({ where: { slug: topic.slug }, create: data, update: data });
   }
 
-  const seed = await readSeedFile(file);
-  const topic = await db.topic.findUniqueOrThrow({ where: { slug: seed.topicSlug } });
   // Drafts never trigger a sync or touch the budget, so the job queue is inert here.
   const editor = new EditorService({
     db,
@@ -95,18 +105,27 @@ export async function seedStudies(db: Db, file: URL = ANXIETY_SERIES_FILE): Prom
 
   let createdSeries = 0;
   let skippedSeries = 0;
-  for (const series of seed.series) {
-    const exists = await db.series.findFirst({
-      where: { scope: 'global', topicId: topic.id, track: series.track, titleEs: series.title.es },
-    });
-    if (exists) {
-      skippedSeries += 1;
-      continue;
+  for (const file of files) {
+    const seed = await readSeedFile(file);
+    const topic = await db.topic.findUniqueOrThrow({ where: { slug: seed.topicSlug } });
+    for (const series of seed.series) {
+      const exists = await db.series.findFirst({
+        where: {
+          scope: 'global',
+          topicId: topic.id,
+          track: series.track,
+          titleEs: series.title.es,
+        },
+      });
+      if (exists) {
+        skippedSeries += 1;
+        continue;
+      }
+      const access = { scope: 'global' } as const;
+      const id = await editor.create(access, null, { topicId: topic.id, track: series.track });
+      await editor.save(access, id, { ...series, topicId: topic.id });
+      createdSeries += 1;
     }
-    const access = { scope: 'global' } as const;
-    const id = await editor.create(access, null, { topicId: topic.id, track: series.track });
-    await editor.save(access, id, { ...series, topicId: topic.id });
-    createdSeries += 1;
   }
   return { topics: SEED_TOPICS.length, createdSeries, skippedSeries };
 }

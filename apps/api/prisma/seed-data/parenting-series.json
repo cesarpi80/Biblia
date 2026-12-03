@@ -1,0 +1,1336 @@
+{
+  "topicSlug": "parenting",
+  "series": [
+    {
+      "track": "exploring",
+      "title": {
+        "es": "Criar sin manual",
+        "en": "Parenting Without a Manual"
+      },
+      "summary": {
+        "es": "Cinco días para quienes crían o cuidan a un niño o a un adolescente: madres, padres, abuelas, abuelos, familias ensambladas o tutores. Sin sermones ni recetas perfectas. Leerás textos antiguos que hablan con honestidad de la ternura, la paciencia, el enojo y la espera, y encontrarás pasos sencillos para esta semana. No necesitas creer nada de antemano; solo trae a tu familia contigo.",
+        "en": "Five days for anyone raising or caring for a child or a teenager: mothers, fathers, grandparents, blended families or guardians. No lectures and no perfect formulas. You'll read ancient texts that speak honestly about tenderness, patience, anger and waiting, and you'll find simple steps for this week. You don't need to believe anything first. Just bring your family with you."
+      },
+      "days": [
+        {
+          "title": { "es": "Nadie nace sabiendo", "en": "Nobody Starts Out Knowing How" },
+          "minutes": 10,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "Llegaste tarde a la salida de la escuela, olvidaste la reunión de padres y la cena fue otra vez algo rápido. En redes sociales todas las familias parecen tranquilas y organizadas. Por la noche, cuando la casa por fin se calla, aparece la pregunta: ¿lo estaré haciendo mal? Si te la has hecho, no eres la única persona."
+                },
+                "en": {
+                  "text": "You were late for school pickup, you forgot the parent meeting, and dinner was something quick again. On social media every family looks calm and organized. At night, when the house finally goes quiet, the question shows up: am I doing this wrong? If you've asked it, you're not the only one."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Un poema muy antiguo usa la imagen de un padre para hablar de Dios. Fíjate en lo que Dios sabe de nosotros y en cómo responde."
+                },
+                "en": {
+                  "intro": "A very old poem uses the picture of a father to talk about God. Notice what God knows about us and how he responds."
+                }
+              },
+              "passages": ["PSA.103.13-PSA.103.14"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "Nadie te pide perfección",
+                  "body": "Este poema describe a Dios con una imagen familiar: la de un padre que trata a sus hijos con ternura, no con una lista de errores. Y añade algo que alivia: Dios conoce nuestros límites. No espera que seas una máquina incansable. Ninguna familia viene con manual, y todas son distintas: hay quienes crían en pareja, a solas, desde la casa de los abuelos, en una familia ensamblada o con un hijo que necesita cuidados especiales. En todos los casos, los niños no necesitan a alguien perfecto; necesitan a alguien presente, que se equivoca, lo reconoce y vuelve a intentarlo."
+                },
+                "en": {
+                  "title": "No one is asking you to be perfect",
+                  "body": "This poem describes God with a familiar picture: a father who treats his children with tenderness, not with a list of their mistakes. And it adds something that brings relief: God knows our limits. He doesn't expect you to be a tireless machine. No family comes with a manual, and every family is different. Some people parent as a couple, some on their own, some from the grandparents' house, in a blended family or with a child who needs special care. In every case, children don't need someone perfect. They need someone present, who gets things wrong, admits it and tries again."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "choice",
+              "content": {
+                "es": {
+                  "question": "¿Qué es lo que más te pesa en esta etapa de la crianza?",
+                  "options": [
+                    "El cansancio y la falta de tiempo",
+                    "La culpa por errores que ya cometí",
+                    "No saber cómo poner límites",
+                    "Hacerlo con poca ayuda o sin ayuda",
+                    "La preocupación por el futuro de mis hijos"
+                  ]
+                },
+                "en": {
+                  "question": "What weighs on you most in this stage of parenting?",
+                  "options": [
+                    "Exhaustion and not enough time",
+                    "Guilt over mistakes I've already made",
+                    "Not knowing how to set limits",
+                    "Doing it with little or no help",
+                    "Worry about my children's future"
+                  ]
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Una familia viaja a una fiesta en Jerusalén y, de regreso, se da cuenta de que su hijo de doce años no viene con ellos. Sí, se trata de Jesús y de sus padres."
+                },
+                "en": {
+                  "intro": "A family travels to a festival in Jerusalem and, on the way home, realizes their twelve-year-old isn't with them. Yes, this is Jesus and his parents."
+                }
+              },
+              "passages": ["LUK.2.41-LUK.2.52"]
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "El primer texto compara el amor de Dios con el de una madre por su bebé; en el segundo, Jesús parte del deseo natural de los padres de darles a sus hijos lo que necesitan. ¿Qué cosas buenas sí les estás dando a los tuyos, aunque no lo hagas todo bien?"
+                },
+                "en": {
+                  "question": "The first text compares God's love to a mother's love for her baby; in the second, Jesus starts from every parent's natural desire to give their children what they need. What good things are you already giving yours, even if you don't get everything right?"
+                }
+              },
+              "passages": ["ISA.49.15-ISA.49.16", "MAT.7.9-MAT.7.11"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "Escribe un error de crianza que todavía te pesa. Luego escribe tres cosas que sí estás haciendo bien, aunque te parezcan pequeñas."
+                },
+                "en": {
+                  "prompt": "Write down one parenting mistake that still weighs on you. Then write three things you are doing well, even if they seem small."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Hoy dale a uno de tus hijos quince minutos de atención completa: sin teléfono, sin corregir y sin prisa. Juega, escucha o simplemente acompaña lo que esté haciendo. No tiene que ser perfecto; solo presente."
+                },
+                "en": {
+                  "text": "Today, give one of your children fifteen minutes of undivided attention: no phone, no correcting, no rushing. Play, listen or just join in whatever they're doing. It doesn't have to be perfect. Just present."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "memory",
+              "content": {
+                "es": {
+                  "intro": "Una imagen antigua del consuelo de Dios, tomada de la vida de cualquier hogar. Guárdala para los días difíciles."
+                },
+                "en": {
+                  "intro": "An ancient picture of God's comfort, taken from everyday life at home. Keep it for the hard days."
+                }
+              },
+              "passages": ["ISA.66.13-ISA.66.13"]
+            }
+          ]
+        },
+        {
+          "title": { "es": "Un regalo, no un proyecto", "en": "A Gift, Not a Project" },
+          "minutes": 10,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "Antes de que llegara a tu vida ya tenías planes: la escuela, los deportes, lo que estudiaría algún día. Ahora crece y no se parece mucho a lo que imaginabas: tiene otro carácter, otros gustos o necesidades que no esperabas. A veces cuesta ver a la persona que tienes enfrente sin compararla con la que soñaste."
+                },
+                "en": {
+                  "text": "Before this child came into your life, you already had plans: the school, the sports, what they'd study someday. Now they're growing up and don't look much like what you imagined. They have a different personality, different interests or needs you didn't expect. Sometimes it's hard to see the person in front of you without comparing them to the one you dreamed of."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "El autor de este poema piensa en el tiempo antes de nacer. Mientras lees, piensa en cada uno de tus hijos."
+                },
+                "en": {
+                  "intro": "The author of this poem thinks about the time before he was born. As you read, think about each of your children."
+                }
+              },
+              "passages": ["PSA.139.13-PSA.139.16"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "Cada hijo es alguien, no algo",
+                  "body": "Este poema describe a cada persona como formada con cuidado y conocida por Dios desde antes de nacer. Eso cambia la manera de mirar a un hijo. No es un proyecto para corregir ni una segunda oportunidad para cumplir nuestros propios sueños. Es alguien con un valor propio, que se nos confió por un tiempo. Esto vale para los hijos biológicos y adoptivos, para los nietos que crías y para el niño que necesita más cuidados que los demás. Ninguno es un error ni un plan B."
+                },
+                "en": {
+                  "title": "Every child is someone, not something",
+                  "body": "This poem describes every person as carefully formed and known by God before birth. That changes the way you look at a child. A child isn't a project to fix or a second chance to live out our own dreams. A child is someone with worth of their own, entrusted to us for a while. That's true of biological and adopted children, of grandchildren you're raising, and of the child who needs more care than the others. None of them is a mistake or a plan B."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "reveal",
+              "content": {
+                "es": {
+                  "question": "Si los hijos son un regalo, ¿por qué a veces se sienten como una carga?",
+                  "answer": "Porque las dos cosas pueden ser verdad al mismo tiempo. Un regalo valioso también exige tiempo, dinero, sueño y paciencia. Sentir cansancio o frustración no significa que no ames a tus hijos; significa que tienes límites, como todo ser humano. El problema no es sentir el peso, sino olvidar el valor de lo que cargas. Decirlo en voz alta con alguien de confianza suele aligerarlo, y pedir ayuda con el cuidado de los niños no es fracasar."
+                },
+                "en": {
+                  "question": "If children are a gift, why do they sometimes feel like a burden?",
+                  "answer": "Because both things can be true at once. A valuable gift also takes time, money, sleep and patience. Feeling tired or frustrated doesn't mean you don't love your children; it means you have limits, like every human being. The problem isn't feeling the weight, but forgetting the value of what you're carrying. Saying it out loud to someone you trust usually makes it lighter, and asking for help with childcare isn't failing."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Unas personas llevan a sus niños a Jesús, y sus seguidores intentan impedirlo. Observa cómo reacciona él."
+                },
+                "en": {
+                  "intro": "Some people bring their children to Jesus, and his followers try to stop them. Watch how he reacts."
+                }
+              },
+              "passages": ["MRK.10.13-MRK.10.16"]
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "Ana, una madre que esperó años para tener un hijo, reconoce que lo recibió de Dios; Jesús pone a un niño en el centro de un grupo de adultos. ¿Qué cambiaría si vieras a tus hijos como alguien que recibiste y no como algo que te pertenece?"
+                },
+                "en": {
+                  "question": "Hannah, a mother who waited years for a child, acknowledges that she received him from God; Jesus puts a child in the middle of a group of adults. What would change if you saw your children as someone you received rather than something you own?"
+                }
+              },
+              "passages": ["1SA.1.26-1SA.1.28", "MAT.18.1-MAT.18.5"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "Piensa en cada uno de tus hijos o en los niños que cuidas. Escribe una cualidad de cada uno que no tenga nada que ver con sus logros."
+                },
+                "en": {
+                  "prompt": "Think about each of your children, or the children in your care. Write down one quality in each of them that has nothing to do with what they achieve."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Hoy dile a cada uno de tus hijos, con palabras concretas, algo que valoras de quien es, no de lo que hace. Por ejemplo: «Me gusta cómo te fijas en los demás». Si son mayores o viven lejos, envíalo en un mensaje."
+                },
+                "en": {
+                  "text": "Today, tell each of your children, in specific words, something you value about who they are, not what they do. For example: “I love how you notice other people.” If they're older or live far away, send it in a message."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "memory",
+              "content": {
+                "es": {
+                  "intro": "Una frase breve de un poema antiguo sobre la familia. Repítela cuando la rutina te haga olvidar lo que tienes en casa."
+                },
+                "en": {
+                  "intro": "A short line from an ancient poem about family. Repeat it when routine makes you forget what you have at home."
+                }
+              },
+              "passages": ["PSA.127.3-PSA.127.3"]
+            }
+          ]
+        },
+        {
+          "title": { "es": "Cuando se acaba la paciencia", "en": "When Your Patience Runs Out" },
+          "minutes": 10,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "Ya pediste cinco veces que se pusieran los zapatos. Van tarde, el tráfico no avanza y en el asiento de atrás empieza una pelea. De pronto escuchas tu propia voz gritando más fuerte de lo que querías. Después, en silencio, llega la culpa."
+                },
+                "en": {
+                  "text": "You've already asked five times for shoes to go on. You're running late, traffic isn't moving and a fight breaks out in the back seat. Suddenly you hear your own voice yelling louder than you meant to. Afterward, in the silence, the guilt comes."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Santiago, hermano de Jesús, escribió un consejo práctico que parece pensado para cualquier casa con niños."
+                },
+                "en": {
+                  "intro": "James, the brother of Jesus, wrote a piece of practical advice that could have been written for any home with kids."
+                }
+              },
+              "passages": ["JAS.1.19-JAS.1.20"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "El enojo enseña mal",
+                  "body": "Enojarse es humano, y muchas veces hay buenas razones. Pero el enojo sin control casi nunca logra lo que buscamos: los niños aprenden miedo, no sabiduría. Corregir no es descargar la frustración; es enseñar con paciencia y poner límites claros con cariño. Por eso vale la pena detenerse antes de reaccionar, sobre todo en caliente. Y algo importante: si en tu casa los gritos se vuelven golpes, si temes hacerle daño a un niño o si alguien en casa te hace daño a ti o a tus hijos, busca ayuda hoy mismo con un profesional, una línea de apoyo o alguien de confianza. Pedir ayuda protege a tu familia."
+                },
+                "en": {
+                  "title": "Anger is a poor teacher",
+                  "body": "Getting angry is human, and there are often good reasons for it. But anger out of control almost never gets us what we want: children learn fear, not wisdom. Correcting a child isn't unloading your frustration; it's teaching with patience and setting clear limits with love. That's why it's worth stopping before you react, especially in the heat of the moment. And one important thing: if yelling at home turns into hitting, if you're afraid you might hurt a child, or if someone at home is hurting you or your children, reach out for help today to a professional, a helpline or someone you trust. Asking for help protects your family."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "reveal",
+              "content": {
+                "es": {
+                  "question": "¿Cuál es la diferencia entre castigar y disciplinar?",
+                  "answer": "Castigar mira hacia atrás: busca que el niño pague por lo que hizo. Disciplinar mira hacia adelante: busca que aprenda algo para la próxima vez. La palabra disciplina tiene la misma raíz que discípulo, alguien que aprende. Un límite claro, una consecuencia razonable y una conversación tranquila enseñan mucho más que un grito o un golpe. La buena disciplina deja al niño corregido, pero seguro de tu cariño."
+                },
+                "en": {
+                  "question": "What's the difference between punishment and discipline?",
+                  "answer": "Punishment looks backward: it wants the child to pay for what they did. Discipline looks forward: it wants the child to learn something for next time. The word discipline shares a root with disciple, someone who learns. A clear limit, a reasonable consequence and a calm conversation teach far more than yelling or hitting. Good discipline leaves a child corrected but still sure of your love."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Una instrucción breve escrita a familias del siglo primero, cuando los padres tenían un poder casi absoluto sobre sus hijos. Fíjate a quién va dirigida."
+                },
+                "en": {
+                  "intro": "A short instruction written to first-century families, at a time when fathers had almost absolute power over their children. Notice who it's addressed to."
+                }
+              },
+              "passages": ["COL.3.21-COL.3.21"]
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "Un proverbio habla de cómo el tono de una respuesta puede calmar o encender una discusión; Pablo describe cómo se ve el amor en la vida diaria. ¿Qué rasgo de esa descripción le hace más falta hoy a tu casa?"
+                },
+                "en": {
+                  "question": "A proverb talks about how the tone of a reply can calm an argument or set it on fire; Paul describes what love looks like in daily life. Which part of that description does your home need most right now?"
+                }
+              },
+              "passages": ["PRO.15.1-PRO.15.1", "1CO.13.4-1CO.13.7"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "¿Qué situaciones te hacen perder la paciencia con más facilidad? ¿Qué pasa dentro de ti en esos momentos: cansancio, miedo, prisa, recuerdos de tu propia infancia?"
+                },
+                "en": {
+                  "prompt": "What situations make you lose your patience most easily? What's going on inside you in those moments: exhaustion, fear, hurry, memories from your own childhood?"
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "La próxima vez que sientas que vas a explotar, detente, respira tres veces y, si es seguro, sal un momento de la habitación. Y si hoy le gritaste a uno de tus hijos, acércate y dile: «Me equivoqué al hablarte así. Lo siento». Pedir perdón también se enseña con el ejemplo."
+                },
+                "en": {
+                  "text": "The next time you feel like you're about to explode, stop, take three breaths and, if it's safe, step out of the room for a moment. And if you yelled at one of your kids today, go to them and say, “I was wrong to talk to you that way. I'm sorry.” Saying sorry is also taught by example."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "memory",
+              "content": {
+                "es": {
+                  "intro": "Un poema antiguo describe el carácter de Dios. Es un buen modelo para quien cría: memorízalo para los momentos de tensión."
+                },
+                "en": {
+                  "intro": "An ancient poem describes God's character. It's a good model for anyone raising children: memorize it for tense moments."
+                }
+              },
+              "passages": ["PSA.103.8-PSA.103.8"]
+            }
+          ]
+        },
+        {
+          "title": { "es": "Lo que se aprende en casa", "en": "What Children Learn at Home" },
+          "minutes": 10,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "Le pides que deje el teléfono mientras tú revisas el tuyo en la mesa. Le pides que no grite, gritando. Un día escuchas a tu hijo o a tu hija repetir una frase tuya, con tu mismo tono, y te quedas sin palabras. Los niños aprenden más de lo que ven que de lo que les decimos."
+                },
+                "en": {
+                  "text": "You tell them to put the phone down while you check yours at the table. You tell them not to yell, while yelling. One day you hear your child repeat something you say, in exactly your tone, and you're speechless. Kids learn more from what they see than from what we tell them."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Hace más de tres mil años, Moisés le dio a todo un pueblo instrucciones para pasar sus valores a la siguiente generación. Fíjate en los momentos del día que menciona."
+                },
+                "en": {
+                  "intro": "More than three thousand years ago, Moses gave an entire people instructions for passing their values on to the next generation. Notice the moments of the day he mentions."
+                }
+              },
+              "passages": ["DEU.6.4-DEU.6.9"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "Las conversaciones que más enseñan",
+                  "body": "Este texto no habla de clases ni de discursos largos. Habla de lo que se vive en los momentos comunes de cada día, de la mañana a la noche. Y antes de hablar de enseñar a los hijos, habla del corazón de quien enseña. Lo que de verdad nos importa se nota en cómo vivimos, y los niños lo absorben. No hace falta ser una persona perfecta; hace falta ser coherente, reconocer cuando no lo eres y aprovechar los momentos sencillos para conversar."
+                },
+                "en": {
+                  "title": "The conversations that teach the most",
+                  "body": "This text isn't about classes or long speeches. It's about what happens in the ordinary moments of each day, from morning to night. And before it talks about teaching children, it talks about the heart of the one who teaches. What really matters to us shows in how we live, and children soak it up. You don't need to be a perfect person. You need to be consistent, admit it when you aren't, and use the simple moments to talk."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "choice",
+              "content": {
+                "es": {
+                  "question": "¿Dónde se dan las mejores conversaciones con tus hijos?",
+                  "options": [
+                    "En el auto o en el transporte",
+                    "Durante la comida",
+                    "Antes de dormir",
+                    "Haciendo algo juntos: cocinar, jugar, caminar",
+                    "Todavía casi no tenemos esas conversaciones"
+                  ]
+                },
+                "en": {
+                  "question": "Where do your best conversations with your children happen?",
+                  "options": [
+                    "In the car or on the bus",
+                    "During meals",
+                    "At bedtime",
+                    "Doing something together: cooking, playing, walking",
+                    "We hardly have those conversations yet"
+                  ]
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Pablo le escribe a Timoteo, un joven líder, y menciona a dos mujeres de su familia que marcaron su vida."
+                },
+                "en": {
+                  "intro": "Paul writes to Timothy, a young leader, and mentions two women in his family who shaped his life."
+                }
+              },
+              "passages": ["2TI.1.5-2TI.1.5"]
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "El poema habla de contarle a la siguiente generación lo que hemos vivido; Pablo se compara con una madre que cuida y con un padre que anima. ¿Qué historia de tu vida te gustaría que tus hijos conocieran?"
+                },
+                "en": {
+                  "question": "The poem talks about telling the next generation what we've lived through; Paul compares himself to a mother who cares and a father who encourages. What story from your life would you like your children to know?"
+                }
+              },
+              "passages": ["PSA.78.4-PSA.78.7", "1TH.2.7-1TH.2.12"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "¿Quién te enseñó a ti lo más valioso que sabes? ¿Lo aprendiste con sus palabras o con su ejemplo? ¿Qué te gustaría que tus hijos aprendieran de ti sin que tengas que decirlo?"
+                },
+                "en": {
+                  "prompt": "Who taught you the most valuable things you know? Did you learn them from their words or from their example? What would you like your children to learn from you without your having to say it?"
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Organiza esta semana una comida en familia sin pantallas, aunque sea sencilla. Haz una pregunta abierta, como «¿Qué fue lo mejor y lo más difícil de tu día?», y escucha sin corregir. Cuenta tú también algo de tu día."
+                },
+                "en": {
+                  "text": "Plan one family meal this week without screens, even a simple one. Ask an open question, like “What was the best and the hardest part of your day?” and listen without correcting. Share something about your own day too."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "memory",
+              "content": {
+                "es": {
+                  "intro": "Una línea de un poema antiguo sobre lo que pasa de una generación a otra."
+                },
+                "en": {
+                  "intro": "A line from an ancient poem about what gets passed from one generation to the next."
+                }
+              },
+              "passages": ["PSA.145.4-PSA.145.4"]
+            }
+          ]
+        },
+        {
+          "title": { "es": "Cuando se alejan", "en": "When They Pull Away" },
+          "minutes": 11,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "Antes te lo contaba todo; ahora responde con monosílabos y cierra la puerta de su cuarto. O quizá tu hijo ya es adulto, tomó decisiones que te duelen y casi no llama. Te preguntas en qué fallaste y si algún día volverán a estar cerca. Esa espera es una de las más difíciles de la vida."
+                },
+                "en": {
+                  "text": "They used to tell you everything; now you get one-word answers and a closed bedroom door. Or maybe your child is already an adult, has made choices that hurt you and hardly ever calls. You wonder where you went wrong and whether you'll ever be close again. That kind of waiting is one of the hardest things in life."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Jesús cuenta la historia de un hijo que pide su parte de la herencia antes de tiempo y se va lejos. Lee la primera parte."
+                },
+                "en": {
+                  "intro": "Jesus tells the story of a son who asks for his share of the inheritance early and goes far away. Read the first part."
+                }
+              },
+              "passages": ["LUK.15.11-LUK.15.19"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "Un padre que dejó la puerta abierta",
+                  "body": "En esta historia el padre no es presentado como un mal padre, y aun así su hijo se va. Eso dice algo importante: las decisiones de un hijo no siempre son el resultado de los errores de sus padres. Si te equivocaste, vale la pena reconocerlo y pedir perdón, pero no cargues con lo que no te toca. Fíjate también en lo que el padre no hace: no persigue a su hijo para controlarlo ni le cierra la puerta. Respeta su libertad y deja abierto el camino de regreso."
+                },
+                "en": {
+                  "title": "A father who left the door open",
+                  "body": "In this story the father isn't portrayed as a bad father, and his son still leaves. That says something important: a child's choices aren't always the result of their parents' mistakes. If you got things wrong, it's worth admitting it and saying sorry, but don't carry what isn't yours to carry. Notice, too, what the father doesn't do: he doesn't chase his son down to control him, and he doesn't shut the door on him. He respects his freedom and leaves the way home open."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "reveal",
+              "content": {
+                "es": {
+                  "question": "¿Cómo se ama a un hijo que se aleja sin aprobar todo lo que hace?",
+                  "answer": "Separando a la persona de sus decisiones. Puedes decir con claridad lo que te preocupa y mantener límites sanos, por ejemplo, no financiar algo que le hace daño, y al mismo tiempo dejar claro que tu cariño no depende de su conducta. Un mensaje breve y sin reproches, como «Pienso en ti y aquí estoy», puede mantener una puerta abierta durante años. Y si tu hijo corre peligro por adicciones, violencia o pensamientos de hacerse daño, busca ayuda profesional cuanto antes."
+                },
+                "en": {
+                  "question": "How do you love a child who is pulling away without approving of everything they do?",
+                  "answer": "By separating the person from their choices. You can say clearly what worries you and keep healthy limits, such as not paying for something that's harming them, while making it clear that your love doesn't depend on their behavior. A short message with no blame, like “I'm thinking of you and I'm here,” can keep a door open for years. And if your child is in danger because of addiction, violence or thoughts of self-harm, get professional help as soon as possible."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Ahora la segunda parte. Fíjate en lo que hace el padre antes de que su hijo termine de hablar."
+                },
+                "en": {
+                  "intro": "Now the second part. Notice what the father does before his son has finished speaking."
+                }
+              },
+              "passages": ["LUK.15.20-LUK.15.24"]
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "Isaías pinta a Dios como un pastor atento a los más pequeños y a quienes los crían; Jesús habla de uno que sale a buscar a la oveja perdida. ¿Qué sientes al pensar que alguien busca a tu hijo donde tú no puedes llegar?"
+                },
+                "en": {
+                  "question": "Isaiah paints God as a shepherd who looks after the little ones and those raising them; Jesus talks about one who goes out to find the lost sheep. How does it feel to think that someone is looking for your child where you can't reach?"
+                }
+              },
+              "passages": ["ISA.40.11-ISA.40.11", "MAT.18.12-MAT.18.14"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "Escribe una carta al hijo o a la hija que sientes lejos o que te preocupa (no tienes que enviarla). ¿Qué te gustaría que supiera de tu cariño, aunque no estés de acuerdo con todo?"
+                },
+                "en": {
+                  "prompt": "Write a letter to the son or daughter who feels far away or who worries you (you don't have to send it). What would you want them to know about your love, even if you don't agree with everything?"
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Envía hoy a uno de tus hijos un mensaje breve sin consejos ni reproches, solo cariño. O di en voz alta una bendición sobre tus hijos antes de dormir: puedes usar el texto que verás a continuación o tus propias palabras."
+                },
+                "en": {
+                  "text": "Today, send one of your children a short message with no advice and no blame, just love. Or speak a blessing over your children out loud before bed: you can use the text below or your own words."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "memory",
+              "content": {
+                "es": {
+                  "intro": "Una bendición de más de tres mil años que se pronunciaba sobre todo un pueblo. Hoy muchas madres, padres y abuelos la dicen sobre sus hijos."
+                },
+                "en": {
+                  "intro": "A blessing more than three thousand years old, once spoken over an entire people. Today many mothers, fathers and grandparents speak it over their children."
+                }
+              },
+              "passages": ["NUM.6.24-NUM.6.26"]
+            },
+            {
+              "type": "connect",
+              "content": {
+                "es": {
+                  "text": "Llegaste al final de esta serie. Criar puede sentirse muy solitario, y no tienes por qué hacerlo así. Si te gustaría conversar con alguien sobre tu familia o sobre las preguntas que surgieron estos días, podemos ponerte en contacto con una persona de una iglesia cercana. Sin compromiso y a tu ritmo."
+                },
+                "en": {
+                  "text": "You've reached the end of this series. Parenting can feel very lonely, and it doesn't have to. If you'd like to talk with someone about your family or about the questions that came up these past few days, we can connect you with someone from a church near you. No pressure, at your own pace."
+                }
+              },
+              "passages": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "track": "growing",
+      "title": {
+        "es": "Criar desde la gracia",
+        "en": "Parenting from Grace"
+      },
+      "summary": {
+        "es": "Una serie de cinco días para madres, padres, abuelos y todos los que crían en la fe. Veremos cómo la gracia de Dios nos libera de la culpa de querer ser perfectos, cómo recibir a los hijos como un encargo de Dios, cómo disciplinar con paciencia y sin dureza, cómo la fe se transmite en lo cotidiano y cómo esperar y entregar a Dios a los hijos que se alejan. Cada día termina con una oración sugerida.",
+        "en": "A five-day series for mothers, fathers, grandparents and everyone raising children in the faith. We'll see how God's grace frees us from the guilt of trying to be perfect, how to receive our children as a trust from God, how to discipline with patience and without harshness, how faith is passed on in everyday life, and how to wait for and entrust to God the children who walk away. Each day ends with a suggested prayer."
+      },
+      "days": [
+        {
+          "title": { "es": "Gracia para padres imperfectos", "en": "Grace for Imperfect Parents" },
+          "minutes": 10,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "Leíste los libros, escuchaste las prédicas sobre la familia y aun así hay días en que pierdes la paciencia, comparas a tu familia con otras y te acuestas repasando una lista de errores. A veces la culpa pesa más que el amor. Hoy empezamos por un lugar que solemos olvidar: antes de criar a nadie, somos hijos de Dios."
+                },
+                "en": {
+                  "text": "You've read the books and heard the sermons on family, and still there are days when you lose your patience, compare your family to others and go to bed going over a list of mistakes. Sometimes the guilt weighs more than the love. Today we start in a place we often forget: before we raise anyone, we are God's children."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "David describe cómo trata Dios a los suyos. Lee despacio y observa qué hace Dios con nuestros pecados y qué tiene en cuenta de nosotros."
+                },
+                "en": {
+                  "intro": "David describes how God treats his own. Read slowly and notice what God does with our sins and what he keeps in mind about us."
+                }
+              },
+              "passages": ["PSA.103.8-PSA.103.14"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "Criamos desde la gracia que recibimos",
+                  "body": "Antes de ser un modelo para nuestros hijos, Dios es un Padre para nosotros. Este salmo muestra a un Padre que no lleva la cuenta de cada falta, que conoce nuestra fragilidad y responde con compasión. Esa es la fuente de una crianza sana. Quien vive bajo la culpa suele criar desde el miedo: controla demasiado o se rinde. Quien vive en la gracia puede reconocer sus errores sin hundirse, pedir perdón a sus hijos y empezar de nuevo. Tu identidad no depende de cómo resulten tus hijos, sino de lo que Cristo hizo por ti."
+                },
+                "en": {
+                  "title": "We parent from the grace we've received",
+                  "body": "Before God is a model for how we treat our children, he is a Father to us. This psalm shows a Father who doesn't keep score of every failure, who knows how fragile we are and responds with compassion. That is the source of healthy parenting. People who live under guilt tend to parent out of fear: they either control too much or give up. People who live in grace can admit their mistakes without sinking, apologize to their children and start again. Your identity doesn't depend on how your children turn out, but on what Christ has done for you."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "reveal",
+              "content": {
+                "es": {
+                  "question": "Si Dios es el Padre perfecto, ¿por qué sus primeros hijos le dieron la espalda?",
+                  "answer": "Porque el amor verdadero deja espacio para la libertad. Adán y Eva vivieron en un ambiente perfecto, con un Padre perfecto, y aun así eligieron su propio camino. Eso no hace de Dios un mal Padre. Esta verdad nos libra de dos errores: creer que una crianza perfecta garantiza hijos perfectos, y creer que cada mala decisión de un hijo es culpa nuestra. Nuestro llamado es ser fieles, no controlar el resultado."
+                },
+                "en": {
+                  "question": "If God is the perfect Father, why did his first children turn their backs on him?",
+                  "answer": "Because real love makes room for freedom. Adam and Eve lived in a perfect setting with a perfect Father, and they still chose their own way. That doesn't make God a bad Father. This truth frees us from two errors: believing that perfect parenting guarantees perfect children, and believing that every bad choice a child makes is our fault. Our calling is to be faithful, not to control the outcome."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "María y José, elegidos por Dios para criar a su Hijo, pierden de vista a Jesús durante tres días. Fíjate en su angustia y en lo que no alcanzaron a entender."
+                },
+                "en": {
+                  "intro": "Mary and Joseph, chosen by God to raise his Son, lose track of Jesus for three days. Notice their distress and what they didn't manage to understand."
+                }
+              },
+              "passages": ["LUK.2.41-LUK.2.52"]
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "Después del primer fracaso humano, Dios sale a buscar a Adán y Eva; Pablo afirma que en Cristo la culpa ya no tiene la última palabra. ¿Cómo cambiaría tu crianza si dejaras de esconderte de Dios con tus errores?"
+                },
+                "en": {
+                  "question": "After the first human failure, God goes looking for Adam and Eve; Paul declares that in Christ guilt no longer has the last word. How would your parenting change if you stopped hiding your mistakes from God?"
+                }
+              },
+              "passages": ["GEN.3.8-GEN.3.9", "ROM.8.1-ROM.8.2"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "Escribe ante Dios los errores de crianza que más te pesan. Luego escribe qué te dice el salmo de hoy sobre cómo te ve Él en medio de esos errores."
+                },
+                "en": {
+                  "prompt": "Write down before God the parenting mistakes that weigh on you most. Then write what today's psalm tells you about how he sees you in the middle of them."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Si hay algo por lo que necesitas pedir perdón a uno de tus hijos, hazlo hoy con palabras sencillas y sin justificarte. Mostrarles cómo se recibe y se da la gracia también es enseñarles el evangelio."
+                },
+                "en": {
+                  "text": "If there's something you need to apologize to one of your children for, do it today in simple words, without making excuses. Showing them how grace is received and given is also teaching them the gospel."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "memory",
+              "content": {
+                "es": {
+                  "intro": "Un profeta escribió estas palabras en medio de las ruinas de su ciudad. Son para las mañanas que siguen a una noche difícil."
+                },
+                "en": {
+                  "intro": "A prophet wrote these words among the ruins of his city. They're for the mornings that follow a hard night."
+                }
+              },
+              "passages": ["LAM.3.22-LAM.3.23"]
+            },
+            {
+              "type": "prayer",
+              "content": {
+                "es": {
+                  "text": "Padre, gracias porque, antes que cualquier otra cosa, pertenezco a tu familia. Tú conoces mi cansancio, las reacciones de las que me arrepiento y la culpa que cargo. Gracias porque en Cristo mis fallas están perdonadas. Líbrame de criar desde el miedo o la comparación. Dame humildad para pedir perdón a mis hijos y valentía para empezar de nuevo cada día. Que ellos vean en mí un reflejo, aunque imperfecto, de tu gracia. En el nombre de Jesús, amén."
+                },
+                "en": {
+                  "text": "Father, thank you that before anything else, I belong to your family. You know how tired I am, the reactions I regret and the guilt I carry. Thank you that in Christ my failures are forgiven. Free me from parenting out of fear or comparison. Give me humility to apologize to my children and courage to start again each day. Let them see in me a reflection of your grace, however imperfect. In Jesus' name, amen."
+                }
+              },
+              "passages": []
+            }
+          ]
+        },
+        {
+          "title": {
+            "es": "Hijos confiados a nuestras manos",
+            "en": "Children Entrusted to Our Care"
+          },
+          "minutes": 11,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "Decimos «mis hijos» con orgullo, y está bien. Pero sin darnos cuenta podemos tratarlos como una extensión de nosotros: sus logros nos hacen quedar bien y sus fracasos nos avergüenzan. A veces incluso esperamos que vivan los sueños que nosotros no cumplimos. La Biblia propone una mirada diferente."
+                },
+                "en": {
+                  "text": "We say “my kids” with pride, and that's fine. But without realizing it, we can treat them as an extension of ourselves: their successes make us look good and their failures embarrass us. Sometimes we even expect them to live out the dreams we never reached. The Bible offers a different way of seeing them."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Ana lleva años deseando un hijo y sufriendo en silencio. Observa cómo ora y qué le promete a Dios."
+                },
+                "en": {
+                  "intro": "Hannah has longed for a child for years and has been suffering in silence. Notice how she prays and what she promises God."
+                }
+              },
+              "passages": ["1SA.1.10-1SA.1.20"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "Mayordomos, no dueños",
+                  "body": "Ana derrama su corazón ante Dios y, cuando recibe a Samuel, no olvida de quién lo recibió. En la Escritura, los hijos son un regalo de Dios que Él pone en nuestras manos por un tiempo. Somos mayordomos, no dueños. Esto quita peso y añade sentido: no tenemos que fabricar el futuro de nuestros hijos, pero sí cuidarlos, formarlos y orar por ellos con fidelidad. También honra a cada familia: hijos biológicos, adoptivos, nietos o niños que llegaron por otro camino; todos son un encargo de Dios. Y si la espera de un hijo ha sido dolorosa para ti, Dios ve también esa oración."
+                },
+                "en": {
+                  "title": "Stewards, not owners",
+                  "body": "Hannah pours out her heart to God, and when she receives Samuel, she doesn't forget who gave him to her. In Scripture, children are a gift from God that he places in our hands for a time. We are stewards, not owners. That takes weight off and adds meaning: we don't have to manufacture our children's future, but we are called to care for them, shape them and pray for them faithfully. It also honors every kind of family: biological children, adopted children, grandchildren, or children who came to us some other way. All of them are a trust from God. And if waiting for a child has been painful for you, God sees that prayer too."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "choice",
+              "content": {
+                "es": {
+                  "question": "¿En qué área te cuesta más ver a tus hijos como un encargo de Dios y no como algo tuyo?",
+                  "options": [
+                    "Sus calificaciones y sus logros",
+                    "Las decisiones sobre su futuro",
+                    "Su fe: quiero asegurarme de que crean",
+                    "Mi miedo a que les pase algo",
+                    "Lo que otros piensan de mi familia"
+                  ]
+                },
+                "en": {
+                  "question": "In which area is it hardest for you to see your children as a trust from God rather than something of your own?",
+                  "options": [
+                    "Their grades and achievements",
+                    "Decisions about their future",
+                    "Their faith: I want to make sure they believe",
+                    "My fear that something will happen to them",
+                    "What other people think of my family"
+                  ]
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Años después, Ana cumple su promesa. Fíjate en cómo habla de su hijo ante el sacerdote Elí."
+                },
+                "en": {
+                  "intro": "Years later, Hannah keeps her promise. Notice how she talks about her son in front of Eli the priest."
+                }
+              },
+              "passages": ["1SA.1.24-1SA.1.28"]
+            },
+            {
+              "type": "reveal",
+              "content": {
+                "es": {
+                  "question": "¿Quiere decir esto que debemos alejarnos de nuestros hijos, como Ana dejó a Samuel en el templo?",
+                  "answer": "No. La historia de Ana es única y no es un modelo para que los padres se separen de sus hijos. Lo que sí muestra es una actitud del corazón: sostener a los hijos con las manos abiertas. Ana siguió presente en la vida de Samuel; la Escritura cuenta que cada año le llevaba una túnica que ella misma le hacía. Entregar un hijo a Dios no es amarlo menos, sino amarlo sin pretender controlar lo que solo Dios puede hacer."
+                },
+                "en": {
+                  "question": "Does this mean we should distance ourselves from our children, the way Hannah left Samuel at the temple?",
+                  "answer": "No. Hannah's story is unique, and it isn't a model for parents to separate from their children. What it does show is an attitude of the heart: holding our children with open hands. Hannah stayed present in Samuel's life; Scripture tells us that every year she brought him a robe she had made herself. Entrusting a child to God doesn't mean loving them less. It means loving them without trying to control what only God can do."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "El salmo presenta a los hijos como un regalo que viene de Dios; Jesús se indigna cuando sus discípulos apartan a los niños y luego los bendice. ¿Qué te enseñan ambos textos sobre cómo ve Dios a tus hijos hoy?"
+                },
+                "en": {
+                  "question": "The psalm presents children as a gift that comes from God; Jesus is indignant when his disciples turn the children away, and then he blesses them. What do both texts teach you about how God sees your children today?"
+                }
+              },
+              "passages": ["PSA.127.3-PSA.127.5", "MRK.10.13-MRK.10.16"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "Escribe el nombre de cada uno de tus hijos y, junto a cada nombre, una preocupación o un sueño que necesitas poner en manos de Dios."
+                },
+                "en": {
+                  "prompt": "Write the name of each of your children and, next to each name, one worry or one dream you need to place in God's hands."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Esta noche, pon tu mano sobre cada uno de tus hijos, o envíales un mensaje si están lejos, y ora por ellos en voz alta con una frase sencilla de bendición. Si son pequeños, hazlo parte de la rutina antes de dormir."
+                },
+                "en": {
+                  "text": "Tonight, put your hand on each of your children, or send them a message if they're far away, and pray for them out loud with a simple sentence of blessing. If they're little, make it part of the bedtime routine."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "prayer",
+              "content": {
+                "es": {
+                  "text": "Señor, gracias por los hijos que has puesto en mi vida. No los merecí ni los fabriqué: son tuyos y me los confiaste. Perdóname por las veces en que los he tratado como un proyecto o como un reflejo de mí. Hoy te entrego a [nombra a tus hijos], con sus luchas y sus sueños. Enséñame a sostenerlos con las manos abiertas, como Ana, y a cuidarlos con fidelidad mientras estén a mi cargo. Que crezcan sabiendo que tú los amas todavía más que yo. En el nombre de Jesús, amén."
+                },
+                "en": {
+                  "text": "Lord, thank you for the children you've placed in my life. I didn't earn them and I didn't make them: they are yours, and you've entrusted them to me. Forgive me for the times I've treated them as a project or as a reflection of myself. Today I give you [name your children], with their struggles and their dreams. Teach me to hold them with open hands, like Hannah, and to care for them faithfully while they're in my care. May they grow up knowing that you love them even more than I do. In Jesus' name, amen."
+                }
+              },
+              "passages": []
+            }
+          ]
+        },
+        {
+          "title": { "es": "Disciplinar sin herir", "en": "Discipline Without Wounding" },
+          "minutes": 11,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "Hay quienes corrigen a gritos porque así los criaron. Otros evitan poner cualquier límite por miedo a parecerse a sus propios padres. Entre la dureza y la falta de límites, muchos creyentes se preguntan qué significa disciplinar de una manera que honre a Dios."
+                },
+                "en": {
+                  "text": "Some parents correct by yelling because that's how they were raised. Others avoid setting any limits at all, afraid of turning into their own parents. Caught between harshness and having no limits, many believers wonder what it means to discipline in a way that honors God."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Pablo habla primero a los hijos y luego a los padres. En una cultura donde el padre tenía un poder casi total, fíjate en el límite que les pone."
+                },
+                "en": {
+                  "intro": "Paul speaks first to children and then to fathers. In a culture where a father's power was almost total, notice the limit he places on them."
+                }
+              },
+              "passages": ["EPH.6.1-EPH.6.4"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "Formar, no aplastar",
+                  "body": "En el mundo romano, un padre podía hacer casi cualquier cosa con sus hijos. Pablo sorprende al dirigirse a los padres con una advertencia y una tarea. La advertencia: no usar la autoridad de una manera que llene a los hijos de enojo o los desanime. La tarea: guiarlos con paciencia para que conozcan al Señor. La disciplina bíblica es formación: límites claros, consecuencias razonables, instrucción paciente y mucho amor. La humillación, los gritos constantes y la violencia no forman; hieren. Si en tu casa hay violencia, si temes hacerle daño a un niño o si un niño corre peligro, busca ayuda hoy: tu pastor, un profesional o las autoridades. Proteger a los niños también es obedecer a Dios."
+                },
+                "en": {
+                  "title": "To shape, not to crush",
+                  "body": "In the Roman world, a father could do almost anything he wanted with his children. Paul is surprising: he addresses fathers with a warning and a task. The warning: don't use your authority in a way that fills your children with anger or discouragement. The task: guide them patiently so they come to know the Lord. Biblical discipline is formation: clear limits, reasonable consequences, patient teaching and a lot of love. Humiliation, constant yelling and violence don't shape a child; they wound. If there is violence in your home, if you're afraid you might hurt a child, or if a child is in danger, get help today from your pastor, a professional or the authorities. Protecting children is also obeying God."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "reveal",
+              "content": {
+                "es": {
+                  "question": "¿Qué cosas pueden llenar de enojo o de desánimo a un hijo?",
+                  "answer": "Algunas son evidentes: gritos, insultos, golpes o humillaciones. Otras son más sutiles: compararlo con sus hermanos, criticarlo más de lo que se le reconoce, cambiar las reglas según el humor del día, prometer y no cumplir, exigir lo que nosotros mismos no vivimos o no escucharlo nunca. Un hijo desanimado deja de intentarlo. La buena noticia es que muchas de estas cosas se pueden reparar con humildad, constancia y pidiendo perdón."
+                },
+                "en": {
+                  "question": "What kinds of things can fill a child with anger or discouragement?",
+                  "answer": "Some are obvious: yelling, insults, hitting or humiliation. Others are subtler: comparing them to their siblings, criticizing far more than praising, changing the rules depending on our mood, making promises and not keeping them, demanding what we don't live out ourselves, or never really listening. A discouraged child stops trying. The good news is that much of this can be repaired with humility, consistency and saying sorry."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "El autor de Hebreos compara la corrección de los padres terrenales con la de Dios. Observa cuál es el propósito de la disciplina de Dios."
+                },
+                "en": {
+                  "intro": "The author of Hebrews compares the correction of earthly fathers with God's. Notice what the purpose of God's discipline is."
+                }
+              },
+              "passages": ["HEB.12.9-HEB.12.11"]
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "Dios se presenta ante Moisés describiendo su propio carácter; Santiago llama a los creyentes a dominar el enojo. ¿Qué rasgo del carácter de Dios necesitan ver más tus hijos en ti?"
+                },
+                "en": {
+                  "question": "God reveals himself to Moses by describing his own character; James calls believers to master their anger. Which trait of God's character do your children most need to see in you?"
+                }
+              },
+              "passages": ["EXO.34.6-EXO.34.6", "JAS.1.19-JAS.1.20"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "Piensa en cómo te corrigieron a ti en tu infancia. ¿Qué quieres repetir con tus hijos y qué quieres que termine contigo? Escríbelo como una oración."
+                },
+                "en": {
+                  "prompt": "Think about how you were corrected as a child. What do you want to repeat with your own children, and what do you want to end with you? Write it as a prayer."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Piensa en un momento de esta semana en que reaccionaste con dureza. Habla con ese hijo, reconoce tu error sin justificarte y pídele perdón. Luego acuerden juntos un límite claro y una consecuencia razonable para la próxima vez."
+                },
+                "en": {
+                  "text": "Think of a moment this week when you reacted harshly. Talk with that child, admit your mistake without excuses and ask for forgiveness. Then agree together on a clear limit and a reasonable consequence for next time."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "memory",
+              "content": {
+                "es": {
+                  "intro": "Pablo dio una instrucción parecida a otra iglesia. Memorízala como recordatorio para los momentos de tensión."
+                },
+                "en": {
+                  "intro": "Paul gave a similar instruction to another church. Memorize it as a reminder for tense moments."
+                }
+              },
+              "passages": ["COL.3.21-COL.3.21"]
+            },
+            {
+              "type": "prayer",
+              "content": {
+                "es": {
+                  "text": "Padre, tú me corriges con paciencia y siempre para mi bien. Confieso que muchas veces corrijo según mi cansancio o mi enojo, y no según tu corazón. Perdóname por las palabras y los gestos que han herido a mis hijos, y sana lo que yo no puedo reparar. Dame dominio propio cuando sienta que voy a explotar, y sabiduría para poner límites con firmeza y ternura. Si en mi infancia recibí heridas, ayúdame a que esa historia no se repita en mi casa. En el nombre de Jesús, amén."
+                },
+                "en": {
+                  "text": "Father, you correct me patiently and always for my good. I confess that I often correct out of my exhaustion or my anger rather than from your heart. Forgive me for the words and actions that have hurt my children, and heal what I can't repair. Give me self-control when I feel like I'm about to explode, and wisdom to set limits with both firmness and tenderness. If I was wounded as a child, help me make sure that story isn't repeated in my home. In Jesus' name, amen."
+                }
+              },
+              "passages": []
+            }
+          ]
+        },
+        {
+          "title": { "es": "Una fe que se vive en casa", "en": "A Faith Lived Out at Home" },
+          "minutes": 10,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "Llevas a tus hijos a la iglesia, oras antes de comer y quieres que amen a Dios. Pero entre la escuela, el trabajo y las pantallas, la fe parece quedarse en el domingo. Te preguntas si estás haciendo lo suficiente, o si tus hijos solo ven en la fe una costumbre de la familia."
+                },
+                "en": {
+                  "text": "You take your kids to church, you pray before meals and you want them to love God. But between school, work and screens, faith seems to stay behind on Sunday. You wonder whether you're doing enough, or whether your children see faith as just a family habit."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Este pasaje, que el pueblo judío sigue repitiendo hasta hoy, es el corazón de la enseñanza de la fe en familia. Observa el orden: primero el corazón de los padres, luego la enseñanza."
+                },
+                "en": {
+                  "intro": "This passage, which the Jewish people still recite today, is at the heart of passing on faith in the family. Notice the order: first the parents' own hearts, then the teaching."
+                }
+              },
+              "passages": ["DEU.6.4-DEU.6.9"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "La fe se contagia",
+                  "body": "Antes de hablar de enseñar a los hijos, Moisés pone en primer lugar la relación de los propios padres con Dios. La fe que transmitimos es la que vivimos. Los hijos no necesitan padres que lo sepan todo, sino padres que buscan a Dios de verdad: que oran cuando tienen miedo, que piden perdón y que hablan de Dios con naturalidad en el auto, en la cocina o antes de dormir. Los programas de la iglesia ayudan mucho, pero el hogar es el primer lugar donde un niño descubre si la fe es real."
+                },
+                "en": {
+                  "title": "Faith is caught as much as taught",
+                  "body": "Before he talks about teaching children, Moses puts the parents' own relationship with God first. The faith we pass on is the faith we live. Children don't need parents who know everything; they need parents who truly seek God: who pray when they're afraid, who apologize, and who talk about God naturally in the car, in the kitchen or at bedtime. Church programs help a lot, but home is the first place where a child finds out whether faith is real."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "choice",
+              "content": {
+                "es": {
+                  "question": "¿Qué práctica de fe es más realista para tu familia en esta etapa?",
+                  "options": [
+                    "Orar juntos antes de dormir",
+                    "Leer una historia bíblica a la semana",
+                    "Dar gracias en voz alta en las comidas",
+                    "Hablar de Dios en el auto o en una caminata",
+                    "Servir juntos a alguien que lo necesite"
+                  ]
+                },
+                "en": {
+                  "question": "Which faith practice is most realistic for your family in this season?",
+                  "options": [
+                    "Praying together at bedtime",
+                    "Reading one Bible story a week",
+                    "Giving thanks out loud at meals",
+                    "Talking about God in the car or on a walk",
+                    "Serving someone in need together"
+                  ]
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Pablo le escribe a Timoteo y recuerda dónde empezó su fe. Según Hechos, su padre era griego; la Escritura destaca la fe de su madre y de su abuela."
+                },
+                "en": {
+                  "intro": "Paul writes to Timothy and remembers where his faith began. According to Acts, his father was Greek; Scripture highlights the faith of his mother and grandmother."
+                }
+              },
+              "passages": ["2TI.1.3-2TI.1.5"]
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "El salmo llama a contar a la siguiente generación lo que Dios ha hecho; Pablo recuerda que Timoteo conoce las Escrituras desde niño. ¿Qué historias de la fidelidad de Dios en tu vida conocen tus hijos?"
+                },
+                "en": {
+                  "question": "The psalm calls us to tell the next generation what God has done; Paul reminds Timothy that he has known the Scriptures since childhood. Which stories of God's faithfulness in your life do your children know?"
+                }
+              },
+              "passages": ["PSA.78.4-PSA.78.7", "2TI.3.14-2TI.3.15"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "¿Quién sembró la fe en ti: una madre, un abuelo, una maestra, un amigo? Escribe qué hizo esa persona y qué te gustaría sembrar tú en tus hijos o nietos."
+                },
+                "en": {
+                  "prompt": "Who planted faith in you: a mother, a grandfather, a teacher, a friend? Write down what that person did and what you'd like to plant in your children or grandchildren."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Esta semana, comparte con tus hijos una comida sin pantallas. Cuéntales una ocasión concreta en que Dios te ayudó y pregunta a cada uno por qué quiere dar gracias. Si crías sin el apoyo de tu pareja o desde la casa de los abuelos, recuerda a Loida y a Eunice: tu fidelidad cuenta."
+                },
+                "en": {
+                  "text": "This week, share a screen-free meal with your children. Tell them about a specific time God helped you, and ask each of them what they want to thank him for. If you're raising them without a spouse's support or from the grandparents' home, remember Lois and Eunice: your faithfulness counts."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "memory",
+              "content": {
+                "es": {
+                  "intro": "Al final de su vida, Josué hace una declaración ante todo el pueblo. Muchas familias la han hecho suya."
+                },
+                "en": {
+                  "intro": "At the end of his life, Joshua makes a declaration before the whole nation. Many families have made it their own."
+                }
+              },
+              "passages": ["JOS.24.15-JOS.24.15"]
+            },
+            {
+              "type": "prayer",
+              "content": {
+                "es": {
+                  "text": "Señor, quiero que mis hijos te conozcan, pero sé que no puedo darles una fe que yo no vivo. Renueva mi amor por ti y mi hambre de tu Palabra. Ayúdame a hablar de ti con naturalidad en los momentos sencillos del día, y a ser coherente aun cuando nadie me ve. Gracias por las personas que sembraron fe en mí. Úsame, con todas mis limitaciones, para sembrar en mis hijos o nietos una fe sincera. Que mi casa sea un lugar donde se te ama de verdad. En el nombre de Jesús, amén."
+                },
+                "en": {
+                  "text": "Lord, I want my children to know you, but I know I can't give them a faith I'm not living. Renew my love for you and my hunger for your Word. Help me talk about you naturally in the simple moments of the day, and live consistently even when no one is watching. Thank you for the people who planted faith in me. Use me, with all my limitations, to plant a sincere faith in my children or grandchildren. May my home be a place where you are truly loved. In Jesus' name, amen."
+                }
+              },
+              "passages": []
+            }
+          ]
+        },
+        {
+          "title": { "es": "Esperar y entregar", "en": "Waiting and Entrusting" },
+          "minutes": 11,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "Oraste por tus hijos desde que eran pequeños. Ahora uno de ellos dice que ya no cree, otro atraviesa una crisis, o tienes un hijo con necesidades especiales cuyo futuro te quita el sueño. Hiciste todo lo que sabías y aun así no puedes controlar el resultado. ¿Qué hace un creyente cuando su amor ya no alcanza?"
+                },
+                "en": {
+                  "text": "You've prayed for your children since they were little. Now one of them says they don't believe anymore, another is going through a crisis, or you have a child with special needs whose future keeps you up at night. You've done everything you knew to do, and you still can't control the outcome. What does a believer do when their love isn't enough?"
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Un decreto del faraón pone en peligro a los niños varones hebreos. Una madre hace todo lo que puede y luego tiene que soltar a su hijo."
+                },
+                "en": {
+                  "intro": "Pharaoh's decree puts every Hebrew baby boy in danger. A mother does everything she can, and then she has to let her son go."
+                }
+              },
+              "passages": ["EXO.2.1-EXO.2.10"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "Hacer tu parte y soltar",
+                  "body": "La madre de Moisés no se quedó de brazos cruzados: escondió a su hijo, preparó la canasta con cuidado y su hija se quedó vigilando. Pero llegó un momento en que ya no pudo protegerlo y tuvo que ponerlo en el río. Lo que siguió fue obra de Dios: su hijo volvió a sus brazos para que ella misma lo criara. Entregar un hijo a Dios no es rendirse ni dejar de amar; es reconocer que hay un Padre que lo ama aún más que tú y que puede llegar a donde tú no llegas. Esto vale para el hijo pródigo, para el adolescente en crisis y para el niño cuyo futuro no puedes asegurar."
+                },
+                "en": {
+                  "title": "Doing your part, then letting go",
+                  "body": "Moses' mother didn't sit back and do nothing: she hid her son, prepared the basket carefully, and her daughter stayed to keep watch. But a moment came when she could no longer protect him, and she had to place him in the river. What followed was God's work: her son came back into her arms so she could raise him herself. Entrusting a child to God isn't giving up or loving less. It's recognizing that there is a Father who loves your child even more than you do and who can reach where you can't. That's true for the prodigal, for the teenager in crisis and for the child whose future you can't secure."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "reveal",
+              "content": {
+                "es": {
+                  "question": "Si mi hijo se alejó de Dios, ¿es culpa mía?",
+                  "answer": "Los padres influimos mucho, pero no determinamos el corazón de nuestros hijos. En la parábola de Jesús, el padre no es presentado como un mal padre, y aun así su hijo se va. Si fallaste, confiésalo a Dios y, cuando sea posible, pide perdón a tu hijo; eso puede abrir puertas. Pero no cargues con una culpa que Cristo ya llevó, ni con decisiones que no son tuyas. Tu tarea ahora es amar, orar, esperar y mantener la puerta abierta."
+                },
+                "en": {
+                  "question": "If my child has walked away from God, is it my fault?",
+                  "answer": "Parents have a lot of influence, but we don't determine our children's hearts. In Jesus' parable, the father isn't portrayed as a bad father, and his son still leaves. If you failed, confess it to God and, where possible, apologize to your child; that can open doors. But don't carry guilt that Christ has already carried, or choices that aren't yours. Your task now is to love, pray, wait and keep the door open."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "El hijo que había malgastado su herencia decide volver a casa. Mira lo que hace el padre al verlo llegar."
+                },
+                "en": {
+                  "intro": "The son who had wasted his inheritance decides to go home. Watch what the father does when he sees him coming."
+                }
+              },
+              "passages": ["LUK.15.20-LUK.15.24"]
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "Isaías muestra que el amor de Dios es más fiel que el de una madre; Pablo enumera todo lo que no puede separarnos del amor de Dios en Cristo. ¿Cómo cambia esto tu manera de orar por el hijo que te preocupa?"
+                },
+                "en": {
+                  "question": "Isaiah shows that God's love is more faithful than a mother's; Paul lists everything that cannot separate us from God's love in Christ. How does this change the way you pray for the child you're worried about?"
+                }
+              },
+              "passages": ["ISA.49.15-ISA.49.16", "ROM.8.38-ROM.8.39"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "Escribe una oración por el hijo o la hija que más te preocupa. Nombra lo que temes, lo que ya hiciste y lo que hoy decides dejar en manos de Dios."
+                },
+                "en": {
+                  "prompt": "Write a prayer for the son or daughter you're most worried about. Name what you fear, what you've already done, and what you're choosing to leave in God's hands today."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Pide a dos creyentes de confianza que oren contigo por tus hijos de manera constante; también puedes enviar una petición de oración desde Mi iglesia. Si algún hijo corre peligro por adicciones, violencia o pensamientos de hacerse daño, no esperes: busca ayuda profesional y habla con tu pastor."
+                },
+                "en": {
+                  "text": "Ask two believers you trust to pray with you for your children on a regular basis; you can also send a prayer request from My Church. If any of your children is in danger because of addiction, violence or thoughts of self-harm, don't wait: get professional help and talk to your pastor."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "memory",
+              "content": {
+                "es": {
+                  "intro": "Dios le dio a Aarón estas palabras para bendecir a su pueblo. Pronúncialas sobre tus hijos, estén cerca o lejos."
+                },
+                "en": {
+                  "intro": "God gave Aaron these words to bless his people. Speak them over your children, whether they're near or far."
+                }
+              },
+              "passages": ["NUM.6.24-NUM.6.26"]
+            },
+            {
+              "type": "prayer",
+              "content": {
+                "es": {
+                  "text": "Padre, tú conoces a mis hijos mejor que yo y los amas más de lo que yo podré amarlos. Hoy pongo en tus manos a [nombra a tus hijos], especialmente a quien más me preocupa. Perdóname por mis errores y sana las heridas que haya causado. Líbrame de la culpa que no me corresponde y del miedo que me lleva a querer controlarlo todo. Dame paciencia para esperar, como el padre que nunca dejó de mirar el camino. Búscalos donde yo no puedo llegar y tráelos a casa. Y mientras espero, guarda mi corazón en tu paz. En el nombre de Jesús, amén."
+                },
+                "en": {
+                  "text": "Father, you know my children better than I do, and you love them more than I ever could. Today I place [name your children] in your hands, especially the one I'm most worried about. Forgive my mistakes and heal any wounds I've caused. Free me from guilt that isn't mine to carry and from the fear that makes me want to control everything. Give me patience to wait, like the father who never stopped watching the road. Find them where I can't reach and bring them home. And while I wait, keep my heart in your peace. In Jesus' name, amen."
+                }
+              },
+              "passages": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

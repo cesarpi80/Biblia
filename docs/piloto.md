@@ -84,7 +84,7 @@ Mientras Biblia esté corriendo, `docker compose down` en reloj no puede borrar 
 **Primer arranque:**
 
 ```sh
-docker compose run --rm api node dist/seed.js          # temas y la serie de ejemplo (en borrador)
+docker compose run --rm api node dist/seed.js          # temas y las series iniciales (en borrador)
 docker compose run --rm api node dist/list-bibles.js   # gasta 1 llamada; muestra los IDs de RVR1960 y KJV
 nano .env                                              # pon API_BIBLE_ID_RVR1960 (o _RVR1909) y API_BIBLE_ID_KJV
 docker compose up -d                                   # reinicia con los IDs

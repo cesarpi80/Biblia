@@ -1,0 +1,1298 @@
+{
+  "topicSlug": "loneliness",
+  "series": [
+    {
+      "track": "exploring",
+      "title": {
+        "es": "Cuando la soledad pesa",
+        "en": "When Loneliness Weighs on You"
+      },
+      "summary": {
+        "es": "Cinco días para mirar de frente la soledad, venga de donde venga: una mudanza, una pérdida, una casa en silencio o una multitud en la que nadie te conoce de verdad. Leerás historias antiguas de personas que se sintieron solas y descubrirás pasos pequeños para volver a conectar con otros. No necesitas creer nada de antemano; solo trae tu historia.",
+        "en": "Five days to look loneliness in the eye, wherever it comes from: a move, a loss, a quiet house or a crowd where no one really knows you. You'll read ancient stories of people who felt alone, and you'll find small steps toward reconnecting with others. You don't need to believe anything first. Just bring your story."
+      },
+      "days": [
+        {
+          "title": { "es": "Ponerle nombre a la soledad", "en": "Naming Your Loneliness" },
+          "minutes": 10,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "Tienes cientos de contactos en el teléfono, pero no sabrías a quién llamar si esta noche algo saliera mal. Quizá vives lejos de tu familia, perdiste a alguien o simplemente sientes que nadie te conoce de verdad. Por fuera sigues con tu rutina; por dentro hay un silencio que pesa. Si te suena conocido, no eres la única persona que lo vive."
+                },
+                "en": {
+                  "text": "You have hundreds of contacts in your phone, but you wouldn't know who to call if something went wrong tonight. Maybe you live far from your family, maybe you lost someone, or maybe you just feel that no one really knows you. On the outside you keep up your routine; inside there's a silence that weighs on you. If that sounds familiar, you're not the only one."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "David escribió este poema mientras se escondía en una cueva, perseguido y lejos de todo lo que conocía. Fíjate en lo que dice de las personas a su alrededor y hacia dónde se vuelve."
+                },
+                "en": {
+                  "intro": "David wrote this poem while hiding in a cave, hunted and far from everything he knew. Notice what he says about the people around him and where he turns."
+                }
+              },
+              "passages": ["PSA.142.1-PSA.142.7"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "Sentir soledad no es un fracaso",
+                  "body": "La soledad suele venir acompañada de vergüenza, como si sentirla demostrara que algo anda mal contigo. Pero la Biblia está llena de personas que se sintieron solas, y no lo esconden. David era alguien conocido y admirado, y aun así llegó a sentirse completamente desamparado. La soledad no es un defecto de carácter; es una señal, como el hambre o la sed, de que te falta algo que fuiste hecho para tener: conexión con otros. Ponerle nombre es el primer paso. Y algo importante: si tu soledad viene con una tristeza profunda que no se va o con pensamientos de hacerte daño, busca hoy mismo ayuda profesional o habla con alguien de tu confianza. No tienes que esperar a sentirte peor."
+                },
+                "en": {
+                  "title": "Feeling lonely isn't failing",
+                  "body": "Loneliness often comes with shame, as if feeling it proved something was wrong with you. But the Bible is full of people who felt alone, and they don't hide it. David was well known and admired, and he still came to feel completely abandoned. Loneliness isn't a character flaw; it's a signal, like hunger or thirst, that you're missing something you were made to have: connection with others. Naming it is the first step. And one important thing: if your loneliness comes with a deep sadness that won't lift, or with thoughts of hurting yourself, please reach out today to a professional or to someone you trust. You don't have to wait until it gets worse."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "choice",
+              "content": {
+                "es": {
+                  "question": "¿Qué clase de soledad se parece más a la tuya?",
+                  "options": [
+                    "Vivo lejos de mi familia o de mi país",
+                    "Hay gente a mi alrededor, pero nadie me conoce de verdad",
+                    "Perdí a alguien importante",
+                    "Siento soledad dentro de mi relación o de mi familia",
+                    "Paso mucho tiempo a solas y casi no hablo con nadie"
+                  ]
+                },
+                "en": {
+                  "question": "Which kind of loneliness sounds most like yours?",
+                  "options": [
+                    "I live far from my family or my country",
+                    "I'm surrounded by people, but no one really knows me",
+                    "I lost someone important to me",
+                    "I feel alone inside my relationship or my family",
+                    "I spend a lot of time by myself and hardly talk to anyone"
+                  ]
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "En tiempos de Jesús, quien tenía lepra debía vivir apartado y nadie se atrevía a tocarlo. Fíjate en lo que hace Jesús con sus manos."
+                },
+                "en": {
+                  "intro": "In Jesus' time, people with leprosy had to live apart, and no one dared to touch them. Notice what Jesus does with his hands."
+                }
+              },
+              "passages": ["MRK.1.40-MRK.1.45"]
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "El poeta usa imágenes de aves solitarias para describir cómo se siente; Jesús les pide a sus amigos más cercanos que lo acompañen y los encuentra dormidos. ¿Qué te dice que incluso él conociera esa clase de soledad?"
+                },
+                "en": {
+                  "question": "The poet uses images of solitary birds to describe how he feels; Jesus asks his closest friends to stay with him and finds them asleep. What does it tell you that even he knew this kind of loneliness?"
+                }
+              },
+              "passages": ["PSA.102.6-PSA.102.7", "MAT.26.36-MAT.26.41"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "¿Cuándo sientes más la soledad: en qué momento del día, en qué lugar, con quiénes? Escríbelo con detalle. Nadie más va a leerlo."
+                },
+                "en": {
+                  "prompt": "When do you feel loneliness most: what time of day, in what place, around whom? Write it down in detail. No one else will read it."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Hoy, cuando aparezca la soledad, en lugar de distraerte de inmediato, detente un momento y di en voz baja: «Esto que siento es soledad, y tiene que ver con...». Solo nómbrala, sin juzgarte. Observa si algo cambia."
+                },
+                "en": {
+                  "text": "Today, when loneliness shows up, instead of distracting yourself right away, pause for a moment and say quietly, “What I'm feeling is loneliness, and it has to do with...” Just name it, without judging yourself. Notice whether anything shifts."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "memory",
+              "content": {
+                "es": {
+                  "intro": "Una de las primeras cosas que la Biblia dice sobre los seres humanos. Recuérdala cuando pienses que necesitar a otros es una debilidad."
+                },
+                "en": {
+                  "intro": "One of the very first things the Bible says about human beings. Remember it whenever you think needing other people is a weakness."
+                }
+              },
+              "passages": ["GEN.2.18-GEN.2.18"]
+            }
+          ]
+        },
+        {
+          "title": { "es": "Alguien te ve", "en": "Someone Sees You" },
+          "minutes": 10,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "Limpias oficinas de noche, cuidas a un familiar enfermo o trabajas en un país que no es el tuyo. Haces mucho, pero casi nadie sabe tu nombre. A veces la soledad no es estar sin gente, sino estar entre gente que no te ve."
+                },
+                "en": {
+                  "text": "You clean offices at night, take care of a sick relative or work in a country that isn't yours. You do a lot, but hardly anyone knows your name. Sometimes loneliness isn't being without people; it's being among people who don't see you."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Agar era una sirvienta extranjera, maltratada en la casa donde vivía. Embarazada y sin nadie que la defendiera, huyó al desierto. Fíjate en quién la encuentra y en el nombre que ella le da a Dios."
+                },
+                "en": {
+                  "intro": "Hagar was a foreign servant who was mistreated in the household where she lived. Pregnant and with no one to stand up for her, she ran away into the desert. Notice who finds her and the name she gives God."
+                }
+              },
+              "passages": ["GEN.16.7-GEN.16.13"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "Vista en el desierto",
+                  "body": "Agar no tenía poder, ni dinero, ni familia que la respaldara. Era exactamente la clase de persona a la que nadie sale a buscar. Y sin embargo, en este relato un mensajero de Dios va a su encuentro, la llama por su nombre y le pregunta por su historia y por su rumbo. Lo que ella vive es tan fuerte que le pone a Dios un nombre relacionado con ver y ser vista. Tal vez no sabes qué piensas de Dios, y está bien. Aun así, esta historia abre una posibilidad: que haya alguien que te ve justo donde crees que nadie mira."
+                },
+                "en": {
+                  "title": "Seen in the desert",
+                  "body": "Hagar had no power, no money and no family to back her up. She was exactly the kind of person no one goes looking for. And yet in this story a messenger from God comes to meet her, calls her by name and asks about her story and where she's headed. What she experiences is so powerful that she gives God a name connected with seeing and being seen. Maybe you're not sure what you think about God, and that's okay. Still, this story opens up a possibility: that someone sees you right where you think no one is looking."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "reveal",
+              "content": {
+                "es": {
+                  "question": "¿Por qué nos duele tanto sentirnos invisibles?",
+                  "answer": "Porque ser vistos es una necesidad básica, no un capricho. Un bebé necesita que alguien lo mire para crecer sano, y los adultos no somos tan distintos. Cuando nadie nota si llegas o te vas, empiezas a preguntarte si importas. Por eso una mirada atenta, alguien que recuerda tu nombre o te pregunta cómo te fue, puede cambiar un día entero. Y por eso también tú puedes cambiarle el día a alguien más."
+                },
+                "en": {
+                  "question": "Why does feeling invisible hurt so much?",
+                  "answer": "Because being seen is a basic need, not a luxury. A baby needs someone to look at them in order to grow up healthy, and adults aren't so different. When no one notices whether you come or go, you start to wonder whether you matter. That's why an attentive look, someone who remembers your name or asks how your day went, can change an entire day. And it's also why you can change someone else's day."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Jesús, cansado del camino, se sienta junto a un pozo al mediodía. Llega una mujer samaritana, de un pueblo con el que los judíos evitaban todo contacto. Fíjate en quién empieza la conversación."
+                },
+                "en": {
+                  "intro": "Tired from the road, Jesus sits down by a well at midday. A Samaritan woman arrives, from a people most Jews avoided at all costs. Notice who starts the conversation."
+                }
+              },
+              "passages": ["JHN.4.6-JHN.4.15"]
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "El poema habla de una presencia de la que no es posible alejarse; en la historia, Jesús se detiene justo bajo el árbol donde se subió un hombre al que todos rechazaban. ¿Qué sentirías si alguien se detuviera a buscarte justo donde te escondes?"
+                },
+                "en": {
+                  "question": "The poem talks about a presence you can't get away from; in the story, Jesus stops right under the tree where a man everyone rejected had climbed. How would you feel if someone stopped to look for you right where you're hiding?"
+                }
+              },
+              "passages": ["PSA.139.7-PSA.139.12", "LUK.19.1-LUK.19.10"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "¿Dónde o con quiénes te sientes invisible? ¿Y quién, alguna vez, te hizo sentir que de verdad importabas? Describe ese momento."
+                },
+                "en": {
+                  "prompt": "Where, or around whom, do you feel invisible? And who, at some point, made you feel that you really mattered? Describe that moment."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Hoy, mira de verdad a alguien que suele pasar desapercibido: quien te atiende en la tienda, un vecino mayor, un compañero callado. Pregúntale su nombre o cómo está, y escucha la respuesta. A veces la soledad empieza a aflojar cuando nos atrevemos a dar lo que nos falta."
+                },
+                "en": {
+                  "text": "Today, really look at someone who usually goes unnoticed: the person who serves you at the store, an older neighbor, a quiet coworker. Ask their name or how they're doing, and listen to the answer. Sometimes loneliness starts to loosen its grip when we dare to give what we ourselves are missing."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "memory",
+              "content": {
+                "es": {
+                  "intro": "Una imagen poderosa sobre un amor que no olvida, escrita para un pueblo que se sentía abandonado."
+                },
+                "en": {
+                  "intro": "A powerful picture of a love that doesn't forget, written to a people who felt abandoned."
+                }
+              },
+              "passages": ["ISA.49.15-ISA.49.15"]
+            }
+          ]
+        },
+        {
+          "title": {
+            "es": "El silencio que pesa y el que sana",
+            "en": "Silence That Weighs, Silence That Heals"
+          },
+          "minutes": 11,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "Por fin tienes una noche libre, pero el silencio de la casa se vuelve insoportable. Enciendes la televisión solo para escuchar voces, o deslizas el dedo por las redes sin buscar nada en particular. Ver la vida de otros en fotos hace que la tuya parezca todavía más vacía."
+                },
+                "en": {
+                  "text": "You finally have a free evening, but the silence in the house becomes unbearable. You turn on the TV just to hear voices, or you scroll through social media without looking for anything in particular. Seeing other people's lives in photos makes yours feel even emptier."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Elías era un profeta valiente, pero, amenazado de muerte, huyó. Fíjate en lo que hace con su sirviente, adónde va después y qué es lo primero que recibe."
+                },
+                "en": {
+                  "intro": "Elijah was a courageous prophet, but when his life was threatened, he ran. Notice what he does with his servant, where he goes next and the first thing he's given."
+                }
+              },
+              "passages": ["1KI.19.3-1KI.19.8"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "La soledad nos empuja a aislarnos",
+                  "body": "Cuando estamos agotados o heridos, solemos hacer lo mismo que Elías: alejarnos de la gente justo cuando más la necesitamos. La soledad tiene esa trampa: nos hace sentir que nadie nos comprende, y entonces nos apartamos todavía más. Lo interesante es que lo primero que Elías recibe no es un regaño, sino descanso, comida y cuidado. A veces, antes de cualquier otra cosa, necesitas atender tu cuerpo: dormir, comer bien, salir a caminar a la luz del día."
+                },
+                "en": {
+                  "title": "Loneliness pushes us to isolate",
+                  "body": "When we're exhausted or hurting, we tend to do what Elijah did: pull away from people right when we need them most. That's loneliness's trap. It makes us feel that no one understands us, so we withdraw even further. What's striking is that the first thing Elijah receives isn't a scolding, but rest, food and care. Sometimes, before anything else, you need to take care of your body: sleep, eat well, go for a walk in the daylight."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "reveal",
+              "content": {
+                "es": {
+                  "question": "¿Qué diferencia hay entre estar a solas y sentir soledad?",
+                  "answer": "Estar a solas puede ser una elección sana: un rato de silencio para pensar, descansar o recuperar fuerzas, con la puerta abierta para volver con los demás. La soledad que duele es otra cosa: es una falta de conexión que no elegiste, y puede sentirse incluso en medio de una fiesta. Jesús buscaba con frecuencia lugares tranquilos para estar a solas con Dios, pero después regresaba con la gente. El silencio elegido te devuelve a los demás; el aislamiento te aleja de ellos."
+                },
+                "en": {
+                  "question": "What's the difference between being alone and feeling lonely?",
+                  "answer": "Being alone can be a healthy choice: some quiet time to think, rest or recover your strength, with the door open to go back to other people. The loneliness that hurts is something else. It's a lack of connection you didn't choose, and you can feel it even in the middle of a party. Jesus often looked for quiet places to be alone with God, but afterward he went back to the people. Chosen silence sends you back to others; isolation pulls you away from them."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Después de una jornada llena de gente que buscaba a Jesús, mira lo que él hace muy temprano a la mañana siguiente, y lo que hace después."
+                },
+                "en": {
+                  "intro": "After a day full of people looking for Jesus, see what he does very early the next morning, and what he does after that."
+                }
+              },
+              "passages": ["MRK.1.35-MRK.1.39"]
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "Elías, escondido en una cueva, no encuentra a Dios en el viento, el terremoto ni el fuego, sino en algo mucho más quieto; Jesús se apartaba a lugares tranquilos para orar. ¿Qué pasaría si tus momentos de silencio fueran un encuentro y no solo un vacío?"
+                },
+                "en": {
+                  "question": "Hiding in a cave, Elijah doesn't find God in the wind, the earthquake or the fire, but in something much quieter; Jesus would slip away to quiet places to pray. What if your moments of silence became a meeting place instead of just an empty space?"
+                }
+              },
+              "passages": ["1KI.19.9-1KI.19.18", "LUK.5.15-LUK.5.16"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "¿Cómo son tus momentos a solas: te descansan o te pesan? ¿Con qué sueles llenar el silencio, y qué crees que estás evitando sentir?"
+                },
+                "en": {
+                  "prompt": "What are your moments alone like: do they rest you or weigh on you? What do you usually fill the silence with, and what do you think you're trying not to feel?"
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Hoy aparta diez minutos de silencio sin pantallas: camina, mira el cielo o simplemente respira. Si te nace, háblale a Dios con tus propias palabras. Y esta semana, cada vez que abras las redes por pura soledad, cámbialas por un mensaje real a una persona real."
+                },
+                "en": {
+                  "text": "Today, set aside ten minutes of silence with no screens: take a walk, look at the sky or just breathe. If you feel like it, talk to God in your own words. And this week, every time you open social media out of sheer loneliness, trade it for a real message to a real person."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "memory",
+              "content": {
+                "es": {
+                  "intro": "Una invitación breve a la quietud. Practícala en tus momentos de silencio."
+                },
+                "en": {
+                  "intro": "A short invitation to stillness. Practice it in your quiet moments."
+                }
+              },
+              "passages": ["PSA.46.10-PSA.46.10"]
+            }
+          ]
+        },
+        {
+          "title": { "es": "Dar el primer paso", "en": "Taking the First Step" },
+          "minutes": 11,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "Te mudaste de ciudad, cambiaste de trabajo o tus amigos de siempre ya tienen otra vida. Te gustaría tener con quién salir, pero hacer amigos de adulto parece dificilísimo. Esperas a que alguien te invite, y casi nunca pasa."
+                },
+                "en": {
+                  "text": "You moved to a new city, changed jobs, or your old friends have moved on with their lives. You'd love to have someone to hang out with, but making friends as an adult feels incredibly hard. You wait for someone to invite you, and it almost never happens."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Noemí había emigrado con su familia a otro país, y allí perdió a su esposo y a sus dos hijos. Ahora regresa a su tierra y les pide a sus nueras que se queden en la suya. Fíjate en lo que decide una de ellas, Rut."
+                },
+                "en": {
+                  "intro": "Naomi had moved to another country with her family, and there she lost her husband and both of her sons. Now she's heading home and tells her daughters-in-law to stay in their own land. Notice what one of them, Ruth, decides to do."
+                }
+              },
+              "passages": ["RUT.1.14-RUT.1.18"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "La conexión empieza con una decisión",
+                  "body": "Rut no esperó a sentirse segura para quedarse con Noemí. Tomó una decisión valiente y con un costo real: dejar su tierra para acompañar a una mujer mayor que lo había perdido todo. Muchas amistades profundas no empiezan con un sentimiento, sino con un paso pequeño y arriesgado: una invitación, una pregunta, una visita. La soledad nos dice que esperemos a que otros se acerquen. Pero muchas veces la otra persona está esperando exactamente lo mismo que tú."
+                },
+                "en": {
+                  "title": "Connection starts with a decision",
+                  "body": "Ruth didn't wait until she felt sure before staying with Naomi. She made a brave decision that came with a real cost: leaving her homeland to stay beside an older woman who had lost everything. Many deep friendships don't start with a feeling, but with a small, risky step: an invitation, a question, a visit. Loneliness tells us to wait for others to come to us. But often the other person is waiting for exactly the same thing you are."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "choice",
+              "content": {
+                "es": {
+                  "question": "¿Qué te frena más para acercarte a otras personas?",
+                  "options": [
+                    "Miedo a que me rechacen",
+                    "No sé dónde conocer gente",
+                    "Me da pena empezar una conversación",
+                    "Me han herido antes y prefiero no arriesgarme",
+                    "Me falta energía al final del día"
+                  ]
+                },
+                "en": {
+                  "question": "What holds you back most from reaching out to other people?",
+                  "options": [
+                    "Fear of being rejected",
+                    "I don't know where to meet people",
+                    "I feel awkward starting a conversation",
+                    "I've been hurt before and would rather not risk it",
+                    "I don't have any energy left at the end of the day"
+                  ]
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Un sabio antiguo describe a alguien que trabaja sin parar y no tiene con quién compartir nada. Luego enumera lo que se gana cuando no se camina en soledad."
+                },
+                "en": {
+                  "intro": "An ancient sage describes someone who works nonstop and has no one to share anything with. Then he lists what we gain when we don't walk through life alone."
+                }
+              },
+              "passages": ["ECC.4.7-ECC.4.12"]
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "El proverbio relaciona la amistad con nuestra manera de tratar a los demás; en la historia de Jesús, quien se detiene a ayudar es justamente un extranjero. ¿Quién cerca de ti podría estar sintiéndose igual que tú, esperando que alguien se acerque?"
+                },
+                "en": {
+                  "question": "The proverb ties friendship to the way we treat others; in Jesus' story, the one who stops to help is a foreigner. Who near you might be feeling just like you, waiting for someone to reach out?"
+                }
+              },
+              "passages": ["PRO.18.24-PRO.18.24", "LUK.10.30-LUK.10.37"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "Piensa en dos o tres personas con las que te gustaría tener más cercanía. ¿Qué paso pequeño podrías dar con cada una esta semana?"
+                },
+                "en": {
+                  "prompt": "Think of two or three people you'd like to be closer to. What small step could you take with each of them this week?"
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Hoy envía un mensaje sencillo a una de esas personas: «Me acordé de ti, ¿cómo has estado?». O llama a un familiar mayor que quizá también pasa mucho tiempo sin compañía. Y si alguien te invita a algo esta semana, intenta decir que sí."
+                },
+                "en": {
+                  "text": "Today, send one of those people a simple message: “I was thinking of you. How have you been?” Or call an older relative who may also spend a lot of time without company. And if someone invites you to something this week, try saying yes."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "memory",
+              "content": {
+                "es": {
+                  "intro": "Una frase breve que resume lo que significa acompañar a alguien de verdad."
+                },
+                "en": {
+                  "intro": "A short line that sums up what it means to truly be there for someone."
+                }
+              },
+              "passages": ["ROM.12.15-ROM.12.15"]
+            }
+          ]
+        },
+        {
+          "title": { "es": "Un lugar donde pertenecer", "en": "A Place to Belong" },
+          "minutes": 11,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "Todos necesitamos un lugar donde sepan nuestro nombre, donde noten si faltamos y donde podamos llegar tal como somos. Quizá lo tuviste alguna vez y lo perdiste, o quizá nunca lo has encontrado. Hoy vamos a hablar de ese lugar."
+                },
+                "en": {
+                  "text": "We all need a place where people know our name, where they notice when we're missing and where we can show up just as we are. Maybe you had a place like that once and lost it, or maybe you've never found one. Today we're going to talk about that place."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Este canto antiguo describe a Dios rodeado de las personas que la sociedad solía dejar de lado. Fíjate en lo que hace con quienes están solos."
+                },
+                "en": {
+                  "intro": "This ancient song describes God surrounded by the people society usually left out. Notice what he does for those who are alone."
+                }
+              },
+              "passages": ["PSA.68.5-PSA.68.6"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "Hechos para pertenecer",
+                  "body": "Según la Biblia, la respuesta de Dios a la soledad no es solo una experiencia privada con él, sino también un lugar entre otras personas. La historia de Rut, que empezó con dos viudas desamparadas, termina con una familia nueva y unas vecinas que celebran con ellas. Jesús habló de una familia que va más allá de la sangre. Ninguna comunidad es perfecta, y las iglesias tampoco lo son. Pero muchas personas han encontrado en ellas a gente que las recibe, las llama por su nombre y camina a su lado."
+                },
+                "en": {
+                  "title": "Made to belong",
+                  "body": "According to the Bible, God's answer to loneliness isn't just a private experience with him; it's also a place among other people. Ruth's story, which began with two destitute widows, ends with a new family and neighbors who celebrate with them. Jesus talked about a family that goes beyond blood. No community is perfect, and churches aren't either. But many people have found in them others who welcome them, call them by name and walk alongside them."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "reveal",
+              "content": {
+                "es": {
+                  "question": "¿Por qué algunas personas se sienten solas incluso dentro de un grupo?",
+                  "answer": "Porque pertenecer no es lo mismo que asistir. Puedes estar en un lugar cada semana sin que nadie te conozca de verdad. La pertenencia crece cuando hay tiempo compartido, conversaciones honestas y la confianza de mostrarte como eres. Por eso suele ayudar más un grupo pequeño que una multitud, y servir junto a otros que solo mirar desde lejos. Pertenecer pide un poco de valentía de tu parte, pero vale la pena."
+                },
+                "en": {
+                  "question": "Why do some people feel lonely even inside a group?",
+                  "answer": "Because belonging isn't the same as attending. You can be somewhere every week without anyone really knowing you. Belonging grows with shared time, honest conversations and the trust to show up as you are. That's why a small group usually helps more than a crowd, and serving alongside others helps more than watching from a distance. Belonging takes a little courage on your part, but it's worth it."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Así vivían los primeros seguidores de Jesús. Fíjate en lo que hacían juntos y en dónde se reunían."
+                },
+                "en": {
+                  "intro": "This is how the first followers of Jesus lived. Notice what they did together and where they met."
+                }
+              },
+              "passages": ["ACT.2.42-ACT.2.47"]
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "Noemí, que lo había perdido todo, termina con un nieto en brazos y vecinas que celebran con ella; Jesús habla de una familia que va más allá de la sangre. ¿Cómo sería para ti una familia así?"
+                },
+                "en": {
+                  "question": "Naomi, who had lost everything, ends up holding a grandson while her neighbors celebrate with her; Jesus talks about a family that goes beyond blood. What would a family like that look like for you?"
+                }
+              },
+              "passages": ["RUT.4.13-RUT.4.17", "MRK.3.31-MRK.3.35"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "¿Dónde te gustaría pertenecer? Describe cómo sería un lugar en el que te sientas en casa. ¿Qué te da miedo de buscarlo?"
+                },
+                "en": {
+                  "prompt": "Where would you like to belong? Describe what a place where you feel at home would be like. What scares you about looking for it?"
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Esta semana da un paso hacia un grupo: acepta una invitación, únete a una actividad de tu barrio, haz voluntariado o visita una iglesia cercana. No tiene que ser perfecto; solo tiene que ser un comienzo."
+                },
+                "en": {
+                  "text": "This week, take one step toward a group: accept an invitation, join a neighborhood activity, volunteer or visit a church near you. It doesn't have to be perfect. It just has to be a start."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "memory",
+              "content": {
+                "es": {
+                  "intro": "Palabras que Jesús les dijo a sus amigos poco antes de despedirse, cuando temían quedarse solos."
+                },
+                "en": {
+                  "intro": "Words Jesus spoke to his friends shortly before saying goodbye, when they were afraid of being left alone."
+                }
+              },
+              "passages": ["JHN.14.18-JHN.14.18"]
+            },
+            {
+              "type": "connect",
+              "content": {
+                "es": {
+                  "text": "Llegaste al final de esta serie. Si te gustaría conversar con alguien sobre tu soledad o sobre las preguntas que surgieron estos días, podemos ponerte en contacto con una persona de una iglesia cercana. Sin compromiso y a tu ritmo."
+                },
+                "en": {
+                  "text": "You've reached the end of this series. If you'd like to talk with someone about your loneliness or about the questions that came up these past few days, we can connect you with someone from a church near you. No pressure, at your own pace."
+                }
+              },
+              "passages": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "track": "growing",
+      "title": {
+        "es": "Soledad: acompañados por Dios y por su pueblo",
+        "en": "Loneliness: Held by God and His People"
+      },
+      "summary": {
+        "es": "Una serie de cinco días para creyentes que atraviesan la soledad. Veremos cómo la Escritura nos permite lamentar con honestidad, nos muestra a un Dios que ve a quien nadie ve, distingue entre el aislamiento y el silencio con Dios, nos enseña a responder cuando otros nos fallan y nos llama a vivir como su familia. Cada día termina con una oración sugerida.",
+        "en": "A five-day series for believers walking through loneliness. We'll see how Scripture lets us lament honestly, shows us a God who sees those no one else sees, distinguishes isolation from silence with God, teaches us how to respond when others let us down, and calls us to live as his family. Each day ends with a suggested prayer."
+      },
+      "days": [
+        {
+          "title": { "es": "Lamentar la soledad", "en": "Lamenting Loneliness" },
+          "minutes": 10,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "Vas a la iglesia, cantas y saludas a todos, pero vuelves a una casa vacía o a una relación donde ya no hablan de verdad. Te da culpa admitirlo, porque piensas que, si Jesús es suficiente, no deberías sentirte así. Hoy empezamos por aceptar que la soledad también se puede llevar delante de Dios."
+                },
+                "en": {
+                  "text": "You go to church, sing and greet everyone, but you come home to an empty house or to a relationship where you no longer really talk. You feel guilty admitting it, because you think that if Jesus is enough, you shouldn't feel this way. Today we start by accepting that loneliness, too, can be brought before God."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "David le pide a Dios que se vuelva hacia él. Observa cómo mezcla la soledad, el dolor y la confianza en una misma oración."
+                },
+                "en": {
+                  "intro": "David asks God to turn toward him. Notice how he weaves loneliness, pain and trust into a single prayer."
+                }
+              },
+              "passages": ["PSA.25.16-PSA.25.20"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "La soledad no es falta de fe",
+                  "body": "En el relato de Génesis, antes de que el pecado entrara en el mundo, cuando el ser humano vivía en comunión plena con Dios, Dios mismo señaló que le faltaba compañía humana. Necesitar a otros no es una falla espiritual: es parte del diseño. Sentir soledad no te hace menos creyente, y los salmos de lamento nos dan permiso de decírselo a Dios sin rodeos. Aun así, toma en serio lo que vives: si tu soledad viene con una tristeza profunda que no se va o con pensamientos de hacerte daño, busca ayuda profesional y habla hoy mismo con alguien de confianza, como tu pastor. Buscar ayuda no contradice la fe."
+                },
+                "en": {
+                  "title": "Loneliness isn't a lack of faith",
+                  "body": "In the Genesis account, before sin entered the world, while human beings lived in full communion with God, God himself pointed out that the man lacked human companionship. Needing others isn't a spiritual failure; it's part of the design. Feeling lonely doesn't make you less of a believer, and the psalms of lament give us permission to tell God so plainly. Even so, take what you're going through seriously: if your loneliness comes with a deep sadness that won't lift, or with thoughts of harming yourself, seek professional help and talk to someone you trust today, such as your pastor. Getting help doesn't contradict faith."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "reveal",
+              "content": {
+                "es": {
+                  "question": "¿Por qué la soledad duele tanto, incluso a quien tiene una relación viva con Dios?",
+                  "answer": "Porque Dios nos creó para la comunión: con él y también con otras personas. La soledad es como el hambre, una señal de que nos falta algo para lo que fuimos hechos. Dios suele responder a esa necesidad de dos maneras: con su presencia y con su pueblo. Decir que Dios es suficiente es verdad en lo más profundo, pero no significa despreciar a las personas que él pone a nuestro lado. Muchas veces su consuelo llega precisamente a través de ellas."
+                },
+                "en": {
+                  "question": "Why does loneliness hurt so much, even for someone with a living relationship with God?",
+                  "answer": "Because God created us for communion: with him and with other people. Loneliness is like hunger, a signal that we're missing something we were made for. God usually answers that need in two ways: with his presence and with his people. Saying that God is enough is true at the deepest level, but it doesn't mean brushing aside the people he places beside us. Very often his comfort comes to us through them."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "En Getsemaní, la noche antes de la cruz, Jesús no quiere estar solo. Fíjate en lo que les pide a sus amigos más cercanos y en lo que encuentra cuando regresa."
+                },
+                "en": {
+                  "intro": "In Gethsemane, the night before the cross, Jesus doesn't want to be alone. Notice what he asks of his closest friends and what he finds when he comes back."
+                }
+              },
+              "passages": ["MAT.26.36-MAT.26.41"]
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "El Salmo 88 termina sin un final feliz, en la oscuridad y lejos de los seres queridos; Hebreos presenta a un Sumo Sacerdote que entiende nuestra debilidad. ¿Qué te dice que Dios incluyera una oración así en la Biblia, y que Jesús conozca tu soledad desde adentro?"
+                },
+                "en": {
+                  "question": "Psalm 88 ends without a happy ending, in darkness and far from loved ones; Hebrews presents a High Priest who understands our weakness. What does it tell you that God included a prayer like that in the Bible, and that Jesus knows your loneliness from the inside?"
+                }
+              },
+              "passages": ["PSA.88.13-PSA.88.18", "HEB.4.14-HEB.4.16"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "Escribe tu propio lamento: dile a Dios cómo es tu soledad, cuándo pesa más y qué le pides. Termina con algo que sabes de él y que todavía puedes afirmar."
+                },
+                "en": {
+                  "prompt": "Write your own lament: tell God what your loneliness is like, when it weighs on you most and what you're asking him for. End with something you know about him that you can still affirm."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Hoy dedica cinco minutos a hablarle a Dios de tu soledad, sin frases hechas. Luego da un paso hacia alguien: así como Jesús pidió compañía en Getsemaní, pide tú compañía a una persona de confianza, aunque sea para un café o una llamada."
+                },
+                "en": {
+                  "text": "Today, spend five minutes talking to God about your loneliness, without stock phrases. Then take one step toward someone: just as Jesus asked for company in Gethsemane, ask a person you trust to spend some time with you, even if it's just coffee or a phone call."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "prayer",
+              "content": {
+                "es": {
+                  "text": "Padre, te traigo mi soledad tal como está. Tú conoces las noches largas, los silencios en casa y la sensación de que nadie me entiende. Gracias porque no tengo que fingir delante de ti. Gracias porque Jesús, en Getsemaní, también buscó compañía y sabe lo que es quedarse sin ella. Recíbeme con mi tristeza y enséñame a esperar en ti. Abre mis ojos a las personas que has puesto a mi alrededor y dame la humildad de buscar ayuda cuando la necesite. En el nombre de Jesús, amén."
+                },
+                "en": {
+                  "text": "Father, I bring you my loneliness just as it is. You know the long nights, the silence at home and the feeling that no one understands me. Thank you that I don't have to pretend in front of you. Thank you that Jesus, in Gethsemane, also looked for company and knows what it's like to be left without it. Receive me with my sadness and teach me to wait for you. Open my eyes to the people you've placed around me, and give me the humility to ask for help when I need it. In Jesus' name, amen."
+                }
+              },
+              "passages": []
+            }
+          ]
+        },
+        {
+          "title": { "es": "Visto por Dios", "en": "Seen by God" },
+          "minutes": 10,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "Cuidas a tus hijos, a tus padres, a tu iglesia. Siempre preguntas cómo están los demás, pero casi nadie te lo pregunta a ti. Con el tiempo empiezas a sentir que eres útil, pero que nadie te ve de verdad."
+                },
+                "en": {
+                  "text": "You take care of your kids, your parents, your church. You always ask how everyone else is doing, but hardly anyone asks you. Over time you start to feel useful, but not truly seen."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Agar, una esclava egipcia en la casa de Abram, huye al desierto después de ser maltratada. Observa quién la encuentra y cómo responde ella."
+                },
+                "en": {
+                  "intro": "Hagar, an Egyptian slave in Abram's household, runs away into the desert after being mistreated. Notice who finds her and how she responds."
+                }
+              },
+              "passages": ["GEN.16.7-GEN.16.13"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "Dios busca a quien nadie busca",
+                  "body": "Agar era extranjera, esclava y estaba embarazada en medio del desierto. Nadie iba a ir por ella. Sin embargo, es aquí donde la Biblia menciona por primera vez al ángel del Señor, y su misión es encontrar a una mujer que todos habían dejado de lado. La llama por su nombre, se interesa por su historia y le da una promesa. Agar responde dándole a Dios un nombre relacionado con ver. Quien se siente invisible para los demás nunca lo es para Dios. Su mirada no es la de un supervisor que evalúa, sino la de un Padre que se acerca."
+                },
+                "en": {
+                  "title": "God seeks out the one no one seeks",
+                  "body": "Hagar was a foreigner, a slave and pregnant in the middle of the desert. No one was coming after her. Yet this is where the Bible first mentions the angel of the Lord, and his mission is to find a woman everyone had cast aside. He calls her by name, takes an interest in her story and gives her a promise. Hagar responds by giving God a name connected with seeing. Whoever feels invisible to others is never invisible to God. His gaze isn't that of a supervisor grading you, but of a Father drawing near."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "choice",
+              "content": {
+                "es": {
+                  "question": "¿En qué momentos te sientes más invisible?",
+                  "options": [
+                    "Cuando sirvo y nadie lo nota",
+                    "En reuniones grandes, incluso en la iglesia",
+                    "En casa, con mi propia familia",
+                    "Cuando paso por una crisis y pocos preguntan",
+                    "Rara vez me siento así"
+                  ]
+                },
+                "en": {
+                  "question": "When do you feel most invisible?",
+                  "options": [
+                    "When I serve and no one notices",
+                    "In large gatherings, even at church",
+                    "At home, with my own family",
+                    "When I'm going through a crisis and few people ask",
+                    "I rarely feel that way"
+                  ]
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Jesús ya había iniciado una conversación con una mujer samaritana junto al pozo. Ahora toca la parte más dolorosa de su vida. Fíjate en cómo la conoce por completo y aun así se le revela."
+                },
+                "en": {
+                  "intro": "Jesus had already started a conversation with a Samaritan woman at the well. Now he touches the most painful part of her life. Notice how he knows her completely and still reveals himself to her."
+                }
+              },
+              "passages": ["JHN.4.16-JHN.4.26"]
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "El salmista no encuentra un solo lugar fuera del alcance de Dios; Hebreos retoma una promesa antigua sobre su presencia constante. ¿En qué etapa de tu vida te sentiste más lejos de Dios? ¿Qué cambia si él estuvo allí todo el tiempo?"
+                },
+                "en": {
+                  "question": "The psalmist can't find a single place beyond God's reach; Hebrews picks up an ancient promise of his constant presence. In what season of your life did you feel farthest from God? What changes if he was there the whole time?"
+                }
+              },
+              "passages": ["PSA.139.7-PSA.139.12", "HEB.13.5-HEB.13.6"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "La samaritana fue conocida por completo y no fue rechazada. ¿Qué parte de tu vida temes que otros conozcan? Escríbele a Dios sobre ella."
+                },
+                "en": {
+                  "prompt": "The Samaritan woman was fully known and not rejected. What part of your life are you afraid for others to know? Write to God about it."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Hoy sé los ojos de Dios para alguien: escribe o llama a una persona que sirve mucho y rara vez recibe atención, como quien limpia el templo, quien enseña a los niños o quien cuida a un enfermo. Dile que notas su esfuerzo y que lo agradeces."
+                },
+                "en": {
+                  "text": "Today, be God's eyes for someone: text or call a person who serves a lot and rarely gets noticed, like whoever cleans the church building, teaches the children or cares for someone who is ill. Tell them you see their effort and that you're grateful."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "prayer",
+              "content": {
+                "es": {
+                  "text": "Dios mío, gracias porque tu mirada me alcanza donde nadie más mira. Tú conoces mi historia completa, incluso lo que me avergüenza, y aun así no te alejas. Perdóname por medir mi valor según cuánto me notan los demás. Sana la herida de sentirme invisible y ayúdame a descansar en que me amas como Padre. Dame ojos para ver a quienes a mi alrededor también se sienten olvidados, y valor para acercarme a ellos como Jesús se acercó a la samaritana. En el nombre de Jesús, amén."
+                },
+                "en": {
+                  "text": "My God, thank you that your gaze reaches me where no one else is looking. You know my whole story, even the parts I'm ashamed of, and you still don't turn away. Forgive me for measuring my worth by how much others notice me. Heal the wound of feeling invisible, and help me rest in the truth that you love me as a Father. Give me eyes to see the people around me who also feel forgotten, and courage to approach them the way Jesus approached the Samaritan woman. In Jesus' name, amen."
+                }
+              },
+              "passages": []
+            }
+          ]
+        },
+        {
+          "title": { "es": "Del aislamiento al encuentro", "en": "From Isolation to Encounter" },
+          "minutes": 11,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "Llenas cada silencio con ruido: música, series, redes, actividades de la iglesia. Te cuesta orar a solas porque, cuando todo se calla, la soledad se escucha más fuerte. Sin embargo, Dios suele hablar justamente en esos lugares que tratamos de evitar."
+                },
+                "en": {
+                  "text": "You fill every silence with noise: music, shows, social media, church activities. Praying alone is hard, because when everything goes quiet, loneliness gets louder. And yet God often speaks in exactly the places we try to avoid."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Elías, agotado y perseguido, se esconde en una cueva del monte Horeb, convencido de que nadie más ha permanecido fiel. Observa cómo le responde Dios y qué le da."
+                },
+                "en": {
+                  "intro": "Exhausted and hunted, Elijah hides in a cave on Mount Horeb, convinced that no one else has stayed faithful. Notice how God responds to him and what he gives him."
+                }
+              },
+              "passages": ["1KI.19.9-1KI.19.18"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "La soledad distorsiona lo que vemos",
+                  "body": "Elías creía que estaba completamente solo, pero no era cierto. Dios no lo regañó por sentirse así: primero lo había cuidado en el desierto, luego se le acercó en la quietud y no en el espectáculo, y después le dio tres cosas: una misión nueva, un compañero llamado Eliseo y la noticia de que miles seguían siendo fieles. La soledad suele convencernos de que nadie nos entiende y de que nadie más lucha como nosotros. Dios responde con su presencia, con propósito y con compañía."
+                },
+                "en": {
+                  "title": "Loneliness distorts what we see",
+                  "body": "Elijah believed he was completely alone, but it wasn't true. God didn't scold him for feeling that way. He had first cared for him in the wilderness, then drew near in quietness rather than spectacle, and afterward gave him three things: a new mission, a companion named Elisha and the news that thousands were still faithful. Loneliness tends to convince us that no one understands us and that no one else is struggling like we are. God answers with his presence, with purpose and with companionship."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "reveal",
+              "content": {
+                "es": {
+                  "question": "¿Qué diferencia hay entre aislarse y apartarse a solas con Dios?",
+                  "answer": "El aislamiento huye de las personas, y muchas veces también de Dios; nace del dolor o del miedo y nos encierra en nosotros mismos. Apartarse a solas con Dios es distinto: es buscar su presencia para recibir fuerza y luego volver a los demás. Jesús vivía ese ritmo. Se retiraba a lugares tranquilos para orar y después regresaba con sus discípulos y con las multitudes. La soledad con Dios no reemplaza a la comunidad; nos prepara para ella."
+                },
+                "en": {
+                  "question": "What's the difference between isolating yourself and withdrawing to be alone with God?",
+                  "answer": "Isolation runs away from people, and often from God too; it grows out of pain or fear and shuts us up inside ourselves. Withdrawing to be alone with God is different: it's seeking his presence to receive strength and then going back to others. Jesus lived this rhythm. He would slip away to quiet places to pray, and then return to his disciples and the crowds. Time alone with God doesn't replace community; it prepares us for it."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Después de una jornada llena de gente que buscaba sanidad, Jesús se levanta antes del amanecer. Fíjate adónde va y qué hace después."
+                },
+                "en": {
+                  "intro": "After a day crowded with people seeking healing, Jesus gets up before dawn. Notice where he goes and what he does next."
+                }
+              },
+              "passages": ["MRK.1.35-MRK.1.39"]
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "El salmista encuentra en Dios su descanso y su refugio; Jesús, con la fama creciendo a su alrededor, se apartaba con frecuencia para orar. ¿Qué lugar tiene el silencio con Dios en tu semana? ¿Lo evitas o lo buscas?"
+                },
+                "en": {
+                  "question": "The psalmist finds his rest and refuge in God; Jesus, with his fame growing all around him, would often slip away to pray. What place does silence with God have in your week? Do you avoid it or seek it out?"
+                }
+              },
+              "passages": ["PSA.62.5-PSA.62.8", "LUK.5.15-LUK.5.16"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "¿Con qué llenas el silencio cuando sientes soledad? ¿Qué crees que Dios querría decirte si le dieras un espacio tranquilo?"
+                },
+                "en": {
+                  "prompt": "What do you fill the silence with when you feel lonely? What do you think God might want to tell you if you gave him a quiet space?"
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Aparta hoy quince minutos para estar a solas con Dios, sin teléfono ni música. Vuelve a leer la historia de Elías, quédate en silencio y luego escribe lo que percibes. Al terminar, busca a una persona: el encuentro con Dios nos devuelve a los demás."
+                },
+                "en": {
+                  "text": "Set aside fifteen minutes today to be alone with God, with no phone and no music. Read Elijah's story again, stay in silence and then write down what you sense. When you're done, reach out to one person: meeting with God sends us back to others."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "prayer",
+              "content": {
+                "es": {
+                  "text": "Señor, confieso que muchas veces huyo del silencio porque me da miedo lo que siento cuando todo se calla. Como Elías, a veces creo que nadie más te sigue y que nadie más lucha como yo. Gracias porque no me regañas, sino que me cuidas y te acercas con ternura. Enséñame a encontrarte en la quietud, como lo hacía Jesús. Corrige lo que la soledad distorsiona en mi mente, muéstrame a las personas que ya has puesto a mi lado y dame un propósito para seguir adelante. Amén."
+                },
+                "en": {
+                  "text": "Lord, I confess that I often run from silence because I'm afraid of what I feel when everything goes quiet. Like Elijah, I sometimes think no one else is following you and no one else is struggling the way I am. Thank you that you don't scold me, but care for me and draw near with tenderness. Teach me to find you in the quiet, as Jesus did. Correct what loneliness distorts in my mind, show me the people you've already placed beside me and give me a purpose to keep going. Amen."
+                }
+              },
+              "passages": []
+            }
+          ]
+        },
+        {
+          "title": { "es": "Cuando los demás se van", "en": "When Others Walk Away" },
+          "minutes": 11,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "Después de un divorcio, una enfermedad o un conflicto en la iglesia, algunas personas simplemente dejaron de llamar. Tú estuviste para otros cuando te necesitaron, pero cuando te tocó a ti, el teléfono se quedó en silencio. Esa clase de soledad duele doble, porque viene mezclada con decepción."
+                },
+                "en": {
+                  "text": "After a divorce, an illness or a conflict at church, some people simply stopped calling. You were there for others when they needed you, but when it was your turn, the phone went quiet. That kind of loneliness hurts twice, because it comes mixed with disappointment."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Pablo escribe su última carta desde la prisión, sabiendo que su vida está por terminar. Fíjate en quiénes se fueron, quién se quedó y qué cosas concretas pide."
+                },
+                "en": {
+                  "intro": "Paul writes his last letter from prison, knowing his life is nearly over. Notice who left, who stayed and what specific things he asks for."
+                }
+              },
+              "passages": ["2TI.4.9-2TI.4.18"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "Pablo también se sintió abandonado",
+                  "body": "El gran apóstol no esconde su dolor: menciona por nombre a quien lo dejó y reconoce que, en un momento clave, nadie estuvo a su lado. Pero hace cuatro cosas que nos enseñan mucho. Pide compañía y ayuda concreta, incluso un abrigo y sus libros. Pide que venga Marcos, con quien años antes había tenido un desacuerdo serio. No guarda rencor contra quienes lo dejaron. Y da testimonio de la fidelidad del Señor en ese momento. La soledad puede volvernos amargos o más dependientes de Dios; Pablo eligió lo segundo."
+                },
+                "en": {
+                  "title": "Paul felt abandoned too",
+                  "body": "The great apostle doesn't hide his pain: he names the person who left him and admits that, at a crucial moment, no one was by his side. But he does four things that teach us a lot. He asks for company and practical help, even a coat and his books. He asks for Mark to come, the same Mark he'd had a serious falling-out with years before. He doesn't hold a grudge against those who left. And he bears witness to the Lord's faithfulness in that moment. Loneliness can make us bitter or make us lean harder on God; Paul chose the second."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "choice",
+              "content": {
+                "es": {
+                  "question": "¿Cómo sueles reaccionar cuando alguien te falla?",
+                  "options": [
+                    "Me alejo para que no vuelva a pasar",
+                    "Guardo resentimiento aunque no lo diga",
+                    "Finjo que no me importa",
+                    "Lo hablo con Dios y, si puedo, con la persona",
+                    "Todavía no lo sé"
+                  ]
+                },
+                "en": {
+                  "question": "How do you usually react when someone lets you down?",
+                  "options": [
+                    "I pull away so it won't happen again",
+                    "I hold on to resentment, even if I don't say so",
+                    "I pretend it doesn't matter to me",
+                    "I talk it over with God and, if I can, with the person",
+                    "I'm not sure yet"
+                  ]
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Uno de sus amigos lo entrega con un beso, y los demás no tardan en huir. Así terminó la noche en Getsemaní."
+                },
+                "en": {
+                  "intro": "One of his friends hands him over with a kiss, and the rest soon run away. This is how the night in Gethsemane ended."
+                }
+              },
+              "passages": ["MRK.14.43-MRK.14.50"]
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "En la cruz, Jesús ora con las primeras palabras de este salmo. ¿Qué significa para ti que él haya experimentado el abandono más profundo, para que quienes confían en él nunca sean abandonados por Dios?"
+                },
+                "en": {
+                  "question": "On the cross, Jesus prays the opening words of this psalm. What does it mean to you that he experienced the deepest abandonment, so that those who trust in him will never be abandoned by God?"
+                }
+              },
+              "passages": ["PSA.22.1-PSA.22.5", "MAT.27.45-MAT.27.46"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "¿Quién te falló cuando más lo necesitabas? Escríbele a Dios lo que sientes. Luego pregúntate: ¿hay alguien a quien tú dejaste sin apoyo y a quien podrías buscar?"
+                },
+                "en": {
+                  "prompt": "Who let you down when you needed them most? Write to God about how you feel. Then ask yourself: is there someone you left without support whom you could reach out to?"
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Haz como Pablo: pide ayuda concreta. Escribe hoy a una persona de confianza y dile algo específico, como «¿Me acompañas a la cita médica?» o «¿Tomamos un café el sábado?». Si hay alguien a quien necesitas perdonar, empieza por orar por esa persona por su nombre."
+                },
+                "en": {
+                  "text": "Do what Paul did: ask for specific help. Write to someone you trust today and say something concrete, like “Would you come with me to my doctor's appointment?” or “Can we get coffee on Saturday?” If there's someone you need to forgive, start by praying for that person by name."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "memory",
+              "content": {
+                "es": {
+                  "intro": "Una declaración de confianza para los días en que incluso las personas más cercanas fallan."
+                },
+                "en": {
+                  "intro": "A declaration of trust for the days when even the people closest to you fall short."
+                }
+              },
+              "passages": ["PSA.27.10-PSA.27.10"]
+            },
+            {
+              "type": "prayer",
+              "content": {
+                "es": {
+                  "text": "Señor Jesús, tú sabes lo que es ser traicionado por un amigo y abandonado por todos en la hora más difícil. Te traigo el dolor de quienes se fueron cuando más los necesitaba [nombra a esas personas]. No quiero que mi herida se convierta en amargura. Ayúdame a perdonar como tú perdonaste, a pedir ayuda sin vergüenza y a no alejarme de los demás por miedo. Gracias porque, aunque otros se vayan, tú permaneces conmigo. Hazme fiel con quienes hoy están pasando por la soledad. Amén."
+                },
+                "en": {
+                  "text": "Lord Jesus, you know what it is to be betrayed by a friend and deserted by everyone in the hardest hour. I bring you the pain of those who left when I needed them most [name those people]. I don't want my wound to turn into bitterness. Help me forgive as you forgave, ask for help without shame and not pull away from others out of fear. Thank you that even when others leave, you remain with me. Make me faithful to those who are walking through loneliness today. Amen."
+                }
+              },
+              "passages": []
+            }
+          ]
+        },
+        {
+          "title": { "es": "La familia de Dios", "en": "The Family of God" },
+          "minutes": 11,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "Llevas años en la iglesia y conoces a mucha gente, pero pocas personas te conocen de verdad. Si faltaras tres domingos, quizá nadie llamaría. O tal vez eres tú quien nunca se fija en la persona nueva que se sienta sola al fondo."
+                },
+                "en": {
+                  "text": "You've been at church for years and know a lot of people, but few of them really know you. If you missed three Sundays, maybe no one would call. Or maybe you're the one who never notices the new person sitting alone in the back."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Este salmo celebra el carácter de Dios hacia los más vulnerables. Fíjate en lo que hace con quienes están solos."
+                },
+                "en": {
+                  "intro": "This psalm celebrates God's character toward the most vulnerable. Notice what he does for those who are alone."
+                }
+              },
+              "passages": ["PSA.68.5-PSA.68.6"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "Dios responde a la soledad con familia",
+                  "body": "La iglesia no es un evento al que asistimos, sino la familia que Dios está formando. Incluso en la cruz, en medio de su propio dolor, Jesús se aseguró de que su madre no quedara sola y le dio un nuevo hogar junto al discípulo amado. Él llama a su pueblo a vivir como hermanos y hermanas que se cuidan. Esa es una de las maneras principales en que Dios responde a la soledad: a través de nosotros. Por eso la soledad en la iglesia no es solo un problema de quien la sufre; es una tarea para toda la familia."
+                },
+                "en": {
+                  "title": "God answers loneliness with family",
+                  "body": "The church isn't an event we attend; it's the family God is forming. Even on the cross, in the middle of his own suffering, Jesus made sure his mother wouldn't be left alone and gave her a new home with the beloved disciple. He calls his people to live as brothers and sisters who look after one another. That's one of the main ways God answers loneliness: through us. So loneliness in the church isn't just the problem of the person who feels it; it's a task for the whole family."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "reveal",
+              "content": {
+                "es": {
+                  "question": "Si la iglesia es una familia, ¿por qué tantas personas se sienten solas dentro de ella?",
+                  "answer": "Porque asistir no es lo mismo que pertenecer. En una reunión grande es fácil saludar a todos y no conocer a nadie. La pertenencia crece en espacios más pequeños: en mesas compartidas, en servir hombro a hombro y en la disposición de dejarnos conocer. También requiere que alguien dé el primer paso. Si esperas a que otros lo den, puede que nunca pase; si lo das tú, quizá otra persona deje de sentirse sola gracias a ti."
+                },
+                "en": {
+                  "question": "If the church is a family, why do so many people feel lonely in it?",
+                  "answer": "Because attending isn't the same as belonging. In a large gathering it's easy to greet everyone and know no one. Belonging grows in smaller spaces: around shared tables, serving side by side and being willing to let others know us. It also takes someone making the first move. If you wait for others to do it, it may never happen; if you do it, someone else might stop feeling alone because of you."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Desde la cruz, en medio de un dolor indescriptible, Jesús se ocupa de su madre."
+                },
+                "en": {
+                  "intro": "From the cross, in the middle of indescribable pain, Jesus takes care of his mother."
+                }
+              },
+              "passages": ["JHN.19.25-JHN.19.27"]
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "Rut se compromete con Noemí para toda la vida; los primeros creyentes compartían la mesa, los bienes y la oración. ¿Qué compromiso concreto te está pidiendo Dios con tu comunidad de fe?"
+                },
+                "en": {
+                  "question": "Ruth commits herself to Naomi for life; the first believers shared their meals, their possessions and their prayers. What concrete commitment is God asking you to make to your community of faith?"
+                }
+              },
+              "passages": ["RUT.1.14-RUT.1.18", "ACT.2.42-ACT.2.47"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "¿Quién en tu iglesia podría estar pasando por la soledad ahora mismo: alguien que enviudó, que llegó de otro país, que vive sin compañía o que es nuevo? ¿Y en qué grupo podrías dejarte conocer más?"
+                },
+                "en": {
+                  "prompt": "Who in your church might be going through loneliness right now: someone widowed, someone who came from another country, someone who lives alone or someone new? And in what group could you let yourself be known more?"
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Esta semana da dos pasos: únete a un grupo pequeño o a un equipo de servicio, e invita a comer a alguien que suele estar sin compañía. También puedes llamar a una persona mayor de tu iglesia que ya no puede salir de casa. Si eres tú quien necesita compañía, envía una petición de oración desde Mi iglesia."
+                },
+                "en": {
+                  "text": "This week, take two steps: join a small group or a serving team, and invite someone who's usually on their own to share a meal. You could also call an older member of your church who can no longer leave home. If you're the one who needs company, send a prayer request from My Church."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "memory",
+              "content": {
+                "es": {
+                  "intro": "Un llamado a cuidarnos mutuamente como comunidad. Guárdalo en tu corazón al cerrar esta serie."
+                },
+                "en": {
+                  "intro": "A call to look after one another as a community. Hold on to it as you close this series."
+                }
+              },
+              "passages": ["HEB.10.24-HEB.10.25"]
+            },
+            {
+              "type": "prayer",
+              "content": {
+                "es": {
+                  "text": "Padre, gracias porque no me salvaste para caminar en soledad, sino para formar parte de tu familia. Gracias por los hermanos y hermanas que has puesto en mi camino, aun con sus imperfecciones y las mías. Perdóname por las veces que asistí sin pertenecer, o que pasé de largo junto a alguien que estaba solo. Dame valentía para dejarme conocer y ojos para ver a quien necesita compañía. Así como Jesús le dio un hogar a su madre desde la cruz, úsame para darle un hogar a alguien más. Haz de mi iglesia un lugar donde nadie se sienta extraño. En el nombre de Jesús, amén."
+                },
+                "en": {
+                  "text": "Father, thank you that you didn't save me to walk alone, but to be part of your family. Thank you for the brothers and sisters you've placed in my path, with their imperfections and mine. Forgive me for the times I attended without belonging, or walked right past someone who was alone. Give me courage to let myself be known and eyes to see who needs company. Just as Jesus gave his mother a home from the cross, use me to give someone else a home. Make my church a place where no one feels like a stranger. In Jesus' name, amen."
+                }
+              },
+              "passages": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

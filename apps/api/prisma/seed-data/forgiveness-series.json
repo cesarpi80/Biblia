@@ -1,0 +1,1346 @@
+{
+  "topicSlug": "forgiveness",
+  "series": [
+    {
+      "track": "exploring",
+      "title": {
+        "es": "Perdonar sin fingir que no dolió",
+        "en": "Forgiving Without Pretending It Didn't Hurt"
+      },
+      "summary": {
+        "es": "Cinco días para mirar el perdón con honestidad: lo que es, lo que no es y por qué cuesta tanto. Leerás historias antiguas de traiciones, culpas y reencuentros, y verás que perdonar no es olvidar ni justificar el daño. También hablaremos de lo que pasa cuando fuiste tú quien hizo daño. No necesitas creer nada de antemano; solo trae tu historia.",
+        "en": "Five days to look honestly at forgiveness: what it is, what it isn't and why it's so hard. You'll read ancient stories of betrayal, guilt and reunion, and you'll see that forgiving doesn't mean forgetting or excusing the harm. We'll also talk about what happens when you're the one who did the hurting. You don't need to believe anything first. Just bring your story."
+      },
+      "days": [
+        {
+          "title": { "es": "Lo que el perdón no es", "en": "What Forgiveness Is Not" },
+          "minutes": 10,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "Alguien te hizo daño, y no fue poca cosa. Tal vez fue la traición de un amigo, una herida en tu familia o algo que todavía no le has contado a nadie. Y de pronto alguien te dice: «Tienes que perdonar». Algo dentro de ti se resiste, como si perdonar significara decir que no pasó nada."
+                },
+                "en": {
+                  "text": "Someone hurt you, and it wasn't a small thing. Maybe it was a friend's betrayal, a wound inside your family or something you still haven't told anyone. Then someone tells you, “You need to forgive.” Something inside you pushes back, as if forgiving meant saying nothing happened."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "José era el hijo favorito de su padre, y sus hermanos lo odiaban por eso. Mira lo que hicieron cuando lo encontraron a solas, lejos de casa."
+                },
+                "en": {
+                  "intro": "Joseph was his father's favorite son, and his brothers hated him for it. Look at what they did when they found him alone, far from home."
+                }
+              },
+              "passages": ["GEN.37.23-GEN.37.28"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "Perdonar no es decir que no pasó nada",
+                  "body": "Lo que le hicieron a José fue grave: sus propios hermanos lo vendieron como esclavo. La Biblia no lo minimiza, y tú tampoco tienes que minimizar lo que te pasó. Perdonar no es excusar el daño, ni olvidarlo, ni fingir que no dolió. No es volver a confiar de inmediato ni reconciliarte con alguien que sigue siendo peligroso. Tampoco significa quedarte callado ni dejar de denunciar un delito. Si alguien todavía te está haciendo daño, el primer paso no es perdonar: es ponerte a salvo y buscar ayuda hoy mismo. El perdón es un proceso que lleva tiempo, no un interruptor que se enciende de golpe."
+                },
+                "en": {
+                  "title": "Forgiving isn't saying nothing happened",
+                  "body": "What was done to Joseph was serious: his own brothers sold him as a slave. The Bible doesn't downplay it, and you don't have to downplay what happened to you either. Forgiving isn't excusing the harm, forgetting it or pretending it didn't hurt. It isn't trusting again right away or reconciling with someone who is still dangerous. It also doesn't mean staying silent or not reporting a crime. If someone is still hurting you, the first step isn't forgiveness: it's getting safe and reaching out for help today. Forgiveness is a process that takes time, not a switch you flip."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "reveal",
+              "content": {
+                "es": {
+                  "question": "Si perdonar no es olvidar ni volver a confiar, ¿entonces qué es?",
+                  "answer": "Perdonar es decidir no cobrarte la deuda por tu cuenta: renunciar a la venganza y a desearle el mal a quien te hirió, aunque el daño haya sido real. La confianza es otra cosa: se reconstruye poco a poco, si la otra persona demuestra con hechos que cambió. Y la reconciliación, volver a tener una relación, necesita que ambas partes participen y que sea seguro. Puedes perdonar a alguien y, aun así, mantener distancia. Años después, José puso a prueba a sus hermanos antes de volver a confiar en ellos."
+                },
+                "en": {
+                  "question": "If forgiving isn't forgetting or trusting again, then what is it?",
+                  "answer": "Forgiving is deciding not to collect the debt yourself: giving up revenge and no longer wishing harm on the person who hurt you, even though the damage was real. Trust is something else. It's rebuilt little by little, if the other person shows through their actions that they've changed. And reconciliation, having a relationship again, needs both people to take part and needs to be safe. You can forgive someone and still keep your distance. Years later, Joseph tested his brothers before he trusted them again."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Pablo escribe a personas que vivían rodeadas de hostilidad. Fíjate en lo que les pide dejar en otras manos, y en cómo reconoce que la paz no siempre depende solo de ti."
+                },
+                "en": {
+                  "intro": "Paul is writing to people surrounded by hostility. Notice what he asks them to leave in someone else's hands, and how he admits that peace doesn't always depend on you alone."
+                }
+              },
+              "passages": ["ROM.12.17-ROM.12.21"]
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "En el poema, la herida no viene de un enemigo sino de un amigo cercano; en la segunda escena, Jesús es entregado por uno de los suyos con un gesto de cariño. ¿Por qué crees que duele más cuando el daño viene de alguien cercano?"
+                },
+                "en": {
+                  "question": "In the poem, the wound comes not from an enemy but from a close friend; in the second scene, Jesus is handed over by one of his own with a gesture of affection. Why do you think it hurts more when the harm comes from someone close?"
+                }
+              },
+              "passages": ["PSA.55.12-PSA.55.14", "LUK.22.47-LUK.22.48"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "Escribe qué te hicieron y qué te quitó esa herida. No tienes que perdonar nada hoy; solo ponerle palabras. Nadie más va a leerlo."
+                },
+                "en": {
+                  "prompt": "Write down what was done to you and what that wound took from you. You don't have to forgive anything today; just put it into words. No one else will read it."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Hoy no intentes perdonar a la fuerza. Solo responde con honestidad: ¿estoy a salvo de esa persona? Si la respuesta es no, habla hoy con alguien de confianza o con una línea de ayuda de tu país. Si estás a salvo, date permiso de reconocer que lo que pasó estuvo mal."
+                },
+                "en": {
+                  "text": "Don't try to force forgiveness today. Just answer honestly: am I safe from this person? If the answer is no, talk today with someone you trust or call a helpline in your country. If you are safe, give yourself permission to admit that what happened was wrong."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "memory",
+              "content": {
+                "es": {
+                  "intro": "Una frase breve para los días en que la herida todavía está abierta. Practícala hasta poder decirla sin mirar."
+                },
+                "en": {
+                  "intro": "A short line for the days when the wound is still open. Practice it until you can say it without looking."
+                }
+              },
+              "passages": ["PSA.34.18-PSA.34.18"]
+            }
+          ]
+        },
+        {
+          "title": { "es": "La deuda es real", "en": "The Debt Is Real" },
+          "minutes": 11,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "Hay cosas que nadie te va a devolver: los años que perdiste, la infancia que no tuviste, la confianza que se rompió, la disculpa que nunca llegó. A veces la rabia aparece cuando menos lo esperas, al ver una foto o escuchar un nombre. Y te preguntas si alguna vez vas a dejar de sentirte así."
+                },
+                "en": {
+                  "text": "Some things no one is ever going to give back: the years you lost, the childhood you didn't get, the trust that broke, the apology that never came. Sometimes the anger shows up when you least expect it, when you see a photo or hear a name. And you wonder if you'll ever stop feeling this way."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Pedro le pregunta a Jesús cuántas veces hay que perdonar a alguien. Jesús responde con un número exagerado a propósito, y luego cuenta una historia sobre una deuda imposible de pagar."
+                },
+                "en": {
+                  "intro": "Peter asks Jesus how many times you have to forgive someone. Jesus answers with a deliberately exaggerated number, and then tells a story about a debt no one could ever pay."
+                }
+              },
+              "passages": ["MAT.18.21-MAT.18.27"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "Perdonar es cancelar una deuda que existe",
+                  "body": "Jesús habla del perdón con lenguaje de dinero: alguien debe algo y otro decide cancelar la cuenta. Fíjate en un detalle: nadie finge que la deuda no existía. Para perdonar, primero hay que reconocer lo que se perdió. Por eso no sirve saltarse el dolor ni la rabia. El enojo ante una injusticia es una reacción humana y sana; el problema empieza cuando se queda a vivir dentro de ti y te va endureciendo. Perdonar es, al final, decidir que esa persona ya no tiene que pagarte con su sufrimiento, aunque la justicia siga su curso."
+                },
+                "en": {
+                  "title": "Forgiving is canceling a debt that's real",
+                  "body": "Jesus talks about forgiveness in the language of money: someone owes something, and someone else decides to cancel the bill. Notice one detail: no one pretends the debt didn't exist. To forgive, you first have to name what was lost. That's why skipping over the pain and the anger doesn't work. Anger at an injustice is a normal, healthy human reaction; the problem starts when it moves in and slowly hardens you. In the end, forgiving is deciding that this person no longer has to pay you back with their suffering, even if justice still takes its course."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "choice",
+              "content": {
+                "es": {
+                  "question": "¿Qué sientes cuando piensas en la persona que te hirió?",
+                  "options": [
+                    "Rabia, todavía mucha",
+                    "Más tristeza que enojo",
+                    "Miedo",
+                    "Indiferencia, aunque sé que algo sigue ahí",
+                    "No sé cómo describirlo"
+                  ]
+                },
+                "en": {
+                  "question": "What do you feel when you think about the person who hurt you?",
+                  "options": [
+                    "Anger, still a lot of it",
+                    "More sadness than anger",
+                    "Fear",
+                    "Indifference, though I know something is still there",
+                    "I don't know how to describe it"
+                  ]
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "La historia continúa. El hombre al que le cancelaron una fortuna se encuentra con alguien que le debe muy poco."
+                },
+                "en": {
+                  "intro": "The story goes on. The man whose fortune-sized debt was canceled runs into someone who owes him very little."
+                }
+              },
+              "passages": ["MAT.18.28-MAT.18.35"]
+            },
+            {
+              "type": "reveal",
+              "content": {
+                "es": {
+                  "question": "¿Por qué el primer hombre no pudo perdonar una deuda tan pequeña?",
+                  "answer": "Tal vez porque nunca dejó que el perdón que recibió lo cambiara por dentro: salió libre, pero con el mismo corazón de cobrador. La historia no dice que lo que a ti te hicieron sea poca cosa. Su punto es otro: quien se sabe perdonado tiene más espacio para soltar. Y quien vive cobrando termina, de alguna manera, encerrado junto con su deudor."
+                },
+                "en": {
+                  "question": "Why couldn't the first man forgive such a small debt?",
+                  "answer": "Maybe because he never let the forgiveness he received change him on the inside: he walked away free, but with the same debt collector's heart. The story isn't saying that what was done to you is a small thing. Its point is different: people who know they've been forgiven have more room to let go. And people who live to collect end up, in a way, locked up right along with the one who owes them."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "El poema invita a no dejarse consumir por el enojo cuando parece que el injusto se sale con la suya; la carta advierte sobre una raíz amarga que crece y daña a muchos. ¿Dónde notas que tu herida está echando raíces en tu vida?"
+                },
+                "en": {
+                  "question": "The poem urges us not to be consumed by anger when it seems the wrongdoer is getting away with it; the letter warns about a bitter root that grows and harms many. Where do you notice your wound putting down roots in your life?"
+                }
+              },
+              "passages": ["PSA.37.7-PSA.37.9", "HEB.12.15-HEB.12.15"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "Haz una lista de todo lo que esa herida te quitó: tiempo, tranquilidad, oportunidades, relaciones. Escríbelo como si fuera una cuenta pendiente. No es para enviarla a nadie."
+                },
+                "en": {
+                  "prompt": "Make a list of everything that wound took from you: time, peace of mind, opportunities, relationships. Write it as if it were an unpaid bill. It isn't meant to be sent to anyone."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Lee en voz baja la lista que escribiste y reconoce: «Esto fue real y me dolió». Si tu enojo se descarga en personas que no tienen la culpa, elige hoy una manera sana de soltarlo: caminar, escribir o hablar con alguien de confianza."
+                },
+                "en": {
+                  "text": "Read the list you wrote quietly to yourself and acknowledge, “This was real, and it hurt me.” If your anger has been spilling onto people who aren't to blame, choose a healthy way to release it today: take a walk, write, or talk with someone you trust."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "memory",
+              "content": {
+                "es": {
+                  "intro": "Una frase que no te pide dejar de sentir enojo, sino cuidar lo que haces con él y no dejarlo para mañana."
+                },
+                "en": {
+                  "intro": "A line that doesn't ask you to stop feeling angry, but to be careful what you do with it and not carry it into tomorrow."
+                }
+              },
+              "passages": ["EPH.4.26-EPH.4.26"]
+            }
+          ]
+        },
+        {
+          "title": { "es": "Cuando fuiste tú", "en": "When It Was You" },
+          "minutes": 10,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "Esta vez la historia es al revés. Dijiste algo que no se puede borrar, le fallaste a alguien que confiaba en ti o hiciste algo que todavía te da vergüenza recordar. Tal vez nadie lo sabe; tal vez lo sabe todo el mundo. Y cada vez que lo recuerdas, algo se encoge dentro de ti."
+                },
+                "en": {
+                  "text": "This time the story is flipped. You said something that can't be unsaid, you let down someone who trusted you, or you did something you're still ashamed to remember. Maybe no one knows; maybe everyone does. And every time you think about it, something inside you shrinks."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "David era rey y había abusado de su poder: tomó a la esposa de otro hombre y luego arregló que ese hombre muriera en batalla. Un profeta llamado Natán va a confrontarlo."
+                },
+                "en": {
+                  "intro": "David was king, and he had abused his power: he took another man's wife and then arranged for that man to die in battle. A prophet named Nathan goes to confront him."
+                }
+              },
+              "passages": ["2SA.12.7-2SA.12.13"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "La culpa puede ser una puerta",
+                  "body": "David pudo defenderse, culpar a otros o castigar al profeta. En cambio, reconoció lo que hizo sin excusas. Hay una diferencia importante entre la culpa y la vergüenza: la culpa dice «hice algo malo»; la vergüenza dice «soy algo malo». La culpa sana te empuja a reparar; la vergüenza te empuja a esconderte. Reconocer el daño que causaste no te destruye: es el primer paso para que algo nuevo empiece. Fíjate también en que David no se libró de todas las consecuencias: ser perdonado no borra el daño que causaste."
+                },
+                "en": {
+                  "title": "Guilt can be a doorway",
+                  "body": "David could have defended himself, blamed others or punished the prophet. Instead, he admitted what he had done without excuses. There's an important difference between guilt and shame: guilt says, “I did something bad”; shame says, “I am something bad.” Healthy guilt pushes you to make things right; shame pushes you to hide. Admitting the harm you caused won't destroy you. It's the first step toward something new. Notice, too, that David didn't escape every consequence: being forgiven doesn't erase the damage you did."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "reveal",
+              "content": {
+                "es": {
+                  "question": "¿Qué tiene una disculpa sincera que no tiene una disculpa a medias?",
+                  "answer": "Una disculpa a medias dice «perdón, pero...» o «perdón si te sentiste mal». Pone el foco en la otra persona o en las circunstancias. Una disculpa sincera nombra lo que hiciste, reconoce el dolor que causó, no se justifica y pregunta cómo reparar. Tampoco exige que la otra persona te perdone en ese momento: respeta su tiempo y su decisión."
+                },
+                "en": {
+                  "question": "What does a sincere apology have that a half-apology doesn't?",
+                  "answer": "A half-apology says, “I'm sorry, but...” or “I'm sorry if you felt hurt.” It puts the focus on the other person or on the circumstances. A sincere apology names what you did, acknowledges the pain it caused, doesn't make excuses and asks how to make it right. It also doesn't demand that the other person forgive you on the spot. It respects their timing and their decision."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Zaqueo era jefe de cobradores de impuestos y se había hecho rico a costa de su propia gente. Todos lo despreciaban. Mira lo que decide hacer cuando Jesús llega a su casa."
+                },
+                "en": {
+                  "intro": "Zacchaeus was a chief tax collector who had gotten rich at the expense of his own people. Everyone despised him. Watch what he decides to do when Jesus comes to his house."
+                }
+              },
+              "passages": ["LUK.19.1-LUK.19.10"]
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "El poeta describe cómo le pesaba en el cuerpo callar su falta y lo que cambió cuando por fin la reconoció; la carta habla de lo que pasa cuando dejamos de esconder lo que hicimos. ¿Qué te ha costado guardar en silencio?"
+                },
+                "en": {
+                  "question": "The poet describes how keeping quiet about his wrong weighed on his body, and what changed when he finally admitted it; the letter talks about what happens when we stop hiding what we've done. What has it cost you to keep something quiet?"
+                }
+              },
+              "passages": ["PSA.32.3-PSA.32.5", "1JN.1.8-1JN.1.9"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "Piensa en alguien a quien le hiciste daño. Escribe qué hiciste, sin excusas, y qué crees que esa persona perdió por eso."
+                },
+                "en": {
+                  "prompt": "Think of someone you hurt. Write down what you did, without excuses, and what you think that person lost because of it."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Escribe una disculpa sin «pero»: nombra lo que hiciste, reconoce el dolor y pregunta si puedes reparar algo. Envíala solo si es seguro y prudente. Si buscar a esa persona podría hacerle más daño o te pidió distancia, no lo hagas: repara de otra manera, cambiando lo que te llevó a herirla."
+                },
+                "en": {
+                  "text": "Write an apology with no “but”: name what you did, acknowledge the pain and ask if there's anything you can make right. Send it only if it's safe and wise. If reaching out could hurt that person more, or they've asked for distance, don't: make amends another way, by changing what led you to hurt them."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "memory",
+              "content": {
+                "es": {
+                  "intro": "Un proverbio antiguo sobre lo que pasa cuando escondemos lo que hicimos, y cuando dejamos de hacerlo."
+                },
+                "en": {
+                  "intro": "An ancient proverb about what happens when we hide what we've done, and when we stop hiding it."
+                }
+              },
+              "passages": ["PRO.28.13-PRO.28.13"]
+            }
+          ]
+        },
+        {
+          "title": { "es": "Dejar de castigarte", "en": "Done Punishing Yourself" },
+          "minutes": 11,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "Ya pediste perdón, o al menos lo intentaste. Tal vez la otra persona te perdonó, o tal vez nunca respondió. Pero tú sigues sin poder perdonarte. Repites la escena una y otra vez, como si castigarte fuera la única manera de pagar."
+                },
+                "en": {
+                  "text": "You already apologized, or at least you tried. Maybe the other person forgave you, or maybe they never answered. But you still can't forgive yourself. You replay the scene over and over, as if punishing yourself were the only way to pay."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Jesús cuenta la historia de un hijo que pidió su herencia por adelantado, la gastó toda y terminó cuidando cerdos. Pon atención al discurso que ensaya para volver a casa."
+                },
+                "en": {
+                  "intro": "Jesus tells the story of a son who asked for his inheritance early, spent all of it and ended up feeding pigs. Pay attention to the speech he rehearses on his way home."
+                }
+              },
+              "passages": ["LUK.15.11-LUK.15.19"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "Castigarte no paga la deuda",
+                  "body": "El hijo prepara un discurso en el que se rebaja: piensa pedir que lo traten como a un trabajador más. Es lo que muchos hacemos con la culpa: tratamos de pagarla con autocastigo. Pero castigarte no repara el daño ni te hace mejor persona; solo te deja sin fuerzas para cambiar. Perdonarte no es decir que lo que hiciste no importó. Es aceptar que no puedes ganarte de nuevo tu valor a base de sufrimiento, y empezar a vivir de otra manera."
+                },
+                "en": {
+                  "title": "Punishing yourself doesn't pay the debt",
+                  "body": "The son prepares a speech in which he puts himself down: he plans to ask to be treated like just another hired worker. That's what many of us do with guilt: we try to pay it off by punishing ourselves. But punishing yourself doesn't repair the damage or make you a better person; it just leaves you with no strength to change. Forgiving yourself isn't saying that what you did didn't matter. It's accepting that you can't earn your worth back through suffering, and starting to live differently."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "choice",
+              "content": {
+                "es": {
+                  "question": "¿Qué te cuesta más?",
+                  "options": [
+                    "Perdonarme a mí mismo",
+                    "Creer que otras personas puedan perdonarme",
+                    "Creer que Dios me perdonaría",
+                    "Dejar de repetir en mi mente lo que hice",
+                    "Todavía no lo sé"
+                  ]
+                },
+                "en": {
+                  "question": "What's hardest for you?",
+                  "options": [
+                    "Forgiving myself",
+                    "Believing other people could forgive me",
+                    "Believing God would forgive me",
+                    "Getting what I did to stop replaying in my head",
+                    "I don't know yet"
+                  ]
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Ahora mira lo que hace el padre antes de que el hijo pueda terminar su discurso."
+                },
+                "en": {
+                  "intro": "Now watch what the father does before the son can finish his speech."
+                }
+              },
+              "passages": ["LUK.15.20-LUK.15.24"]
+            },
+            {
+              "type": "reveal",
+              "content": {
+                "es": {
+                  "question": "¿Por qué el padre no deja que el hijo termine lo que había ensayado?",
+                  "answer": "Porque el hijo venía a negociar y el padre no estaba cobrando. La historia no dice que lo que hizo el hijo no importara: perdió la herencia e hirió a su familia. Pero el padre lo recibe como hijo, no como empleado. Jesús contó esta historia para mostrar cómo es Dios con quien regresa: no espera que primero te castigues lo suficiente."
+                },
+                "en": {
+                  "question": "Why doesn't the father let the son finish what he had rehearsed?",
+                  "answer": "Because the son came to negotiate, and the father wasn't collecting. The story doesn't say that what the son did didn't matter: he lost his inheritance and hurt his family. But the father welcomes him back as a son, not as an employee. Jesus told this story to show what God is like with people who come back: he doesn't wait for you to punish yourself enough first."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "El poema usa imágenes de distancias enormes para describir lo que Dios hace con nuestras faltas; la carta dice que el amor de Dios no esperó a que fuéramos mejores. ¿Qué cambiaría en tu forma de hablarte a ti mismo si esto fuera cierto?"
+                },
+                "en": {
+                  "question": "The poem uses images of enormous distances to describe what God does with our wrongs; the letter says God's love didn't wait for us to become better people. What would change in the way you talk to yourself if this were true?"
+                }
+              },
+              "passages": ["PSA.103.8-PSA.103.12", "ROM.5.6-ROM.5.8"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "Escribe lo que te dices a ti mismo cuando recuerdas lo que hiciste. Luego escribe qué le dirías a un amigo que hubiera hecho lo mismo y estuviera arrepentido."
+                },
+                "en": {
+                  "prompt": "Write down what you say to yourself when you remember what you did. Then write what you'd say to a friend who had done the same thing and was truly sorry."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Hoy, cuando vuelva el recuerdo, no lo repitas como castigo. Pregúntate: «¿Hay algo que todavía pueda reparar?». Si la respuesta es sí, da un paso pequeño. Si no, escribe en una nota: «Lo reconocí, lo lamento y quiero vivir distinto», y vuelve a tu día."
+                },
+                "en": {
+                  "text": "Today, when the memory comes back, don't replay it as punishment. Ask yourself, “Is there anything I can still make right?” If the answer is yes, take one small step. If not, write in a note, “I've owned it, I'm sorry, and I want to live differently,” and go back to your day."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "memory",
+              "content": {
+                "es": {
+                  "intro": "Escritas entre las ruinas de una ciudad destruida, estas palabras hablan de una esperanza que no se agota."
+                },
+                "en": {
+                  "intro": "Written among the ruins of a destroyed city, these words speak of a hope that doesn't run out."
+                }
+              },
+              "passages": ["LAM.3.22-LAM.3.23"]
+            }
+          ]
+        },
+        {
+          "title": {
+            "es": "Una historia que no termina en la herida",
+            "en": "A Story That Doesn't End with the Wound"
+          },
+          "minutes": 11,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "Hay heridas que marcan un antes y un después. Por mucho tiempo, quizá has sentido que lo que te pasó define quién eres. Pero tu historia no tiene que terminar en ese capítulo. El perdón no cambia el pasado, pero sí puede cambiar lo que el pasado hace contigo."
+                },
+                "en": {
+                  "text": "Some wounds draw a line between before and after. For a long time, you may have felt that what happened to you defines who you are. But your story doesn't have to end in that chapter. Forgiveness doesn't change the past, but it can change what the past does to you."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Muchos años después de aquella traición, José ocupa un alto cargo en Egipto y sus hermanos dependen de él. Su padre acaba de morir, y ellos temen que José por fin se vengue."
+                },
+                "en": {
+                  "intro": "Many years after that betrayal, Joseph holds a high position in Egypt and his brothers depend on him. Their father has just died, and they're afraid Joseph will finally take his revenge."
+                }
+              },
+              "passages": ["GEN.50.15-GEN.50.21"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "Perdonar sin negar lo que pasó",
+                  "body": "José no dice que sus hermanos no hicieron nada malo: reconoce con claridad que quisieron hacerle daño. Pero también ve que su vida no se redujo a esa herida, y decide no usar su poder para vengarse. Ese momento no llegó de un día para otro: fue el final de un proceso de años, con lágrimas, pruebas y conversaciones difíciles. Tu proceso también puede tomar tiempo. Perdonar puede ser una decisión que tomas hoy y que tienes que volver a tomar mañana, aunque tus sentimientos tarden en alcanzarla."
+                },
+                "en": {
+                  "title": "Forgiving without denying what happened",
+                  "body": "Joseph doesn't say his brothers did nothing wrong: he states plainly that they meant to harm him. But he also sees that his life wasn't reduced to that wound, and he chooses not to use his power for revenge. That moment didn't come overnight. It was the end of a years-long process, with tears, tests and hard conversations. Your process may take time too. Forgiving can be a decision you make today and have to make again tomorrow, even when your feelings take a while to catch up."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "reveal",
+              "content": {
+                "es": {
+                  "question": "¿Cómo sabes si estás avanzando en el perdón, si todavía te duele?",
+                  "answer": "El dolor no es la señal de que no perdonaste. Las señales de avance son otras: ya no deseas que a esa persona le vaya mal, la herida ocupa menos espacio en tus pensamientos, puedes contar tu historia sin que te domine y tomas decisiones pensando en tu futuro más que en esa persona. A veces se avanza y se retrocede. Eso también es parte del proceso."
+                },
+                "en": {
+                  "question": "How do you know you're making progress in forgiving, if it still hurts?",
+                  "answer": "Pain isn't the sign that you haven't forgiven. The signs of progress are different: you no longer want things to go badly for that person, the wound takes up less space in your thoughts, you can tell your story without it taking over, and you make decisions with your future in mind more than that person. Sometimes you move forward and then slip back. That's part of the process too."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Mientras lo crucifican, Jesús dice algo inesperado sobre quienes lo están ejecutando."
+                },
+                "en": {
+                  "intro": "As he is being crucified, Jesus says something unexpected about the people executing him."
+                }
+              },
+              "passages": ["LUK.23.33-LUK.23.34"]
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "Después de unos veinte años separados por un engaño, Esaú corre a abrazar a su hermano; la carta invita a dejar atrás la amargura. ¿Qué tendría que pasar para que tú pudieras soltar la amargura, aunque la relación no vuelva a ser como antes?"
+                },
+                "en": {
+                  "question": "After about twenty years apart because of a deception, Esau runs to embrace his brother; the letter invites us to leave bitterness behind. What would need to happen for you to let go of bitterness, even if the relationship never goes back to the way it was?"
+                }
+              },
+              "passages": ["GEN.33.1-GEN.33.4", "EPH.4.31-EPH.4.32"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "Escribe una carta que no vas a enviar a la persona que te hirió. Di lo que te quitó y, si estás listo, qué decides soltar. Si todavía no lo estás, escribe qué necesitarías para empezar."
+                },
+                "en": {
+                  "prompt": "Write a letter you won't send to the person who hurt you. Say what they took from you and, if you're ready, what you choose to let go of. If you're not ready yet, write what you'd need in order to start."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Elige una frase para hoy: «Decido no cobrarme esta deuda con venganza», aunque tus sentimientos todavía no la acompañen. Si la herida es profunda o reciente, considera hablar con un consejero profesional o con alguien de confianza que te acompañe en el proceso."
+                },
+                "en": {
+                  "text": "Choose one sentence for today: “I choose not to collect this debt through revenge,” even if your feelings aren't there yet. If the wound is deep or recent, consider talking with a professional counselor or someone you trust who can walk with you through the process."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "memory",
+              "content": {
+                "es": {
+                  "intro": "Una invitación breve que une dos cosas: tener paciencia con los demás y recordar el perdón que tú mismo has recibido."
+                },
+                "en": {
+                  "intro": "A short invitation that ties two things together: being patient with others and remembering the forgiveness you yourself have received."
+                }
+              },
+              "passages": ["COL.3.13-COL.3.13"]
+            },
+            {
+              "type": "connect",
+              "content": {
+                "es": {
+                  "text": "Llegaste al final de esta serie. Si te gustaría conversar con alguien sobre una herida que cargas, sobre algo que te pesa haber hecho o sobre las preguntas que surgieron estos días, podemos ponerte en contacto con una persona de una iglesia cercana. Sin compromiso y a tu ritmo."
+                },
+                "en": {
+                  "text": "You've reached the end of this series. If you'd like to talk with someone about a wound you're carrying, something you regret doing or the questions that came up these past few days, we can connect you with someone from a church near you. No pressure, at your own pace."
+                }
+              },
+              "passages": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "track": "growing",
+      "title": {
+        "es": "Perdón: perdonados para perdonar",
+        "en": "Forgiveness: Forgiven to Forgive"
+      },
+      "summary": {
+        "es": "Una serie de cinco días para creyentes que cargan heridas o culpas. Veremos qué es y qué no es el perdón, cómo dejar la justicia en manos de Dios, cómo confesar y pedir perdón sin excusas, cómo recibir el perdón de Cristo y dejar de castigarnos, y cuándo es sabio buscar la reconciliación. Cada día termina con una oración sugerida.",
+        "en": "A five-day series for believers carrying wounds or guilt. We'll look at what forgiveness is and isn't, how to leave justice in God's hands, how to confess and apologize without excuses, how to receive Christ's forgiveness and stop punishing ourselves, and when it's wise to seek reconciliation. Each day ends with a suggested prayer."
+      },
+      "days": [
+        {
+          "title": { "es": "Perdonar no es excusar", "en": "Forgiving Is Not Excusing" },
+          "minutes": 10,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "Sabes que como creyente estás llamado a perdonar. Lo has escuchado en sermones y lo has cantado. Pero cuando piensas en esa persona, el corazón se te cierra. Y quizá alguien te ha dicho que, si no te reconcilias ya con quien te hirió, el problema eres tú."
+                },
+                "en": {
+                  "text": "You know that as a believer you're called to forgive. You've heard it in sermons and sung it in worship. But when you think about that person, your heart shuts tight. And maybe someone has told you that if you don't reconcile right now with the one who hurt you, you're the problem."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Pedro cree estar siendo generoso con su propuesta. Jesús responde con una cifra que rompe toda contabilidad y luego cuenta una parábola."
+                },
+                "en": {
+                  "intro": "Peter thinks he's being generous with his suggestion. Jesus answers with a number that breaks all bookkeeping, and then tells a parable."
+                }
+              },
+              "passages": ["MAT.18.21-MAT.18.27"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "Lo que el perdón no es",
+                  "body": "El llamado a perdonar es serio, pero muchas veces se ha usado mal. Perdonar no es excusar el pecado, ni olvidarlo, ni fingir que no dolió. No significa volver a confiar de inmediato ni reconciliarte con alguien que sigue siendo peligroso. Tampoco significa callar ni dejar de denunciar un delito: a Dios también le importan la justicia y la protección de los vulnerables. Si alguien te está haciendo daño, el primer paso es ponerte a salvo y buscar ayuda, también la de tu pastor. El perdón es un proceso, no un interruptor. Dios te llama a perdonar, pero no a ponerte en peligro."
+                },
+                "en": {
+                  "title": "What forgiveness is not",
+                  "body": "The call to forgive is serious, but it has often been misused. Forgiving isn't excusing sin, forgetting it or pretending it didn't hurt. It doesn't mean trusting again right away or reconciling with someone who is still dangerous. Nor does it mean keeping quiet or not reporting a crime: God cares about justice and about protecting the vulnerable too. If someone is hurting you, the first step is getting safe and seeking help, including your pastor's. Forgiveness is a process, not a switch. God calls you to forgive, not to put yourself in danger."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "reveal",
+              "content": {
+                "es": {
+                  "question": "¿Qué diferencia hay entre perdón, confianza y reconciliación?",
+                  "answer": "El perdón es soltar la deuda: renunciar a la venganza y entregarle a Dios el derecho de juzgar. Depende de ti, con la ayuda de Dios. La confianza se reconstruye con el tiempo, cuando el otro muestra frutos de arrepentimiento; no se otorga por obligación. La reconciliación es restaurar la relación, y requiere a las dos partes, arrepentimiento verdadero y seguridad. Puedes perdonar de corazón a alguien con quien, por prudencia, no puedes volver a tener cercanía."
+                },
+                "en": {
+                  "question": "What's the difference between forgiveness, trust and reconciliation?",
+                  "answer": "Forgiveness is releasing the debt: giving up revenge and handing God the right to judge. It depends on you, with God's help. Trust is rebuilt over time, as the other person shows the fruit of repentance; it isn't something you owe. Reconciliation is restoring the relationship, and it requires both people, genuine repentance and safety. You can truly forgive someone you wisely can't be close to again."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "La parábola continúa y termina con una advertencia seria. Fíjate en la desproporción entre las dos deudas, y en que Jesús apunta al interior de la persona, no solo a sus palabras."
+                },
+                "en": {
+                  "intro": "The parable continues and ends with a serious warning. Notice how out of proportion the two debts are, and that Jesus points to what happens inside a person, not just to their words."
+                }
+              },
+              "passages": ["MAT.18.28-MAT.18.35"]
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "El salmista se asombra de que Dios no trate a su pueblo según el registro de sus faltas; Pablo nos llama a perdonar como Dios nos perdonó en Cristo. ¿Cómo cambia tu manera de ver a quien te hirió recordar cuánto se te ha perdonado a ti?"
+                },
+                "en": {
+                  "question": "The psalmist marvels that God doesn't deal with his people according to the record of their wrongs; Paul calls us to forgive as God forgave us in Christ. How does remembering how much you've been forgiven change the way you see the person who hurt you?"
+                }
+              },
+              "passages": ["PSA.130.3-PSA.130.4", "EPH.4.31-EPH.4.32"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "Piensa en la herida que más te cuesta perdonar. Escribe qué te quitó. Luego escribe qué parte del proceso te parece más difícil: soltar la deuda, volver a confiar o reconciliarte."
+                },
+                "en": {
+                  "prompt": "Think about the wound you find hardest to forgive. Write down what it took from you. Then write which part of the process feels hardest: releasing the debt, trusting again or reconciling."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Hoy no te obligues a sentir nada. Solo dile a Dios con honestidad dónde estás: «Señor, todavía no puedo perdonar a [nombre], pero quiero que obres en mí». Si sigues en una situación de peligro, habla hoy con tu pastor o con alguien que pueda ayudarte a ponerte a salvo."
+                },
+                "en": {
+                  "text": "Don't force yourself to feel anything today. Just tell God honestly where you are: “Lord, I can't forgive [name] yet, but I want you to work in me.” If you're still in a dangerous situation, talk today with your pastor or someone who can help you get safe."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "prayer",
+              "content": {
+                "es": {
+                  "text": "Padre, tú conoces la herida que llevo y el nombre de quien me la causó. Gracias porque no me pides que finja que no dolió ni que me ponga en peligro. Gracias por la deuda inmensa que me perdonaste en Cristo; no la merecía y no podía pagarla. Hoy no tengo todas las fuerzas para perdonar, pero quiero empezar el camino. Dame sabiduría para distinguir entre perdonar, confiar y reconciliarme, y protégeme a mí y a los míos. Haz en mi corazón lo que yo solo no puedo hacer. En el nombre de Jesús, amén."
+                },
+                "en": {
+                  "text": "Father, you know the wound I carry and the name of the person who caused it. Thank you that you don't ask me to pretend it didn't hurt or to put myself in danger. Thank you for the enormous debt you forgave me in Christ; I didn't deserve it and I could never have paid it. Today I don't have all the strength I need to forgive, but I want to start down that road. Give me wisdom to tell the difference between forgiving, trusting and reconciling, and protect me and the people I love. Do in my heart what I can't do on my own. In Jesus' name, amen."
+                }
+              },
+              "passages": []
+            }
+          ]
+        },
+        {
+          "title": {
+            "es": "Dejar la justicia en manos de Dios",
+            "en": "Leaving Justice in God's Hands"
+          },
+          "minutes": 10,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "Lo más difícil de perdonar no siempre es el recuerdo; es la sensación de que nadie va a pagar. La persona que te hirió sigue con su vida como si nada, y tú sientes que, si perdonas, la dejas ir sin consecuencias."
+                },
+                "en": {
+                  "text": "The hardest part of forgiving isn't always the memory; it's the feeling that no one is ever going to pay. The person who hurt you goes on with their life as if nothing happened, and you feel that if you forgive, you're letting them off the hook."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Pablo escribe a los creyentes de Roma. Observa qué les prohíbe, qué les pide y a quién le entrega la justicia."
+                },
+                "en": {
+                  "intro": "Paul is writing to the believers in Rome. Notice what he forbids, what he asks of them and to whom he hands over justice."
+                }
+              },
+              "passages": ["ROM.12.17-ROM.12.21"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "Perdonar no es renunciar a la justicia",
+                  "body": "Pablo no dice que el mal no importe. Al contrario: nos prohíbe vengarnos precisamente porque hay un Juez justo que no dejará el mal sin respuesta. Perdonar es transferir el caso: dejas de ser tú quien cobra la deuda y se la entregas a Dios, que juzga con perfecta justicia y perfecta misericordia. Eso no impide buscar justicia por los cauces debidos ni protegerte; lo que excluye es el deseo de hacer sufrir al otro. Fíjate también en el realismo de Pablo: la paz con los demás no siempre depende solo de ti."
+                },
+                "en": {
+                  "title": "Forgiving isn't giving up on justice",
+                  "body": "Paul isn't saying evil doesn't matter. Just the opposite: he forbids us to take revenge precisely because there is a just Judge who won't leave evil unanswered. Forgiving is transferring the case: you stop being the one who collects the debt and hand it over to God, who judges with perfect justice and perfect mercy. That doesn't rule out seeking justice through proper channels or protecting yourself; what it rules out is the desire to make the other person suffer. Notice Paul's realism, too: peace with others doesn't always depend on you alone."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "choice",
+              "content": {
+                "es": {
+                  "question": "¿Qué te impide soltar la deuda?",
+                  "options": [
+                    "Siento que la otra persona se sale con la suya",
+                    "Nunca ha reconocido lo que hizo",
+                    "Temo que vuelva a pasar",
+                    "Mi enojo me hace sentir protegido",
+                    "Siento que perdonar le quitaría importancia a lo que viví"
+                  ]
+                },
+                "en": {
+                  "question": "What keeps you from releasing the debt?",
+                  "options": [
+                    "I feel like the other person is getting away with it",
+                    "They've never admitted what they did",
+                    "I'm afraid it will happen again",
+                    "My anger makes me feel protected",
+                    "I feel like forgiving would make what I went through seem smaller"
+                  ]
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Pedro escribe a creyentes que sufrían injustamente y les pone delante el ejemplo de Jesús en su pasión."
+                },
+                "en": {
+                  "intro": "Peter writes to believers who were suffering unjustly and sets before them the example of Jesus in his passion."
+                }
+              },
+              "passages": ["1PE.2.21-1PE.2.24"]
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "El salmo pide no consumirse por el éxito de los malvados y esperar en Dios; en la cruz, Jesús intercede por quienes lo ejecutan. ¿Qué te enseña Jesús sobre la diferencia entre entregarle tu causa a Dios y desearle el mal a quien te ofendió?"
+                },
+                "en": {
+                  "question": "The psalm tells us not to be eaten up by the success of the wicked and to wait for God; on the cross, Jesus intercedes for those executing him. What does Jesus teach you about the difference between handing your cause to God and wishing harm on the one who wronged you?"
+                }
+              },
+              "passages": ["PSA.37.7-PSA.37.9", "LUK.23.33-LUK.23.34"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "Escríbele a Dios el expediente de tu caso: qué pasó, qué perdiste y qué justicia anhelas. Luego escribe una frase en la que le entregas el caso a Él."
+                },
+                "en": {
+                  "prompt": "Write out your case file for God: what happened, what you lost and what justice you long for. Then write one sentence handing the case over to him."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Ora hoy por la persona que te hirió, aunque sea con una oración breve y sin ganas: no por su comodidad, sino por su arrepentimiento. Orar por alguien no te obliga a buscarlo ni a quitar los límites que necesitas. Si te parece imposible, pídele primero a Dios que cambie tu corazón."
+                },
+                "en": {
+                  "text": "Pray today for the person who hurt you, even if it's a short, reluctant prayer: not for their comfort, but for their repentance. Praying for someone doesn't require you to contact them or drop the boundaries you need. If it feels impossible, first ask God to change your heart."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "prayer",
+              "content": {
+                "es": {
+                  "text": "Señor, tú eres el Juez justo, y yo no. Te entrego el caso de [nombre]: lo que me hizo, lo que perdí y la justicia que anhelo. Renuncio a cobrarme la deuda por mi cuenta. Gracias porque Jesús, cuando sufrió injustamente, no respondió con odio y puso su causa en tus manos. Dame un corazón como el suyo. Líbrame de la amargura que quiere echar raíz en mí, y guárdame de confundir el perdón con quedarme sin protección. Si es tu voluntad, lleva a esa persona al arrepentimiento. En el nombre de Jesús, amén."
+                },
+                "en": {
+                  "text": "Lord, you are the just Judge, and I am not. I hand over to you the case of [name]: what they did to me, what I lost and the justice I long for. I give up trying to collect the debt on my own. Thank you that when Jesus suffered unjustly, he didn't answer with hatred but placed his cause in your hands. Give me a heart like his. Free me from the bitterness that wants to take root in me, and keep me from confusing forgiveness with going without protection. If it's your will, lead this person to repentance. In Jesus' name, amen."
+                }
+              },
+              "passages": []
+            }
+          ]
+        },
+        {
+          "title": { "es": "Cuando tú eres quien falló", "en": "When You Are the One Who Failed" },
+          "minutes": 11,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "Es más fácil hablar de perdonar a otros que de reconocer el daño que nosotros hemos causado. Tal vez hay una persona en tu iglesia, en tu familia o en tu trabajo a la que evitas porque sabes que le fallaste. Y mientras tanto, tu oración se siente pesada."
+                },
+                "en": {
+                  "text": "It's easier to talk about forgiving others than to admit the harm we've caused. Maybe there's someone at church, in your family or at work you avoid because you know you let them down. And in the meantime, your prayers feel heavy."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "David describe lo que vivió mientras escondía su pecado y lo que cambió cuando por fin lo confesó."
+                },
+                "en": {
+                  "intro": "David describes what he went through while he was hiding his sin, and what changed when he finally confessed it."
+                }
+              },
+              "passages": ["PSA.32.1-PSA.32.5"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "Confesar es dejar de esconderse",
+                  "body": "El silencio de David no lo protegió; lo consumía por dentro. La confesión bíblica no es una humillación que Dios exige para castigarnos, sino el camino de regreso a la luz. Cuando confesamos, no le informamos a Dios algo que no sabía: dejamos de fingir y nos ponemos de acuerdo con Él sobre lo que hicimos. Y la promesa es firme: Dios perdona a quien confiesa, porque Cristo ya cargó con nuestro pecado. La culpa que te lleva a Cristo produce vida; la vergüenza que te aleja de Él solo te hunde más."
+                },
+                "en": {
+                  "title": "Confessing is coming out of hiding",
+                  "body": "David's silence didn't protect him; it was eating him up inside. Biblical confession isn't a humiliation God demands in order to punish us, but the road back into the light. When we confess, we're not telling God something he didn't know: we stop pretending and agree with him about what we did. And the promise is firm: God forgives those who confess, because Christ has already carried our sin. Guilt that leads you to Christ brings life; shame that pulls you away from him only drags you down further."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "choice",
+              "content": {
+                "es": {
+                  "question": "Cuando le has fallado a alguien, ¿qué te cuesta más?",
+                  "options": [
+                    "Admitirlo sin justificarme",
+                    "Pedir perdón en persona",
+                    "Aceptar que la otra persona necesite tiempo",
+                    "Reparar lo que dañé",
+                    "Perdonarme después"
+                  ]
+                },
+                "en": {
+                  "question": "When you've let someone down, what's hardest for you?",
+                  "options": [
+                    "Admitting it without justifying myself",
+                    "Apologizing in person",
+                    "Accepting that the other person may need time",
+                    "Repairing what I damaged",
+                    "Forgiving myself afterward"
+                  ]
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "En el Sermón del Monte, Jesús describe a alguien que está a punto de presentar su ofrenda y recuerda algo pendiente con su hermano."
+                },
+                "en": {
+                  "intro": "In the Sermon on the Mount, Jesus describes someone about to present an offering who remembers unfinished business with a brother."
+                }
+              },
+              "passages": ["MAT.5.23-MAT.5.24"]
+            },
+            {
+              "type": "reveal",
+              "content": {
+                "es": {
+                  "question": "¿Por qué Jesús pone la reconciliación antes que la ofrenda?",
+                  "answer": "Porque nuestra relación con Dios y nuestras relaciones con los demás no son compartimentos separados. Fíjate en que aquí quien debe moverse es el que causó la ofensa: no espera a que el otro venga a reclamar. Pedir perdón con sinceridad significa nombrar lo que hiciste sin «pero», reconocer el dolor que causaste, ofrecer reparar y respetar los tiempos del otro. No puedes exigir que te perdonen; solo puedes hacer tu parte con humildad."
+                },
+                "en": {
+                  "question": "Why does Jesus put reconciliation ahead of the offering?",
+                  "answer": "Because our relationship with God and our relationships with others aren't separate compartments. Notice that here the one who has to move is the one who caused the offense: they don't wait for the other person to come and confront them. Apologizing sincerely means naming what you did with no “but,” acknowledging the pain you caused, offering to make it right and respecting the other person's timing. You can't demand to be forgiven; you can only do your part with humility."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "Natán ayuda a David a ver su pecado a través de una historia; Zaqueo responde a la gracia de Jesús devolviendo con creces lo que había quitado. ¿Qué necesita ocurrir en ti para pasar de reconocer el daño a repararlo?"
+                },
+                "en": {
+                  "question": "Nathan helps David see his sin through a story; Zacchaeus responds to Jesus' grace by paying back far more than he had taken. What needs to happen in you to move from admitting the harm to repairing it?"
+                }
+              },
+              "passages": ["2SA.12.1-2SA.12.7", "LUK.19.8-LUK.19.10"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "Pídele al Espíritu Santo que te muestre a quién has herido. Escribe su nombre, lo que hiciste sin justificarte y cómo podrías empezar a reparar."
+                },
+                "en": {
+                  "prompt": "Ask the Holy Spirit to show you whom you've hurt. Write down their name, what you did without justifying it and how you could begin to make it right."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Escribe una disculpa sin «pero»: nombra lo que hiciste, reconoce el dolor que causó y pregunta cómo puedes reparar. Envíala o dila en persona si es prudente. Si buscar a esa persona le haría más daño o te pidió distancia, respeta su decisión y habla con tu pastor sobre cómo reparar de otra forma."
+                },
+                "en": {
+                  "text": "Write an apology with no “but”: name what you did, acknowledge the pain it caused and ask how you can make it right. Send it or say it in person if that's wise. If reaching out would hurt that person more, or they've asked for distance, respect their decision and talk with your pastor about other ways to make amends."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "memory",
+              "content": {
+                "es": {
+                  "intro": "Una promesa para cada vez que la culpa te haga dudar de si Dios te recibe de nuevo."
+                },
+                "en": {
+                  "intro": "A promise for every time guilt makes you wonder whether God will take you back."
+                }
+              },
+              "passages": ["1JN.1.9-1JN.1.9"]
+            },
+            {
+              "type": "prayer",
+              "content": {
+                "es": {
+                  "text": "Dios santo y misericordioso, no quiero seguir escondiéndome. Reconozco que le fallé a [nombre] cuando [nombra lo que hiciste]. No tengo excusas. Gracias porque en Cristo hay perdón completo para quien confiesa. Dame humildad para pedir perdón sin justificarme, valentía para reparar lo que pueda y paciencia para respetar los tiempos de quien herí. Sana lo que mi pecado rompió. Hazme una persona íntegra, que ya no vive escondida. En el nombre de Jesús, amén."
+                },
+                "en": {
+                  "text": "Holy and merciful God, I don't want to keep hiding. I admit that I failed [name] when I [name what you did]. I have no excuses. Thank you that in Christ there is complete forgiveness for those who confess. Give me humility to apologize without justifying myself, courage to repair what I can and patience to respect the timing of the person I hurt. Heal what my sin has broken. Make me a person of integrity who no longer lives in hiding. In Jesus' name, amen."
+                }
+              },
+              "passages": []
+            }
+          ]
+        },
+        {
+          "title": {
+            "es": "Recibir el perdón y dejar de castigarte",
+            "en": "Receiving Forgiveness and Letting Go of Self-Punishment"
+          },
+          "minutes": 11,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "Confesaste tu pecado, pediste perdón y quizá ya te perdonaron. Pero sigues cargando la culpa como si nada hubiera pasado en la cruz. Te cuesta cantar, servir u orar, porque una voz interior insiste en que no mereces estar ahí."
+                },
+                "en": {
+                  "text": "You confessed your sin, you apologized, and maybe you've already been forgiven. But you keep carrying the guilt as if nothing happened at the cross. It's hard for you to sing, serve or pray, because a voice inside keeps insisting you don't deserve to be there."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Pedro había prometido seguir a Jesús hasta la muerte. Esa misma noche, mientras interrogan a Jesús, alguien lo reconoce en el patio."
+                },
+                "en": {
+                  "intro": "Peter had promised to follow Jesus even to death. That same night, while Jesus is being interrogated, someone recognizes Peter in the courtyard."
+                }
+              },
+              "passages": ["LUK.22.54-LUK.22.62"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "La vergüenza no es la última palabra",
+                  "body": "Pedro no falló una vez, sino tres, y en el peor momento. Basta una mirada de Jesús para que salga a llorar. Muchos creyentes se quedan a vivir en ese patio: aceptan que Dios los perdonó, pero no se lo creen del todo y siguen castigándose. Negarte a perdonarte cuando Dios ya te perdonó parece humildad, pero en el fondo es poner tu juicio por encima del suyo. La cruz es suficiente. Perdonarte no es minimizar tu pecado: es tomar en serio la obra de Cristo."
+                },
+                "en": {
+                  "title": "Shame doesn't get the last word",
+                  "body": "Peter didn't fail once, but three times, and at the worst possible moment. One look from Jesus is enough to send him out in tears. Many believers end up living in that courtyard: they accept that God has forgiven them, but they don't quite believe it, so they keep punishing themselves. Refusing to forgive yourself when God already has may look like humility, but deep down it puts your judgment above his. The cross is enough. Forgiving yourself isn't making light of your sin; it's taking Christ's work seriously."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "reveal",
+              "content": {
+                "es": {
+                  "question": "Si Dios ya me perdonó, ¿por qué sigo sintiéndome culpable?",
+                  "answer": "A veces porque todavía hay algo que reparar con alguien; en ese caso, la culpa te empuja a actuar. Otras veces es una vergüenza que ya no tiene que ver con el pecado confesado, sino con una imagen de ti mismo que se rompió. Los sentimientos tardan en alcanzar la verdad; por eso conviene volver a lo que Dios dice y no solo a lo que sientes. Si la culpa te paraliza por mucho tiempo, habla con tu pastor o con un consejero cristiano: no tienes que cargar esto a solas."
+                },
+                "en": {
+                  "question": "If God has already forgiven me, why do I still feel guilty?",
+                  "answer": "Sometimes it's because there's still something to make right with someone; in that case, guilt is pushing you to act. Other times it's shame that no longer has to do with the confessed sin, but with a picture of yourself that got shattered. Feelings are slow to catch up with the truth, so it helps to keep going back to what God says and not just to what you feel. If guilt has had you stuck for a long time, talk with your pastor or a Christian counselor. You don't have to carry this alone."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Después de la resurrección, junto a una fogata a la orilla del lago, Jesús se dirige a Pedro. Cuenta cuántas veces le hace la misma pregunta."
+                },
+                "en": {
+                  "intro": "After the resurrection, beside a charcoal fire on the lakeshore, Jesus turns to Peter. Count how many times he asks him the same question."
+                }
+              },
+              "passages": ["JHN.21.15-JHN.21.19"]
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "Miqueas se maravilla de un Dios al que le agrada mostrar misericordia y que se deshace de nuestros pecados por completo; Pablo afirma que, para quienes están en Cristo, ya no queda una sentencia pendiente. ¿Qué acusación sigues escuchando que estos textos responden?"
+                },
+                "en": {
+                  "question": "Micah marvels at a God who delights in showing mercy and gets rid of our sins completely; Paul declares that for those who are in Christ, there is no sentence left hanging over them. What accusation do you keep hearing that these texts answer?"
+                }
+              },
+              "passages": ["MIC.7.18-MIC.7.19", "ROM.8.1-ROM.8.2"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "Escribe la acusación que más repites contra ti mismo. Debajo, escribe lo que Dios dice sobre quienes confiesan su pecado y están en Cristo."
+                },
+                "en": {
+                  "prompt": "Write down the accusation you repeat against yourself most often. Underneath it, write what God says about those who confess their sin and are in Christ."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Cada vez que hoy vuelva la acusación, responde en voz baja: «Eso ya fue confesado y perdonado en Cristo». Si hay algo que reparar, da un paso concreto; si no, vuelve a tu día. Recuerda que Pedro, después de ser restaurado, volvió a servir."
+                },
+                "en": {
+                  "text": "Every time the accusation comes back today, answer quietly, “That has been confessed and forgiven in Christ.” If there's something to make right, take one concrete step; if not, get back to your day. Remember that Peter, once he was restored, went back to serving."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "prayer",
+              "content": {
+                "es": {
+                  "text": "Señor Jesús, así como buscaste a Pedro después de su caída, hoy me buscas a mí. Confieso que muchas veces le he creído más a la voz que me acusa que a tu palabra. Gracias porque tu muerte fue suficiente para pagar todo mi pecado, también ese que no logro soltar. Enséñame a recibir tu perdón y a dejar de castigarme. Devuélveme las ganas de servirte, como se las devolviste a Pedro. Que mis sentimientos aprendan a descansar en lo que tú ya hiciste. Amén."
+                },
+                "en": {
+                  "text": "Lord Jesus, just as you sought out Peter after his fall, today you are seeking me. I confess that I've often believed the voice that accuses me more than your word. Thank you that your death was enough to pay for all my sin, including the one I can't seem to let go of. Teach me to receive your forgiveness and to stop punishing myself. Give me back the desire to serve you, as you did for Peter. Let my feelings learn to rest in what you have already done. Amen."
+                }
+              },
+              "passages": []
+            }
+          ]
+        },
+        {
+          "title": { "es": "El camino de la reconciliación", "en": "The Road to Reconciliation" },
+          "minutes": 12,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "El perdón libera el corazón, pero a veces Dios abre también la puerta a algo más: restaurar una relación. No siempre es posible ni prudente. Pero cuando lo es, requiere valentía, paciencia y humildad de ambas partes."
+                },
+                "en": {
+                  "text": "Forgiveness sets the heart free, but sometimes God also opens the door to something more: restoring a relationship. It isn't always possible or wise. But when it is, it takes courage, patience and humility on both sides."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Después de poner a prueba a sus hermanos para ver si habían cambiado, José ya no puede contenerse más."
+                },
+                "en": {
+                  "intro": "After testing his brothers to see whether they had changed, Joseph can't hold back any longer."
+                }
+              },
+              "passages": ["GEN.45.1-GEN.45.8"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "La reconciliación lleva tiempo",
+                  "body": "José no se reconcilió con sus hermanos el primer día que los volvió a ver. Primero los puso a prueba y comprobó que habían cambiado: Judá, el que había propuesto venderlo, ahora ofrecía su propia libertad a cambio de la de su hermano menor. Solo entonces José se dio a conocer. La reconciliación bíblica no es ingenua: el perdón se da por gracia, pero la confianza se reconstruye con frutos de arrepentimiento. Y José ve algo más grande: Dios usó incluso el mal que le hicieron para preservar muchas vidas."
+                },
+                "en": {
+                  "title": "Reconciliation takes time",
+                  "body": "Joseph didn't reconcile with his brothers the first day he saw them again. First he tested them and confirmed they had changed: Judah, the one who had suggested selling him, was now offering his own freedom in exchange for his younger brother's. Only then did Joseph reveal who he was. Biblical reconciliation isn't naive: forgiveness is given by grace, but trust is rebuilt through the fruit of repentance. And Joseph sees something bigger: God used even the evil done to him to save many lives."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "reveal",
+              "content": {
+                "es": {
+                  "question": "¿Cuándo no es prudente buscar la reconciliación?",
+                  "answer": "Cuando la otra persona no reconoce el daño y sigue siendo peligrosa, cuando hay abuso o violencia, o cuando el contacto pondría en riesgo a ti o a otros. En esos casos, perdonar puede significar soltar la amargura y orar por el otro, manteniendo los límites necesarios. Pablo mismo reconoce que la paz no siempre depende solo de nosotros. Antes de dar pasos de reconciliación en situaciones de daño grave, consulta con tu pastor o con un consejero."
+                },
+                "en": {
+                  "question": "When is it unwise to seek reconciliation?",
+                  "answer": "When the other person doesn't acknowledge the harm and is still dangerous, when there is abuse or violence, or when contact would put you or others at risk. In those cases, forgiving can mean letting go of bitterness and praying for the other person while keeping the boundaries you need. Paul himself acknowledges that peace doesn't always depend on us alone. Before taking steps toward reconciliation after serious harm, talk with your pastor or a counselor."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Pablo explica que la reconciliación no empezó con nosotros, sino con Dios, y que ahora nos confía un mensaje."
+                },
+                "en": {
+                  "intro": "Paul explains that reconciliation didn't start with us but with God, and that he now entrusts us with a message."
+                }
+              },
+              "passages": ["2CO.5.17-2CO.5.20"]
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "Años después del reencuentro, los hermanos de José todavía temen que se vengue, y él vuelve a tranquilizarlos; Pablo describe una comunidad que se soporta y se perdona como Cristo la perdonó. ¿Qué te dice esto sobre el perdón como algo que a veces hay que renovar?"
+                },
+                "en": {
+                  "question": "Years after the reunion, Joseph's brothers still fear he'll take revenge, and he reassures them again; Paul describes a community that bears with one another and forgives as Christ forgave. What does this tell you about forgiveness as something we sometimes have to renew?"
+                }
+              },
+              "passages": ["GEN.50.15-GEN.50.21", "COL.3.12-COL.3.14"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "Piensa en una relación rota en tu vida. ¿Qué parte te corresponde a ti: perdonar, pedir perdón, reparar o esperar? Escribe un primer paso prudente."
+                },
+                "en": {
+                  "prompt": "Think of a broken relationship in your life. What part is yours: forgiving, asking for forgiveness, making amends or waiting? Write down one wise first step."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Esta semana, habla con tu pastor o con un creyente maduro sobre esa relación y oren juntos antes de dar un paso. Si es seguro, da uno concreto: una llamada, una disculpa sin «pero» o una invitación a conversar. Si no lo es, entrégale esa relación a Dios y sigue orando."
+                },
+                "en": {
+                  "text": "This week, talk with your pastor or a mature believer about that relationship, and pray together before taking a step. If it's safe, take a concrete one: a phone call, an apology with no “but,” or an invitation to talk. If it isn't safe, hand that relationship to God and keep praying."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "memory",
+              "content": {
+                "es": {
+                  "intro": "Un versículo que resume esta serie: perdonamos porque primero fuimos perdonados."
+                },
+                "en": {
+                  "intro": "A verse that sums up this series: we forgive because we were forgiven first."
+                }
+              },
+              "passages": ["EPH.4.32-EPH.4.32"]
+            },
+            {
+              "type": "prayer",
+              "content": {
+                "es": {
+                  "text": "Dios de reconciliación, gracias porque no esperaste a que yo te buscara: tú me buscaste en Cristo. Pongo delante de ti mis relaciones rotas, especialmente [nombre]. Dame sabiduría para saber cuándo buscar la reconciliación y cuándo guardar distancia. Donde sea seguro, dame valentía para dar el primer paso; donde no lo sea, guarda mi corazón de la amargura. Hazme alguien que aprende a perdonar, que pide perdón sin excusas y que lleva tu paz a otros. Termino esta serie confiando en que tú sigues obrando en mí. En el nombre de Jesús, amén."
+                },
+                "en": {
+                  "text": "God of reconciliation, thank you that you didn't wait for me to come looking for you: you came looking for me in Christ. I bring my broken relationships before you, especially [name]. Give me wisdom to know when to seek reconciliation and when to keep my distance. Where it's safe, give me courage to take the first step; where it isn't, guard my heart from bitterness. Make me someone who is learning to forgive, who apologizes without excuses and who carries your peace to others. I finish this series trusting that you are still at work in me. In Jesus' name, amen."
+                }
+              },
+              "passages": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

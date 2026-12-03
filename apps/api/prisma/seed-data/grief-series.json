@@ -1,0 +1,1304 @@
+{
+  "topicSlug": "grief",
+  "series": [
+    {
+      "track": "exploring",
+      "title": {
+        "es": "Cuando pierdes a alguien que amas",
+        "en": "When You Lose Someone You Love"
+      },
+      "summary": {
+        "es": "Cinco días para atravesar el duelo sin prisa y sin frases hechas. Leerás historias antiguas de personas que lloraron, se enojaron y se hicieron preguntas, y encontrarás pasos sencillos para recordar, pedir ayuda y cuidarte. Sirve para la muerte de un ser querido y también para otras pérdidas. No necesitas creer nada de antemano; solo trae tu dolor y tus preguntas.",
+        "en": "Five days to walk through grief without rushing and without clichés. You'll read ancient stories of people who wept, got angry and asked hard questions, and you'll find simple steps for remembering, asking for help and taking care of yourself. It's for the death of a loved one and for other losses too. You don't need to believe anything first. Just bring your pain and your questions."
+      },
+      "days": [
+        {
+          "title": { "es": "Está bien llorar", "en": "It's Okay to Cry" },
+          "minutes": 10,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "El teléfono sonó y, en un instante, el mundo cambió. Desde entonces hay un silencio en la casa, una silla vacía y una tristeza que llega sin avisar: en el supermercado, en una canción, al despertar. Tal vez alguien ya te dijo que deberías estar mejor. Si estás de duelo, no eres la única persona que lo vive, y no tienes que apresurarte."
+                },
+                "en": {
+                  "text": "The phone rang, and in an instant the world changed. Since then there's a silence in the house, an empty chair and a sadness that shows up without warning: at the grocery store, in a song, the moment you wake up. Maybe someone has already told you that you should be feeling better by now. If you're grieving, you're not the only one, and you don't have to hurry."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Jesús llega a la casa de unos amigos muy queridos. Su amigo Lázaro murió hace cuatro días. Observa cómo reacciona Jesús cuando ve llorar a María, la hermana de Lázaro."
+                },
+                "en": {
+                  "intro": "Jesus arrives at the home of close friends. His friend Lazarus died four days ago. Notice how Jesus reacts when he sees Mary, Lazarus's sister, crying."
+                }
+              },
+              "passages": ["JHN.11.32-JHN.11.36"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "Llorar no es debilidad",
+                  "body": "Jesús, una de las figuras más influyentes de la historia, lloró frente a la tumba de su amigo. Nadie a su alrededor lo tomó como falta de fuerza. El duelo es, en el fondo, el precio del amor: duele tanto porque esa persona importaba. Y no solo se sufre por una muerte; también por un embarazo que no llegó a término, una relación que terminó o una salud que ya no es la misma. Tu dolor merece espacio. Y algo importante: si la tristeza te sobrepasa o tienes pensamientos de hacerte daño, busca hoy mismo ayuda profesional o habla con alguien de tu confianza."
+                },
+                "en": {
+                  "title": "Crying isn't weakness",
+                  "body": "Jesus, one of the most influential figures in history, wept at his friend's tomb. No one around him took it as a lack of strength. At its core, grief is the price of love: it hurts this much because that person mattered. And it isn't only death that brings grief. It can be a pregnancy that ended too soon, a relationship that's over, or health that will never be quite the same. Your pain deserves room. And one important thing: if the sadness feels overwhelming or you're having thoughts of hurting yourself, please reach out today to a professional or to someone you trust."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "choice",
+              "content": {
+                "es": {
+                  "question": "¿Qué pérdida te trajo hasta aquí?",
+                  "options": [
+                    "La muerte de alguien que amaba",
+                    "La pérdida de un embarazo o de un bebé",
+                    "El final de una relación o de un matrimonio",
+                    "Un diagnóstico o la pérdida de mi salud",
+                    "Otra pérdida que me cuesta nombrar"
+                  ]
+                },
+                "en": {
+                  "question": "What loss brought you here?",
+                  "options": [
+                    "The death of someone I loved",
+                    "The loss of a pregnancy or a baby",
+                    "The end of a relationship or a marriage",
+                    "A diagnosis or the loss of my health",
+                    "Another loss that's hard to put into words"
+                  ]
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Un sabio antiguo enumera las temporadas de la vida. Fíjate en que, entre ellas, también hay lugar para las lágrimas."
+                },
+                "en": {
+                  "intro": "An ancient sage lists the seasons of life. Notice that among them there's room for tears too."
+                }
+              },
+              "passages": ["ECC.3.1-ECC.3.4"]
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "En la primera historia, José llora sobre el cuerpo de su padre y todo un pueblo guarda luto durante semanas; en la segunda, Pablo pide compartir las penas de los demás en lugar de corregirlas. ¿Quién te ha dado permiso de estar triste? ¿Quién te lo ha negado?"
+                },
+                "en": {
+                  "question": "In the first story, Joseph weeps over his father's body and a whole nation mourns for weeks; in the second, Paul asks people to share in others' sorrow instead of correcting it. Who has given you permission to be sad? Who has denied it to you?"
+                }
+              },
+              "passages": ["GEN.50.1-GEN.50.3", "ROM.12.15-ROM.12.15"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "¿Qué es lo que más extrañas de esa persona o de lo que perdiste? Escríbelo con todos los detalles que quieras. Nadie más va a leerlo."
+                },
+                "en": {
+                  "prompt": "What do you miss most about that person, or about what you lost? Write it down in as much detail as you like. No one else will read it."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Hoy, regálate un momento para sentir, sin prisa: unos minutos a solas con una foto, un objeto o un recuerdo. Si llegan las lágrimas, déjalas venir. No tienes que explicarle tu tristeza a nadie."
+                },
+                "en": {
+                  "text": "Today, give yourself a moment to feel, without rushing: a few minutes alone with a photo, an object or a memory. If tears come, let them. You don't have to explain your sadness to anyone."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "memory",
+              "content": {
+                "es": {
+                  "intro": "Una frase antigua para los días en que todo se siente roto. Practícala hasta poder decirla sin mirar."
+                },
+                "en": {
+                  "intro": "An ancient line for the days when everything feels broken. Practice it until you can say it without looking."
+                }
+              },
+              "passages": ["PSA.34.18-PSA.34.18"]
+            }
+          ]
+        },
+        {
+          "title": { "es": "Cuando no hay respuestas", "en": "When There Are No Answers" },
+          "minutes": 10,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "«Todo pasa por algo». «Ahora está en un lugar mejor». «Tienes que ser fuerte». La gente lo dice con buena intención, pero a veces esas frases duelen más que el silencio. Tal vez tienes preguntas que nadie quiere escuchar: ¿por qué así?, ¿por qué ahora?, ¿pude haber hecho algo más?"
+                },
+                "en": {
+                  "text": "“Everything happens for a reason.” “They're in a better place.” “You have to be strong.” People mean well, but sometimes those words hurt more than silence. Maybe you have questions no one wants to hear: Why like this? Why now? Could I have done something more?"
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Job lo perdió casi todo en muy poco tiempo, incluidos sus hijos. Tres amigos vienen a verlo. Fíjate en lo que hacen durante los primeros días."
+                },
+                "en": {
+                  "intro": "Job lost almost everything in a very short time, including his children. Three friends come to see him. Notice what they do during those first days."
+                }
+              },
+              "passages": ["JOB.2.11-JOB.2.13"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "A veces lo mejor es no decir nada",
+                  "body": "Los amigos de Job hicieron algo muy sabio al principio: lloraron con él y se sentaron a su lado en silencio. Más adelante empezaron a darle explicaciones sobre por qué sufría, y ahí lo lastimaron. Cuando alguien sufre, las respuestas rápidas suelen servir más a quien las da que a quien las recibe. Si te han dicho frases que te dolieron, no estás exagerando. Tu dolor no necesita una explicación para ser legítimo, y tus preguntas no te hacen una mala persona."
+                },
+                "en": {
+                  "title": "Sometimes the best thing is to say nothing",
+                  "body": "Job's friends did something very wise at first: they wept with him and sat beside him in silence. Later they started explaining why he was suffering, and that's when they hurt him. When someone is in pain, quick answers often help the person giving them more than the person receiving them. If people have said things that hurt you, you're not overreacting. Your pain doesn't need an explanation to be real, and your questions don't make you a bad person."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "reveal",
+              "content": {
+                "es": {
+                  "question": "¿Por qué decimos frases hechas cuando alguien está de duelo?",
+                  "answer": "Porque el dolor ajeno nos incomoda y nos hace sentir impotentes. Una frase rápida parece cerrar el tema y devolvernos el control. Pero el duelo no es un problema que se resuelve con palabras; es una herida que necesita compañía. Por eso suele ayudar más un «no sé qué decir, pero aquí estoy» que cualquier explicación."
+                },
+                "en": {
+                  "question": "Why do we reach for stock phrases when someone is grieving?",
+                  "answer": "Because other people's pain makes us uncomfortable and leaves us feeling helpless. A quick phrase seems to close the subject and give us back some control. But grief isn't a problem that words can fix; it's a wound that needs company. That's why “I don't know what to say, but I'm here” usually helps more than any explanation."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Noemí perdió a su esposo y a sus dos hijos lejos de su tierra. Ahora regresa a su pueblo, y la gente apenas la reconoce. Escucha con qué honestidad habla."
+                },
+                "en": {
+                  "intro": "Naomi lost her husband and both of her sons far from home. Now she's returning to her hometown, and people barely recognize her. Listen to how honestly she speaks."
+                }
+              },
+              "passages": ["RUT.1.19-RUT.1.21"]
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "El poema antiguo empieza con un grito de abandono; siglos después, Jesús, en la cruz, usa esas mismas palabras para clamar. ¿Qué te dice que la Biblia guarde preguntas tan duras, incluso en boca de Jesús?"
+                },
+                "en": {
+                  "question": "The ancient poem opens with a cry of abandonment; centuries later, Jesus, on the cross, uses those very words to cry out. What does it tell you that the Bible holds on to such hard questions, even on the lips of Jesus?"
+                }
+              },
+              "passages": ["PSA.22.1-PSA.22.2", "MRK.15.33-MRK.15.34"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "Escribe tus preguntas tal como son, aunque suenen enojadas o no tengan respuesta. Si quieres, dirígelas a Dios, aunque no sepas si te escucha."
+                },
+                "en": {
+                  "prompt": "Write down your questions just as they are, even if they sound angry or have no answer. If you'd like, address them to God, even if you're not sure he's listening."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Si hoy alguien te dice una frase que te duele, no tienes que discutir ni fingir que te ayudó. Puedes responder con calma: «Gracias. Ahora mismo solo necesito compañía». Y busca a una persona que sepa escuchar sin dar explicaciones."
+                },
+                "en": {
+                  "text": "If someone says something hurtful today, you don't have to argue or pretend it helped. You can answer calmly, “Thank you. Right now I just need company.” And look for one person who knows how to listen without explaining."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "memory",
+              "content": {
+                "es": {
+                  "intro": "Un poema antiguo con una imagen sorprendente sobre las lágrimas. Léelo despacio y practícalo hasta poder decirlo sin mirar."
+                },
+                "en": {
+                  "intro": "An ancient poem with a surprising image about tears. Read it slowly and practice it until you can say it without looking."
+                }
+              },
+              "passages": ["PSA.56.8-PSA.56.8"]
+            }
+          ]
+        },
+        {
+          "title": { "es": "Alguien camina contigo", "en": "Someone Walks With You" },
+          "minutes": 10,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "Pasó el funeral. Las visitas se fueron, los mensajes llegan cada vez menos y todo el mundo volvió a su rutina. Pero para ti nada volvió a la normalidad. Las semanas que siguen pueden ser las más solitarias del duelo."
+                },
+                "en": {
+                  "text": "The funeral is over. The visitors have gone home, the messages come less and less often, and everyone has gone back to their routines. But for you, nothing is back to normal. The weeks that follow can be the loneliest part of grief."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Quizá es el poema más leído en los funerales. Esta vez léelo despacio y fíjate en que su autor no esquiva los lugares oscuros: los atraviesa."
+                },
+                "en": {
+                  "intro": "This may be the poem read most often at funerals. This time, read it slowly and notice that its author doesn't avoid the dark places: he walks through them."
+                }
+              },
+              "passages": ["PSA.23.1-PSA.23.6"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "No alrededor, sino a través",
+                  "body": "Este poema no promete una vida sin valles oscuros. Habla de atravesarlos, y de no hacerlo a solas. Fíjate en un detalle: justo al llegar a la parte más oscura, el autor deja de hablar acerca de Dios y empieza a hablarle directamente. El duelo no se salta; se camina. Tal vez no sabes qué piensas de Dios, y está bien. Aun así, vale la pena preguntarte: ¿cómo sería atravesar este valle sabiendo que alguien camina a tu lado?"
+                },
+                "en": {
+                  "title": "Not around it, but through it",
+                  "body": "This poem doesn't promise a life without dark valleys. It talks about walking through them, and not doing it alone. Notice one detail: right when he reaches the darkest part, the author stops talking about God and starts talking to him directly. You can't skip grief; you walk through it. Maybe you're not sure what you think about God, and that's okay. Still, it's worth asking yourself: what would it be like to walk through this valley knowing someone is walking beside you?"
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "choice",
+              "content": {
+                "es": {
+                  "question": "¿Cómo describirías el lugar donde estás hoy en tu duelo?",
+                  "options": [
+                    "En shock; todavía no termino de creerlo",
+                    "Con mucha tristeza, casi todo el tiempo",
+                    "Con enojo o con culpa",
+                    "Con días buenos y días muy difíciles",
+                    "No sé cómo describirlo"
+                  ]
+                },
+                "en": {
+                  "question": "How would you describe where you are in your grief today?",
+                  "options": [
+                    "In shock; I still can't quite believe it",
+                    "Very sad, almost all the time",
+                    "Angry or guilty",
+                    "Some good days and some very hard ones",
+                    "I don't know how to describe it"
+                  ]
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Jesús llega a un pueblo justo cuando sale un cortejo fúnebre. La madre es viuda y acaba de perder a su único hijo. Observa a quién mira Jesús primero."
+                },
+                "en": {
+                  "intro": "Jesus arrives at a town just as a funeral procession is coming out. The mother is a widow who has just lost her only son. Notice who Jesus looks at first."
+                }
+              },
+              "passages": ["LUK.7.11-LUK.7.13"]
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "El primer texto promete compañía en medio de las aguas y del fuego, no lejos de ellos; en el segundo, Jesús dice algo inesperado sobre las personas que están de luto. ¿Qué clase de consuelo te haría falta hoy?"
+                },
+                "en": {
+                  "question": "The first text promises company in the middle of the waters and the fire, not far from them; in the second, Jesus says something unexpected about people who are in mourning. What kind of comfort do you need today?"
+                }
+              },
+              "passages": ["ISA.43.2-ISA.43.2", "MAT.5.4-MAT.5.4"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "¿En qué momentos del día se siente más pesado el duelo? ¿Quién o qué te ha acompañado en esos momentos, aunque sea un poco?"
+                },
+                "en": {
+                  "prompt": "At what times of day does grief feel heaviest? Who or what has kept you company in those moments, even a little?"
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Elige el momento más difícil de tu día y planea algo pequeño para no pasarlo a solas: una llamada, una caminata con alguien, un mensaje. Cuida también tu cuerpo: come algo nutritivo y acuéstate a una hora razonable. El duelo cansa más de lo que parece."
+                },
+                "en": {
+                  "text": "Pick the hardest moment of your day and plan something small so you don't face it alone: a phone call, a walk with someone, a message. Take care of your body too: eat something nourishing and go to bed at a reasonable hour. Grief is more exhausting than it looks."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "memory",
+              "content": {
+                "es": {
+                  "intro": "Un verso breve sobre el cuidado de Dios hacia las personas que sufren. Practícalo hasta poder decirlo sin mirar."
+                },
+                "en": {
+                  "intro": "A short verse about God's care for people who are hurting. Practice it until you can say it without looking."
+                }
+              },
+              "passages": ["PSA.147.3-PSA.147.3"]
+            }
+          ]
+        },
+        {
+          "title": {
+            "es": "Recordar y dar pequeños pasos",
+            "en": "Remembering and Taking Small Steps"
+          },
+          "minutes": 11,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "Llega su cumpleaños, el aniversario o la primera Navidad sin esa persona, y el dolor vuelve con fuerza. Quizá todavía no te atreves a guardar su ropa, o te da miedo que, si sigues adelante, empieces a olvidar. Recordar duele, pero también puede sanar."
+                },
+                "en": {
+                  "text": "Their birthday comes around, or the anniversary, or the first Christmas without them, and the pain comes back hard. Maybe you still can't bring yourself to put their clothes away, or you're afraid that if you move forward, you'll start to forget. Remembering hurts, but it can also heal."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "David acaba de recibir la noticia de que su gran amigo Jonatán y el rey Saúl murieron en una batalla. Observa lo que hacen él y sus hombres."
+                },
+                "en": {
+                  "intro": "David has just heard that his close friend Jonathan and King Saul have been killed in battle. Notice what he and his men do."
+                }
+              },
+              "passages": ["2SA.1.11-2SA.1.12"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "El duelo necesita gestos",
+                  "body": "En la Biblia, el duelo casi nunca se vive solo por dentro: la gente rasga su ropa, ayuna, canta lamentos, se reúne. Esos gestos le dan forma a lo que no cabe en palabras. Hoy también los necesitamos: una vela, una visita al lugar donde descansa, una comida con su receta favorita, un álbum de fotos. Recordar no te impide seguir adelante; es parte del camino. Y cuidar lo básico también cuenta: dormir, comer, moverte un poco y aceptar ayuda."
+                },
+                "en": {
+                  "title": "Grief needs gestures",
+                  "body": "In the Bible, grief is almost never lived only on the inside: people tear their clothes, fast, sing laments, gather together. Those gestures give shape to what words can't hold. We still need them today: a candle, a visit to the place where they're buried, a meal made from their favorite recipe, a photo album. Remembering doesn't keep you from moving forward; it's part of the road. And taking care of the basics counts too: sleeping, eating, moving a little and accepting help."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "reveal",
+              "content": {
+                "es": {
+                  "question": "¿Seguir adelante significa olvidar a quien perdiste?",
+                  "answer": "No. Muchas personas temen que, si vuelven a reír o a hacer planes, están traicionando a quien murió. Pero el amor no se borra porque el dolor cambie de forma. Con el tiempo, la mayoría aprende a llevar a su ser querido de otra manera: en sus historias, en sus valores, en lo que les enseñó. Seguir adelante no es dejar atrás a esa persona; es llevarla contigo."
+                },
+                "en": {
+                  "question": "Does moving forward mean forgetting the person you lost?",
+                  "answer": "No. Many people are afraid that if they laugh again or make plans, they're betraying the one who died. But love isn't erased just because the pain changes shape. Over time, most people learn to carry their loved one in a different way: in their stories, in their values, in what that person taught them. Moving forward isn't leaving them behind. It's taking them with you."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Tabita era conocida en su pueblo por ayudar a los necesitados. Cuando muere, mira lo que hacen las mujeres que la querían."
+                },
+                "en": {
+                  "intro": "Tabitha was known in her town for helping people in need. When she dies, watch what the women who loved her do."
+                }
+              },
+              "passages": ["ACT.9.36-ACT.9.39"]
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "Abraham llora a Sara y luego se ocupa de darle sepultura; José de Arimatea y Nicodemo cuidan con esmero el cuerpo de Jesús. En ambos casos el amor se expresa en cosas concretas. ¿Qué gesto te ayudaría a ti a honrar lo que perdiste?"
+                },
+                "en": {
+                  "question": "Abraham weeps for Sarah and then takes care of her burial; Joseph of Arimathea and Nicodemus carefully tend to Jesus' body. In both cases, love shows up in concrete actions. What gesture would help you honor what you've lost?"
+                }
+              },
+              "passages": ["GEN.23.1-GEN.23.4", "JHN.19.38-JHN.19.40"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "Escribe una historia sobre la persona que perdiste: algo que te hacía reír, una costumbre suya, algo que te enseñó. Si tu pérdida es otra, escribe qué quieres recordar de ella."
+                },
+                "en": {
+                  "prompt": "Write a story about the person you lost: something that made you laugh, a habit of theirs, something they taught you. If your loss is a different kind, write what you want to remember about it."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Elige una cosa para hoy: escríbele una carta a esa persona con lo que no alcanzaste a decirle; cuéntale a alguien una historia sobre ella; o marca en tu calendario las fechas difíciles y piensa con quién pasarlas. Si alguien te ofrece ayuda, acepta algo concreto: una comida, un trámite, compañía."
+                },
+                "en": {
+                  "text": "Pick one thing for today: write that person a letter with what you didn't get to say; tell someone a story about them; or mark the hard dates on your calendar and think about who you'd like to spend them with. If someone offers help, accept something specific: a meal, an errand, company."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "memory",
+              "content": {
+                "es": {
+                  "intro": "Una frase antigua para las semanas en que todo parece tambalearse. Practícala hasta poder decirla sin mirar."
+                },
+                "en": {
+                  "intro": "An ancient line for the weeks when everything seems to be shaking. Practice it until you can say it without looking."
+                }
+              },
+              "passages": ["PSA.46.1-PSA.46.1"]
+            }
+          ]
+        },
+        {
+          "title": { "es": "Una esperanza que no te apura", "en": "A Hope That Doesn't Rush You" },
+          "minutes": 11,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "Tal vez te preguntas si algún día dejará de doler tanto. O te preguntas qué pasa después de la muerte, y si de verdad hay algo más. Son preguntas que la humanidad se ha hecho siempre. Hoy no te daremos una respuesta rápida, sino una invitación a mirarlas de frente."
+                },
+                "en": {
+                  "text": "Maybe you wonder whether it will ever stop hurting this much. Or you wonder what happens after death, and whether there really is something more. These are questions people have always asked. Today we won't give you a quick answer, just an invitation to look at them honestly."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Volvemos a la historia de Lázaro. Esta vez es su hermana Marta quien sale al encuentro de Jesús, con reclamos y con preguntas. Escucha lo que él le responde."
+                },
+                "en": {
+                  "intro": "We're back in the story of Lazarus. This time it's his sister Martha who goes out to meet Jesus, with complaints and questions. Listen to how he answers her."
+                }
+              },
+              "passages": ["JHN.11.20-JHN.11.27"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "Una esperanza que no niega el dolor",
+                  "body": "Jesús no le pide a Marta que deje de estar triste ni le dice que todo pasa por algo. Le habla de sí mismo y le hace una pregunta directa. Esa es la esperanza central de la fe cristiana: que la muerte no tiene la última palabra, porque Jesús mismo la venció. Tal vez eso te parece difícil de creer, y está bien. No tienes que decidirlo hoy. Pero vale la pena preguntarte qué cambiaría en tu duelo si fuera verdad."
+                },
+                "en": {
+                  "title": "A hope that doesn't deny the pain",
+                  "body": "Jesus doesn't ask Martha to stop being sad, and he doesn't tell her everything happens for a reason. He talks to her about himself and asks her a direct question. That's the central hope of the Christian faith: that death doesn't get the last word, because Jesus himself defeated it. Maybe that's hard for you to believe, and that's okay. You don't have to decide today. But it's worth asking what would change in your grief if it were true."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "choice",
+              "content": {
+                "es": {
+                  "question": "Cuando piensas en lo que hay después de la muerte, ¿qué sientes?",
+                  "options": [
+                    "Esperanza, aunque con dudas",
+                    "Miedo o inquietud",
+                    "Nada; creo que todo termina ahí",
+                    "Muchas preguntas sin respuesta",
+                    "Prefiero no pensarlo por ahora"
+                  ]
+                },
+                "en": {
+                  "question": "When you think about what comes after death, what do you feel?",
+                  "options": [
+                    "Hope, though with some doubts",
+                    "Fear or unease",
+                    "Nothing; I think it all ends there",
+                    "Lots of unanswered questions",
+                    "I'd rather not think about it right now"
+                  ]
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "¿Recuerdas a Noemí, que volvió a su pueblo llena de amargura? Antes de llegar, en el camino, su nuera Rut tomó una decisión. Observa lo que le promete."
+                },
+                "en": {
+                  "intro": "Remember Naomi, who came home full of bitterness? Before they arrived, on the road, her daughter-in-law Ruth made a decision. Notice what she promises her."
+                }
+              },
+              "passages": ["RUT.1.14-RUT.1.18"]
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "Un profeta antiguo y el último libro de la Biblia describen el mismo futuro: un día en que ya no habrá muerte ni lágrimas. ¿Qué sientes al imaginar ese día? ¿Qué preguntas te despierta?"
+                },
+                "en": {
+                  "question": "An ancient prophet and the last book of the Bible describe the same future: a day when there will be no more death and no more tears. What do you feel when you imagine that day? What questions does it raise for you?"
+                }
+              },
+              "passages": ["ISA.25.8-ISA.25.8", "REV.21.3-REV.21.4"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "Rut no le quitó el dolor a Noemí, pero no la dejó a solas. ¿Quién ha sido una «Rut» para ti en este tiempo? ¿A quién te gustaría pedirle que te acompañe?"
+                },
+                "en": {
+                  "prompt": "Ruth didn't take Naomi's pain away, but she didn't leave her alone. Who has been a “Ruth” for you during this time? Who would you like to ask to walk with you?"
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Hoy, dile a una persona de confianza cómo estás de verdad, y si se acerca una fecha difícil, pídele que te acompañe. Si el dolor no cede con el tiempo, te impide funcionar en tu día a día o tienes pensamientos de hacerte daño, busca ayuda profesional hoy mismo. Pedir ayuda también es valentía."
+                },
+                "en": {
+                  "text": "Today, tell someone you trust how you're really doing, and if a hard date is coming up, ask them to be with you. If the pain isn't easing over time, keeps you from functioning day to day, or you're having thoughts of hurting yourself, get professional help today. Asking for help takes courage too."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "connect",
+              "content": {
+                "es": {
+                  "text": "Llegaste al final de esta serie. Si te gustaría conversar con alguien sobre tu pérdida o sobre las preguntas que surgieron estos días, podemos ponerte en contacto con una persona de una iglesia cercana que sepa escuchar. Sin compromiso y a tu ritmo."
+                },
+                "en": {
+                  "text": "You've reached the end of this series. If you'd like to talk with someone about your loss or about the questions that came up these past few days, we can connect you with someone from a church near you who knows how to listen. No pressure, at your own pace."
+                }
+              },
+              "passages": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "track": "growing",
+      "title": {
+        "es": "Duelo: llorar con esperanza",
+        "en": "Grief: Mourning With Hope"
+      },
+      "summary": {
+        "es": "Una serie de cinco días para creyentes que atraviesan una pérdida. Veremos que Jesús lloró ante la muerte, que el lamento es una forma de fe, que Dios está presente en el valle, cómo honrar la memoria y recibir la ayuda de la iglesia, y por qué los cristianos lloramos con la esperanza puesta en la resurrección. Cada día termina con una oración sugerida.",
+        "en": "A five-day series for believers walking through loss. We'll see that Jesus wept in the face of death, that lament is a form of faith, that God is present in the valley, how to honor memories and receive help from the church, and why Christians grieve with their hope set on the resurrection. Each day ends with a suggested prayer."
+      },
+      "days": [
+        {
+          "title": {
+            "es": "Un Salvador que llora con nosotros",
+            "en": "A Savior Who Weeps With Us"
+          },
+          "minutes": 10,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "En el funeral, alguien te abrazó y te dijo: «No llores, ya está con el Señor». Tal vez es cierto, y aun así te duele en el alma. Muchos creyentes sienten que deben mostrarse fuertes para demostrar su fe, y terminan escondiendo su tristeza incluso delante de Dios."
+                },
+                "en": {
+                  "text": "At the funeral, someone hugged you and said, “Don't cry, they're with the Lord now.” Maybe that's true, and it still hurts deep in your soul. Many believers feel they have to look strong to prove their faith, and they end up hiding their sadness even from God."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Jesús sabe lo que está a punto de hacer por Lázaro. Aun así, observa cómo responde al dolor de María."
+                },
+                "en": {
+                  "intro": "Jesus knows what he's about to do for Lazarus. Even so, notice how he responds to Mary's grief."
+                }
+              },
+              "passages": ["JHN.11.32-JHN.11.36"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "Sus lágrimas validan las nuestras",
+                  "body": "Jesús sabía que en pocos minutos iba a llamar a Lázaro fuera de la tumba, y aun así lloró. Se conmovió profundamente ante la muerte, porque la muerte es un enemigo, no parte del diseño original de Dios. Si el Hijo de Dios lloró frente a una tumba, tus lágrimas no son falta de fe. El duelo y la fe pueden convivir en el mismo corazón. Aun así, toma en serio lo que vives: si la tristeza te paraliza por mucho tiempo o tienes pensamientos de hacerte daño, busca ayuda profesional y habla con tu pastor o con alguien de confianza."
+                },
+                "en": {
+                  "title": "His tears validate ours",
+                  "body": "Jesus knew that within minutes he would call Lazarus out of the tomb, and he wept anyway. He was deeply moved in the face of death, because death is an enemy, not part of God's original design. If the Son of God wept at a grave, your tears aren't a lack of faith. Grief and faith can live in the same heart. Even so, take what you're going through seriously: if sadness paralyzes you for a long time or you're having thoughts of harming yourself, seek professional help and talk to your pastor or someone you trust."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "reveal",
+              "content": {
+                "es": {
+                  "question": "Si Jesús iba a resucitar a Lázaro, ¿por qué lloró?",
+                  "answer": "Porque su amor era real, y su compasión también. Jesús no miró el dolor de María desde arriba, como quien ya conoce el final y no tiene por qué conmoverse. Entró en él. Además, su reacción muestra que la muerte no es algo natural ni bueno a los ojos de Dios: es una ruptura que él vino a vencer. Saber cómo termina la historia no le quitó a Jesús el derecho de llorar, y tampoco te lo quita a ti."
+                },
+                "en": {
+                  "question": "If Jesus was about to raise Lazarus, why did he weep?",
+                  "answer": "Because his love was real, and so was his compassion. Jesus didn't look down on Mary's grief like someone who already knows the ending and has no reason to be moved. He stepped into it. His reaction also shows that death isn't natural or good in God's eyes: it's a rupture he came to defeat. Knowing how the story ends didn't take away Jesus' right to weep, and it doesn't take away yours."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Siglos antes de Jesús, Isaías describió a un siervo marcado por el sufrimiento. Los cristianos vemos en él un retrato de Cristo."
+                },
+                "en": {
+                  "intro": "Centuries before Jesus, Isaiah described a servant marked by suffering. Christians see in him a portrait of Christ."
+                }
+              },
+              "passages": ["ISA.53.3-ISA.53.4"]
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "Jacob, convencido de que su hijo murió, vive un duelo tan hondo que ni toda su familia logra aliviarlo; Pablo enseña a la iglesia a compartir la tristeza de los demás. ¿Qué clase de compañía necesitas hoy: personas que te expliquen o personas que se sienten a tu lado?"
+                },
+                "en": {
+                  "question": "Jacob, convinced his son is dead, grieves so deeply that his whole family can't ease it; Paul teaches the church to share in one another's sorrow. What kind of company do you need today: people who explain, or people who sit beside you?"
+                }
+              },
+              "passages": ["GEN.37.34-GEN.37.35", "ROM.12.15-ROM.12.15"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "Escríbele a Jesús sobre tu pérdida. Cuéntale a quién o qué perdiste, qué extrañas y qué es lo que más te duele. Él conoce las lágrimas desde adentro."
+                },
+                "en": {
+                  "prompt": "Write to Jesus about your loss. Tell him who or what you lost, what you miss and what hurts most. He knows tears from the inside."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Hoy, permítete llorar delante de Dios sin pedir perdón por hacerlo. Si alguien te pregunta cómo estás, responde con honestidad en lugar de decir «bien, gracias». Tu fe no depende de que parezcas fuerte."
+                },
+                "en": {
+                  "text": "Today, let yourself cry in front of God without apologizing for it. If someone asks how you're doing, answer honestly instead of saying “fine, thanks.” Your faith doesn't depend on looking strong."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "prayer",
+              "content": {
+                "es": {
+                  "text": "Señor Jesús, gracias porque lloraste frente a la tumba de tu amigo. Gracias porque no miras mi dolor desde lejos. Hoy te traigo mi tristeza por [nombra a la persona o lo que perdiste]. No quiero esconderla ni fingir que estoy bien. Acompáñame en las horas más pesadas, dame descanso cuando no pueda dormir y pon a mi lado personas que sepan escuchar. Sostén mi fe aun cuando no tenga palabras. Amén."
+                },
+                "en": {
+                  "text": "Lord Jesus, thank you that you wept at your friend's tomb. Thank you that you don't look at my pain from far away. Today I bring you my sorrow over [name the person or what you lost]. I don't want to hide it or pretend I'm okay. Stay with me in the heaviest hours, give me rest when I can't sleep, and put people beside me who know how to listen. Hold on to my faith even when I have no words. Amen."
+                }
+              },
+              "passages": []
+            }
+          ]
+        },
+        {
+          "title": { "es": "El lamento también es fe", "en": "Lament Is Also Faith" },
+          "minutes": 10,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "Llevas semanas orando, pero tus oraciones se sienten huecas. A veces sientes enojo contra Dios y te da miedo admitirlo; otras veces solo te sale silencio. Quizá nadie te ha dicho que la Biblia tiene un lenguaje entero para esos momentos: el lamento."
+                },
+                "en": {
+                  "text": "You've been praying for weeks, but your prayers feel hollow. Sometimes you feel angry at God and you're afraid to admit it; other times all that comes out is silence. Maybe no one has told you that the Bible has a whole language for moments like these: lament."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "El autor de Lamentaciones escribe entre las ruinas de Jerusalén, después de ver morir a su pueblo. Fíjate en el giro que da en medio de su dolor."
+                },
+                "en": {
+                  "intro": "The author of Lamentations writes among the ruins of Jerusalem, after watching his people die. Notice the turn he takes in the middle of his pain."
+                }
+              },
+              "passages": ["LAM.3.19-LAM.3.26"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "Lamentar es una forma de confiar",
+                  "body": "Lamentaciones es un libro entero de duelo, y Dios quiso que estuviera en la Biblia. Su autor no esconde su amargura; la describe con detalle. Pero en medio de la ruina se detiene a recordar quién es Dios, y eso le permite esperar. El lamento no es lo contrario de la fe: es fe que se niega a soltar a Dios aun cuando no entiende. Quien lamenta sigue hablándole a Dios, y eso ya es un acto de confianza."
+                },
+                "en": {
+                  "title": "Lament is a way of trusting",
+                  "body": "Lamentations is an entire book of grief, and God saw fit to put it in the Bible. Its author doesn't hide his bitterness; he describes it in detail. But in the middle of the ruins he stops to remember who God is, and that lets him wait with hope. Lament isn't the opposite of faith. It's faith that refuses to let go of God even when it doesn't understand. Whoever laments is still talking to God, and that is already an act of trust."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "choice",
+              "content": {
+                "es": {
+                  "question": "¿Qué emoción domina hoy tu duelo?",
+                  "options": [
+                    "Una tristeza profunda",
+                    "Enojo, incluso con Dios",
+                    "Culpa por lo que hice o no hice",
+                    "Cansancio y vacío",
+                    "Una mezcla que cambia cada día"
+                  ]
+                },
+                "en": {
+                  "question": "What emotion is strongest in your grief today?",
+                  "options": [
+                    "Deep sadness",
+                    "Anger, even at God",
+                    "Guilt over what I did or didn't do",
+                    "Exhaustion and emptiness",
+                    "A mix that changes every day"
+                  ]
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "Job, al recibir la noticia de la muerte de sus hijos, rasga su ropa y se postra para adorar; Hebreos recuerda que Jesús oró en medio de lágrimas. En ambos, el dolor y la adoración caben en el mismo momento. ¿Qué te impide llevarle a Dios tu dolor sin filtros?"
+                },
+                "en": {
+                  "question": "When Job hears that his children have died, he tears his robe and bows down to worship; Hebrews reminds us that Jesus prayed through tears. In both, pain and worship fit in the same moment. What keeps you from bringing your pain to God unfiltered?"
+                }
+              },
+              "passages": ["JOB.1.20-JOB.1.22", "HEB.5.7-HEB.5.7"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "Escribe tu propio lamento en cuatro partes: dile a Dios qué perdiste, cómo te sientes, qué le pides y qué sabes de Él que todavía puedes afirmar."
+                },
+                "en": {
+                  "prompt": "Write your own lament in four parts: tell God what you lost, how you feel, what you're asking of him, and what you know about him that you can still affirm."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Lee en voz alta el pasaje de Lamentaciones y luego ora con tus propias palabras siguiendo el mismo camino: primero el dolor sin adornos, después un recuerdo concreto de la fidelidad de Dios en tu vida. Si hoy solo alcanzas la primera parte, también está bien."
+                },
+                "en": {
+                  "text": "Read the passage from Lamentations out loud, then pray in your own words along the same path: first your pain, unvarnished, then one specific memory of God's faithfulness in your life. If today you only get through the first part, that's okay too."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "memory",
+              "content": {
+                "es": {
+                  "intro": "Un versículo breve para los días en que no sabes cómo orar. Memorízalo y repítelo cuando te falten las palabras."
+                },
+                "en": {
+                  "intro": "A short verse for the days when you don't know how to pray. Memorize it and repeat it when words fail you."
+                }
+              },
+              "passages": ["PSA.62.8-PSA.62.8"]
+            },
+            {
+              "type": "prayer",
+              "content": {
+                "es": {
+                  "text": "Dios fiel, hoy no tengo palabras bonitas. Me duele la pérdida de [nombre], y hay preguntas que no sé cómo hacerte. Gracias porque me permites traerte mi tristeza, mi enojo y mi silencio. Gracias porque Jesús también oró con lágrimas. Cuando no pueda ver tu bondad, ayúdame a recordarla. Enséñame a esperar en ti sin fingir que no duele. Sostenme un día a la vez. En el nombre de Jesús, amén."
+                },
+                "en": {
+                  "text": "Faithful God, today I don't have pretty words. The loss of [name] hurts, and there are questions I don't know how to ask you. Thank you that you let me bring you my sadness, my anger and my silence. Thank you that Jesus prayed with tears too. When I can't see your goodness, help me remember it. Teach me to wait for you without pretending it doesn't hurt. Hold me up one day at a time. In Jesus' name, amen."
+                }
+              },
+              "passages": []
+            }
+          ]
+        },
+        {
+          "title": { "es": "Dios en medio del valle", "en": "God in the Middle of the Valley" },
+          "minutes": 11,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "Después del funeral, la vida de los demás siguió, pero la tuya se quedó detenida. Hay noches en que la casa se siente demasiado grande y oras sin sentir nada. Te preguntas dónde está Dios en este valle."
+                },
+                "en": {
+                  "text": "After the funeral, everyone else's life went on, but yours stood still. Some nights the house feels too big and you pray without feeling anything. You wonder where God is in this valley."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Lo has escuchado muchas veces, quizá en un funeral. Léelo hoy despacio y presta atención al momento en que David cambia su manera de dirigirse a Dios."
+                },
+                "en": {
+                  "intro": "You've heard it many times, maybe at a funeral. Read it slowly today and pay attention to the moment David changes the way he speaks to God."
+                }
+              },
+              "passages": ["PSA.23.1-PSA.23.6"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "Dios no te espera al otro lado del valle",
+                  "body": "Al principio del salmo, David habla de Dios en tercera persona. Pero cuando entra en el valle más oscuro, empieza a hablarle directamente, cara a cara. La presencia de Dios no siempre se siente con intensidad, pero no depende de lo que sentimos. El Buen Pastor no lleva a sus ovejas alrededor de los valles, sino a través de ellos, y camina dentro con ellas. Tu duelo no es señal de que Dios se alejó; es precisamente un lugar donde ha prometido estar."
+                },
+                "en": {
+                  "title": "God doesn't wait for you on the other side",
+                  "body": "At the start of the psalm, David talks about God in the third person. But when he enters the darkest valley, he starts speaking to him directly, face to face. God's presence isn't always felt strongly, but it doesn't depend on what we feel. The Good Shepherd doesn't lead his sheep around the valleys but through them, and he walks inside them with his flock. Your grief isn't a sign that God has stepped away; it's exactly the kind of place where he has promised to be."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "reveal",
+              "content": {
+                "es": {
+                  "question": "Si Dios es bueno, ¿por qué no nos evita el valle?",
+                  "answer": "La Biblia no da una respuesta completa a esa pregunta, y es honesto reconocerlo. Lo que sí muestra es que Dios no se queda lejos del sufrimiento: en Jesús entró en él, hasta la muerte. Las respuestas fáciles suelen lastimar más de lo que ayudan. Muchas veces el consuelo no llega como una explicación, sino como una presencia que se queda contigo mientras la pregunta sigue abierta."
+                },
+                "en": {
+                  "question": "If God is good, why doesn't he spare us the valley?",
+                  "answer": "The Bible doesn't give a complete answer to that question, and it's honest to admit it. What it does show is that God doesn't stay far from suffering: in Jesus he entered into it, all the way to death. Easy answers usually hurt more than they help. Comfort often comes not as an explanation but as a presence that stays with you while the question remains open."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Pablo hace una lista de todo lo que podría parecer capaz de apartarnos del amor de Cristo. Fíjate en qué aparece primero en su última lista."
+                },
+                "en": {
+                  "intro": "Paul lists everything that might seem able to pull us away from the love of Christ. Notice what comes first in his final list."
+                }
+              },
+              "passages": ["ROM.8.35-ROM.8.39"]
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "Isaías promete la compañía de Dios en medio de las aguas y el fuego; Jesús pronuncia una bendición inesperada sobre quienes están de luto. ¿Cómo puede el duelo ser, al mismo tiempo, un lugar de dolor y un lugar donde Dios consuela?"
+                },
+                "en": {
+                  "question": "Isaiah promises God's company in the middle of the waters and the fire; Jesus speaks an unexpected blessing over those who are in mourning. How can grief be, at the same time, a place of pain and a place where God comforts?"
+                }
+              },
+              "passages": ["ISA.43.2-ISA.43.2", "MAT.5.4-MAT.5.4"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "Recuerda un momento de este duelo en el que, aunque fuera por un instante, sentiste que no estabas a solas. ¿Qué pasó? ¿Cómo pudo estar Dios en ese momento?"
+                },
+                "en": {
+                  "prompt": "Think of a moment in this season of grief when, even for an instant, you felt you weren't alone. What happened? How might God have been in that moment?"
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Esta noche, lee el Salmo 23 en voz alta antes de dormir, despacio, con una pausa después de cada frase. Si no puedes orar con tus palabras, deja que el salmo ore por ti. Y si te cuesta dormir o comer, cuida esas dos cosas como un acto de fe: tu cuerpo también está de duelo."
+                },
+                "en": {
+                  "text": "Tonight, read Psalm 23 out loud before bed, slowly, pausing after each line. If you can't pray in your own words, let the psalm pray for you. And if you're struggling to sleep or eat, take care of both as an act of faith: your body is grieving too."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "memory",
+              "content": {
+                "es": {
+                  "intro": "Una promesa breve para los días en que la cercanía de Dios no se siente, pero sigue siendo real."
+                },
+                "en": {
+                  "intro": "A short promise for the days when God's nearness can't be felt but is still real."
+                }
+              },
+              "passages": ["PSA.34.18-PSA.34.18"]
+            },
+            {
+              "type": "prayer",
+              "content": {
+                "es": {
+                  "text": "Buen Pastor, estoy caminando por un valle que no elegí. Hay días en que no te siento, pero hoy decido creer que estás aquí. Gracias porque tu amor en Cristo es más fuerte que mi dolor y más fuerte que la muerte. Consuela también a mi familia y a quienes lloran conmigo. Dame fuerza para el día de hoy, solo para hoy. Y cuando ya no pueda caminar, cárgame tú. En el nombre de Jesús, amén."
+                },
+                "en": {
+                  "text": "Good Shepherd, I'm walking through a valley I didn't choose. Some days I can't feel you, but today I choose to believe you're here. Thank you that your love in Christ is stronger than my pain and stronger than death. Comfort my family too, and everyone who is grieving with me. Give me strength for today, just for today. And when I can't walk any farther, carry me. In Jesus' name, amen."
+                }
+              },
+              "passages": []
+            }
+          ]
+        },
+        {
+          "title": {
+            "es": "Honrar la memoria, recibir ayuda",
+            "en": "Honoring Memories, Receiving Help"
+          },
+          "minutes": 10,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "Su cumpleaños se acerca. Todavía no has tocado su cuarto y no sabes qué hacer con sus cosas. En la iglesia te dijeron «avísame si necesitas algo», pero no sabes qué pedir ni te atreves a hacerlo."
+                },
+                "en": {
+                  "text": "Their birthday is coming up. You still haven't touched their room, and you don't know what to do with their things. People at church told you, “Let me know if you need anything,” but you don't know what to ask for, and you don't dare to."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Tabita era una discípula conocida por su bondad. Cuando muere, la comunidad no se queda callada: observa cómo la recuerdan."
+                },
+                "en": {
+                  "intro": "Tabitha was a disciple known for her kindness. When she dies, the community doesn't stay silent: notice how they remember her."
+                }
+              },
+              "passages": ["ACT.9.36-ACT.9.39"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "Recordar también es gratitud",
+                  "body": "Las viudas de Jope no ocultaron su tristeza: lloraron y mostraron la ropa que Tabita les había hecho. Recordar a alguien, contar sus historias y honrar lo que hizo no es falta de fe; es reconocer los regalos que Dios nos dio a través de esa persona. La Biblia está llena de memoriales: piedras, fiestas, cantos. Hoy también necesitamos maneras concretas de recordar, sobre todo en aniversarios y cumpleaños. Y necesitamos dejar que el cuerpo de Cristo nos sirva."
+                },
+                "en": {
+                  "title": "Remembering is also gratitude",
+                  "body": "The widows of Joppa didn't hide their sadness: they wept and showed the clothes Tabitha had made for them. Remembering someone, telling their stories and honoring what they did isn't a lack of faith; it's recognizing the gifts God gave us through that person. The Bible is full of memorials: stones, feasts, songs. We still need concrete ways to remember, especially on anniversaries and birthdays. And we need to let the body of Christ serve us."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "choice",
+              "content": {
+                "es": {
+                  "question": "¿Qué te está resultando más difícil en esta etapa del duelo?",
+                  "options": [
+                    "Las fechas especiales y los aniversarios",
+                    "Decidir qué hacer con sus cosas",
+                    "Los trámites y los asuntos prácticos",
+                    "Pedir o aceptar ayuda",
+                    "Dormir, comer y cuidar de mí"
+                  ]
+                },
+                "en": {
+                  "question": "What's been hardest for you in this stage of grief?",
+                  "options": [
+                    "Special dates and anniversaries",
+                    "Deciding what to do with their things",
+                    "Paperwork and practical matters",
+                    "Asking for or accepting help",
+                    "Sleeping, eating and taking care of myself"
+                  ]
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "José llora a su padre y todo Egipto guarda un largo luto; la iglesia de Jerusalén sepulta a Esteban y lo llora abiertamente. Ni la fe de José ni la de la iglesia les impidió llorar en comunidad. ¿Cómo podrías vivir tu duelo en compañía de otros?"
+                },
+                "en": {
+                  "question": "Joseph weeps for his father and all of Egypt observes a long period of mourning; the church in Jerusalem buries Stephen and mourns him openly. Neither Joseph's faith nor the church's kept them from grieving together. How could you walk through your grief in the company of others?"
+                }
+              },
+              "passages": ["GEN.50.1-GEN.50.3", "ACT.8.2-ACT.8.2"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "Escribe un recuerdo de la persona que perdiste por el que puedas darle gracias a Dios. ¿Qué de ella quieres llevar contigo en tu manera de vivir?"
+                },
+                "en": {
+                  "prompt": "Write down a memory of the person you lost that you can thank God for. What about them do you want to carry with you in the way you live?"
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Elige un paso concreto esta semana: escribe una carta a esa persona; marca en tu calendario las fechas difíciles y planea con quién pasarlas; o responde a una oferta de ayuda con algo específico, como «¿podrías traernos una comida el jueves?». Recibir ayuda también es dejar que la iglesia sea la iglesia."
+                },
+                "en": {
+                  "text": "Choose one concrete step this week: write a letter to that person; mark the hard dates on your calendar and plan who to spend them with; or answer an offer of help with something specific, like “Could you bring us a meal on Thursday?” Receiving help is also letting the church be the church."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "memory",
+              "content": {
+                "es": {
+                  "intro": "Moisés escribió este salmo sobre la brevedad de la vida. Este versículo convierte esa realidad en una oración."
+                },
+                "en": {
+                  "intro": "Moses wrote this psalm about how short life is. This verse turns that reality into a prayer."
+                }
+              },
+              "passages": ["PSA.90.12-PSA.90.12"]
+            },
+            {
+              "type": "prayer",
+              "content": {
+                "es": {
+                  "text": "Padre, gracias por la vida de [nombre] y por todo lo que me diste a través de esa persona: sus risas, sus enseñanzas, su amor. Ayúdame a recordar sin que el recuerdo me hunda, y a honrar su memoria con mi manera de vivir. Prepárame para las fechas difíciles que se acercan. Quita el orgullo que me impide pedir ayuda y dame gratitud para recibirla. Ayúdame a vivir con la mirada puesta en lo que de verdad importa. En el nombre de Jesús, amén."
+                },
+                "en": {
+                  "text": "Father, thank you for the life of [name] and for everything you gave me through them: their laughter, their lessons, their love. Help me remember without being pulled under by the memories, and honor them by the way I live. Prepare me for the hard dates that are coming. Take away the pride that keeps me from asking for help, and give me gratitude to receive it. Help me live with my eyes on what truly matters. In Jesus' name, amen."
+                }
+              },
+              "passages": []
+            }
+          ]
+        },
+        {
+          "title": { "es": "Llorar con esperanza", "en": "Grieving With Hope" },
+          "minutes": 11,
+          "blocks": [
+            {
+              "type": "hook",
+              "content": {
+                "es": {
+                  "text": "Quizás has cantado sobre el cielo toda tu vida, pero ahora que alguien que amas ya no está, la esperanza se siente lejana o abstracta. O tal vez te sientes culpable porque, aun creyendo en la resurrección, sigues llorando. La fe cristiana no te pide elegir entre las dos cosas."
+                },
+                "en": {
+                  "text": "Maybe you've sung about heaven your whole life, but now that someone you love is gone, hope feels distant or abstract. Or maybe you feel guilty because, even though you believe in the resurrection, you keep crying. The Christian faith doesn't ask you to choose between the two."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Los creyentes de Tesalónica estaban preocupados por sus hermanos que habían muerto. Fíjate en que Pablo no les prohíbe la tristeza: le da otra forma."
+                },
+                "en": {
+                  "intro": "The believers in Thessalonica were troubled about their brothers and sisters who had died. Notice that Paul doesn't forbid their sorrow: he gives it a different shape."
+                }
+              },
+              "passages": ["1TH.4.13-1TH.4.14"]
+            },
+            {
+              "type": "insight",
+              "content": {
+                "es": {
+                  "title": "La esperanza tiene un fundamento",
+                  "body": "Pablo no dice que los cristianos no deben estar tristes, sino que nuestra tristeza es distinta: está sostenida por una esperanza. Y esa esperanza no es un deseo vago ni una frase de consuelo, sino un hecho: Jesús murió y resucitó. Porque él vive, la muerte no tiene la última palabra. Llorar y esperar no se contradicen: lloramos porque amamos, y esperamos porque Cristo venció. Y si no sabes qué creía la persona que perdiste, puedes dejar esa pregunta en las manos de un Dios justo y lleno de misericordia."
+                },
+                "en": {
+                  "title": "Hope has a foundation",
+                  "body": "Paul doesn't say Christians shouldn't be sad. He says our sadness is different: it's held up by hope. And that hope isn't a vague wish or a comforting phrase; it's a fact: Jesus died and rose again. Because he lives, death doesn't get the last word. Weeping and hoping don't contradict each other: we weep because we love, and we hope because Christ has won. And if you don't know what the person you lost believed, you can leave that question in the hands of a God who is just and full of mercy."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "reveal",
+              "content": {
+                "es": {
+                  "question": "Si creo en la resurrección, ¿debería dejar de sentir dolor?",
+                  "answer": "No. La esperanza no anestesia el dolor; le da un horizonte. La separación es real y duele, aunque no sea para siempre. Jesús mismo lloró frente a una tumba que él iba a abrir. A veces la esperanza se siente fuerte y a veces apenas es una chispa, y Dios te sostiene en ambos casos. No tienes que demostrarle a nadie cuánta fe tienes dejando de llorar."
+                },
+                "en": {
+                  "question": "If I believe in the resurrection, should I stop feeling pain?",
+                  "answer": "No. Hope doesn't numb the pain; it gives it a horizon. The separation is real and it hurts, even if it isn't forever. Jesus himself wept at a tomb he was about to open. Sometimes hope feels strong and sometimes it's barely a spark, and God holds you either way. You don't have to prove to anyone how much faith you have by not crying."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "passage",
+              "content": {
+                "es": {
+                  "intro": "Pablo cierra su gran capítulo sobre la resurrección con un canto de victoria sobre la muerte."
+                },
+                "en": {
+                  "intro": "Paul closes his great chapter on the resurrection with a song of victory over death."
+                }
+              },
+              "passages": ["1CO.15.54-1CO.15.57"]
+            },
+            {
+              "type": "compare",
+              "content": {
+                "es": {
+                  "question": "Isaías anunció siglos antes lo que Juan ve al final de la Biblia: el día en que Dios acabará con la muerte y consolará a su pueblo para siempre. ¿Cómo cambia tu manera de vivir el duelo hoy saber hacia dónde va la historia?"
+                },
+                "en": {
+                  "question": "Centuries earlier, Isaiah announced what John sees at the end of the Bible: the day when God will put an end to death and comfort his people forever. How does knowing where the story is headed change the way you grieve today?"
+                }
+              },
+              "passages": ["ISA.25.8-ISA.25.8", "REV.21.3-REV.21.4"]
+            },
+            {
+              "type": "journal",
+              "content": {
+                "es": {
+                  "prompt": "¿Qué parte de esta esperanza te cuesta creer o sentir hoy? Escríbeselo a Dios con honestidad, y escribe también qué parte sí puedes abrazar."
+                },
+                "en": {
+                  "prompt": "What part of this hope is hard for you to believe or feel today? Tell God honestly in writing, and also write down the part you can embrace."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "action",
+              "content": {
+                "es": {
+                  "text": "Esta semana, comparte esta esperanza con alguien que también esté de duelo, no con una frase rápida, sino acompañando a esa persona: una visita, una comida, un rato de oración. También puedes enviar una petición de oración desde Mi iglesia y dejar que tu comunidad te acompañe a ti."
+                },
+                "en": {
+                  "text": "This week, share this hope with someone else who is grieving, not with a quick phrase but by being with them: a visit, a meal, some time in prayer. You can also send a prayer request from My Church and let your community walk with you."
+                }
+              },
+              "passages": []
+            },
+            {
+              "type": "memory",
+              "content": {
+                "es": {
+                  "intro": "Lo que Jesús le dijo a Marta junto a la tumba de su hermano. Guárdalo en tu corazón al cerrar esta serie."
+                },
+                "en": {
+                  "intro": "What Jesus told Martha near her brother's tomb. Hold on to it as you close this series."
+                }
+              },
+              "passages": ["JHN.11.25-JHN.11.26"]
+            },
+            {
+              "type": "prayer",
+              "content": {
+                "es": {
+                  "text": "Señor Jesús, tú venciste a la muerte. Gracias porque mi tristeza no es una tristeza sin horizonte. Hoy te entrego mi dolor por [nombre] y todo lo que no entiendo. Cuando el dolor vuelva, recuérdame que tú vives y que tienes la última palabra. Dame paciencia para llorar el tiempo que haga falta y fe para esperar el día en que ya no habrá más despedidas. Mientras tanto, hazme una presencia de consuelo para otros que sufren. Amén."
+                },
+                "en": {
+                  "text": "Lord Jesus, you have defeated death. Thank you that my sorrow is not a sorrow without a horizon. Today I give you my pain over [name] and everything I don't understand. When the pain comes back, remind me that you live and that you have the last word. Give me patience to grieve as long as I need to and faith to wait for the day when there will be no more goodbyes. Until then, make me a comforting presence for others who are hurting. Amen."
+                }
+              },
+              "passages": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
